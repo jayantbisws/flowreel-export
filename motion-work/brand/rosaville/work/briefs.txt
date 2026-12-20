@@ -1,0 +1,1095 @@
+Title: Rosaville: five writer briefs
+Internal document. One carousel and four reels, approved 15 December 2026. Each brief tells a writer what every line must do; the writer writes the lines.
+Planned with the loop engine: three planners per idea, two judges on different models comparing the plans blind, each pair in both orders.
+Heading1: How to write from these briefs
+ListParagraph: Every line answers the question the line before raised, then raises a sharper one. The "It must raise" column says which.
+ListParagraph: Keep back what the "Still held back" column lists. Releasing it early empties the piece.
+ListParagraph: Facts come only from the brief. Choose the words, the rhythm and the stress; add no new facts; keep the wording rules in the notes.
+ListParagraph: Reels are heard once: one breath a line, 14 words at most, key word last, told forward, no moral at the end.
+ListParagraph: Stakes (0 to 3) should rise through the piece.
+ListParagraph: Private people by role, never by name. Never show or name the comparison account. Only the explainer names Rosaville.
+Heading1: Storyboard style
+The four reels are boarded in the editing style analysed on 15 December: five recent essay reels from one studio, measured shot by shot. The studio is not named in this document. These are the rules taken from it:
+ListParagraph: Landscape 16:9 (1920 x 1080), even on Instagram. Ask before the edit if the reels must be 9:16 instead: everything here reframes to a centre crop.
+ListParagraph: A dark frame: crushed blacks, highlights held down, low saturation, a heavy vignette. Rosaville's plum tint (#e17fbd on dark) is the only accent colour, used for the one number or word that matters.
+ListParagraph: Captions: white, sentence case, small (about 4% of frame height), dead centre, built word by word, about three words a phrase, and they carry across cuts. Helvetica at -60 tracking, never italic.
+ListParagraph: Big type only about six times a reel: the claim, the turn, a number, the payoff.
+ListParagraph: A new picture every 0.4 to 0.65 s, cut on the spoken phrase, not the beat. Slow for the hook, fastest on lists, a stop on the turn. Any hold over about 2.4 s must carry type or a number.
+ListParagraph: A named person or company gets real footage. An idea gets one stand-in picture per idea word (dark stock first).
+ListParagraph: Off-ratio footage stays at its own ratio on black, on a card or inside a phone. Never a blurred fill.
+ListParagraph: Hard cuts almost always. A white flash plus one inverted frame only on the turn, once a reel.
+ListParagraph: No charts, maps, name supers, lower thirds, added grain, light leaks or speed ramps.
+ListParagraph: Fixed from the studio's flaws: captions are never white on a light frame, and no frame is held dead at the end.
+This look overrides the brand sheet's blush paper for these four reels. The one exception is the Rosaville mock in reel 5, line 12. The carousel is not a reel and has no storyboard; it follows the brand sheet.
+The frames are drawn sketches. Every person, page and screen in them stands in for footage that still has to be shot, licensed or captured. Words on drawn tweets, cards and screens are placeholders, and captions are working text the writer's lines replace.
+Heading1: 1. Your next best post is one you already made
+Format: Essay carousel
+Shape: 10 slides, 4:5. Each slide is one beat, at most about 25 words. Slide 1 is the cover and has to work alone in the grid.
+News peg: TikTok, Year on TikTok 2026 (4 Dec): top global trend "2026 is the New 2016".
+Ending: Left open on purpose: comment ARCHIVE.
+Why this plan: Only plan left after the engine removed near-duplicates (all three planners converged on it).
+Heading2: Line plan
+The question that holds it: Your January calendar is empty and your next best post is one you already made: which one, and what do you do with it?
+What it pays off with: Not your most-viewed post ever and not any throwback: the post that beat your own typical post (the middle view count of your last 20) by 2x or more. You bring it back as a RERUN with a new first line, a SEQUEL ('part 2'), or a THEN vs NOW, so January needs no new ideas. One more way and the three-best-posts method are left open for the ARCHIVE comment.
+#
+What this line reveals
+It answers
+It must raise (stakes 0–3)
+Still held back
+1
+Cover. You, a creator, in January with an empty posting calendar and no new ideas. The biggest trend of 2026 was 2016. The claim: your next best post is one you already made.
+Opens the piece
+Which post you already made is your next best one, and what do you do with it? (2)
+the source for '2016 was the biggest trend' (TikTok's own year-end list); why old things won the year; which old post: reader predicts 'my most-viewed post ever' or 'any throwback', which the piece avoids and twists; what bringing it back costs
+2
+The receipt. TikTok's Year on TikTok 2026, published 4 Dec 2026, named '2026 is the New 2016' its top global trend. #3 and #6 on its global songs list ('The One That Got Away', 'Lush Life') are songs TikTok says came out more than a decade ago. No counts or figures: TikTok gave none.
+Q1 (partly: old things beat new ones this year, so 'one you already made' is not a joke)
+Why would a whole platform pick a decade-old year over anything new? (1)
+the reason (people wanted what they already loved); how this applies to one creator's own grid
+3
+The reason. People didn't want new. They wanted the thing they already loved, brought back.
+Q2
+Does that work for your own old posts, or only for hit songs? (2)
+that it works for your archive too, but only for one kind of post
+4
+Your archive works the same way, but only one kind of old post. Not any old post.
+Q3 (confirm, then twist: yes, but not every post)
+Which kind of old post? (2)
+the kind: the one that beat your own typical post, not your most-viewed ever; how to measure 'typical'
+5
+The kind that beat your own typical post. To find your typical post: list your last 20 posts; the middle view count is your typical post.
+Q4
+How far above your typical post does an old post have to be to count? (2)
+the test: divide each post by the typical one; the bar: 2x or more
+6
+Divide each post's views by your typical post. Anything at 2x or more is a candidate for your next post.
+Q5, Q1 (partly: now you know which post)
+You've found it: what do you actually post in January? (3)
+the three ways to bring it back; what it costs you: no new idea, only a new first line
+7
+RERUN: post the same post again with a new first line. Same idea, new door. The cost of your next post is one new first line, no new idea.
+Q6 (partly: the first way, and its cost)
+What if the post that worked left people wanting more, not the same again? (3)
+SEQUEL and THEN vs NOW; that there is a fourth way
+8
+SEQUEL: make 'part 2' of the post that worked. The audience already asked for it in the comments.
+Q7
+What if you no longer agree with what that old post said? (3)
+THEN vs NOW: your old opinion becomes the hook; that there is a fourth way
+9
+THEN vs NOW: put the old post next to what you know today. Your 2024 opinion is the hook. The empty January calendar now has three posts in it, none of them a new idea.
+Q8, Q1 (long loop: the post that beat your typical one by 2x, brought back three ways)
+Are those the only ways to bring a post back, and is one best post enough? (3)
+the fourth way (not named on any slide); how to find your three best posts, not just one
+10
+CTA. There is a fuller framework: how to find your three best posts and bring each one back four ways. Comment ARCHIVE and the writer sends it.
+Q9 (partly: no, there is a fourth way and three posts, not one)
+What is the fourth way, and which of your three best posts gets it? (3)
+the fourth way, left open on purpose so the ARCHIVE comment pays it off
+Heading2: Notes for the writer
+ListParagraph: The fourth way to bring a post back is never named on any slide. It is what ARCHIVE pays off.
+ListParagraph: Slide 2 is the receipt: ranks only, no counts. TikTok gave no method or figures.
+ListParagraph: Multiplier slides use made-up numbers, marked "example", written like 2.0×.
+ListParagraph: Song titles as text only. No audio, album art or artist photos.
+ListParagraph: Check TikTok's own post before publishing: the trend wording and the global #3 and #6 rest on press reports (PPC Land, Tubefilter).
+ListParagraph: Do not use the line "most of your followers never saw your best post". Nothing supports it.
+Heading2: Visual references
+Evidence, rights and research notes. Where a shot list here differs from the brand sheet, the brand sheet wins.
+Format rules taken from the direction PDF (Format 1, page 4): 10 slides, a topic that could be dry made readable by a lively layout, one point, ends on "comment a word for the full framework". Reference post named in the PDF: jdomito_, "Why We Love the Brands We Love" (https://www.instagram.com/p/Dbt_1mTCesi/). I opened it; only the profile shell loaded (auto captions "text and graphic", no slide detail), so I could not study its slides.
+Heading3: Evidence media
+All pages opened 15 Dec 2026. Recreate as clean cards with the wording only; do not paste third-party page chrome.
+ListParagraph: PPC Land report on TikTok's year list.
+ListParagraph: URL opened: https://ppc.land/ariana-grande-wins-tiktoks-2026-song-of-the-year-as-decade-old-hits-return/
+ListParagraph: Capture: the headline, "Ariana Grande wins TikTok's 2026 song of the year as decade-old hits return", and the line naming "2026 is the New 2016" as the Top Global TikTok Trend, a nostalgia format.
+ListParagraph: Date and owner: 7 Dec 2026, PPC Land (author on page: Luis Rijo). It reports TikTok's post of 4 Dec 2026.
+ListParagraph: Rights: headline screenshot as news commentary, or a text card citing it. Credit "PPC Land, reporting TikTok".
+ListParagraph: Note: PPC Land says the two old songs ranked 3rd and 6th on both the global and US lists. The notes use global only. Say "top 10", or global #3 and #6, and do not add the US claim.
+ListParagraph: Tubefilter, TikTok's 2026 lists.
+ListParagraph: URL opened: https://www.tubefilter.com/2026/12/04/tiktok-just-revealed-the-songs-artists-and-videos-that-defined-its-platform-in-2026/
+ListParagraph: Capture: the headline only, plus the numbered Top Global Songs list if used as a backdrop, blurred or cropped to rows 3 and 6.
+ListParagraph: Date and owner: 4 Dec 2026, Tubefilter. Lead image is Getty Images, so do not use it.
+ListParagraph: Rights: headline and list rows as news commentary. Do not use the Getty photo.
+ListParagraph: TikTok's own post, "The Year on TikTok 2026" (primary source).
+ListParagraph: Not opened. The notes say only the PPC Land report was read. Before publishing, a human should open TikTok's newsroom post and capture the line naming "2026 is the New 2016". Until then use item 1 as the receipt.
+ListParagraph: Rights: if captured, a screenshot of a text line from the primary source is fair as commentary. Mark the card "TikTok, 4 Dec 2026".
+ListParagraph: YouTube Culture and Trends, US top songs.
+ListParagraph: URL opened: https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/
+ListParagraph: Capture: the headline and the Top Songs row for "Beat It" (Michael Jackson), #5.
+ListParagraph: Date and owner: 1 Dec 2026, YouTube (Google).
+ListParagraph: Rights: row or headline as commentary. Include the method line from the page in small type: based on in-country views of songs that debuted in 2026 or grew a lot year on year.
+ListParagraph: BuzzFeed, TikTok trends of 2026.
+ListParagraph: URL opened: https://www.buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026
+ListParagraph: Capture: headline ("From Punch The Monkey To Erling Haaland Core, Let's Take A Look Back At The TikTok Trends That Defined 2026") and the 2016 nostalgia line (2016 fashion, makeup, the bottle flip, "Lush Life" back on the UK singles chart).
+ListParagraph: Date and owner: 4 Dec 2026, BuzzFeed. It does not use TikTok's exact trend name, so label it "2016 nostalgia", not "2026 is the New 2016".
+ListParagraph: Rights: headline text card. The page embeds a TikTok from another creator's account; do not use it.
+ListParagraph: Original 2016 flavour (optional, for the cover collage). No source opened. Recommend drawing it: simple vector bottle, a flat photo-filter frame, a hand-scribbled "#1". No third-party footage, no artist photos, no album art.
+Heading3: Style references
+Honest note: Instagram and TikTok are blocked to me, and most search results were template sites and vendor blogs, not real posts. Only the first two items below are things I opened that carry usable looks. The rest need a human to open specific posts.
+ListParagraph: jdomito_, "Why We Love the Brands We Love" (the PDF's reference). https://www.instagram.com/p/Dbt_1mTCesi/ . Opened, no slide detail loaded. Take: the PDF's own read, a lively layout on a dry topic, and the single comment-word ending. Human to open and pick one layout trick.
+ListParagraph: Postfolio guide, editorial Instagram carousels. https://postfolio.studio/guides/editorial-instagram-carousels/ (opened). Take: one typeface family, two sizes at most, equal margins on a grid, a strong opener and a quiet closer. This is a rule set, not a post.
+ListParagraph: Behance, "Editorial Carousel Design" (6 slides). https://www.behance.net/gallery/253932515/Editorial-Carousel-Design-Social-Media-Graphics . Returned 403 to me; known only from a search summary (calm palette, clear hierarchy). Human to open. Take one thing: the cover hierarchy.
+ListParagraph: Dribbble tag "instagram-carousel-design". https://dribbble.com/tags/instagram-carousel-design . Page did not load for me. Human to browse for one swipe-continuation trick (a line that runs across the cut between two slides).
+ListParagraph: Reel or carousel from the PDF's other formats. Not used. No further examples verified.
+Gap to flag to the studio: no verified live carousel beyond the PDF's reference. A human with a logged-in Instagram should pick 2 more "text-first essay carousel" posts and record the one element to borrow from each.
+Heading3: Shot list
+Canvas 4:5. Type Helvetica, tracking -60, never italic. Off-white slides carry near-black type with a hot-pink accent; dark slides use near-black with off-white type and a deep plum block. No gradients, no orbs, no monospace labels, no slide counters, no em dashes. Wording below is the content of each beat, for writers to phrase.
+ListParagraph: Cover. Off-white. Headline large, left aligned, two lines of near-black with one hot-pink word. Bottom right: a small hand-drawn bottle flip and a scribbled "#1" in pink. Cover content: the biggest trend of 2026 was 2016; your next best post is one you already made.
+ListParagraph: Receipt. Near-black. One plain card, off-white, set like a receipt: source TikTok, "Year on TikTok 2026", 4 Dec 2026, Top Global Trend "2026 is the New 2016". Below it a second card: two songs more than a decade old in the top 10 (global #3 and #6). Cards slide in from the right, 8 frames.
+ListParagraph: Peg turn. Plum slide. One sentence, large: people did not want new, they wanted what they already loved, brought back. Words appear in two chunks.
+ListParagraph: Your archive. Off-white. Left: a small plain grid of post thumbnails drawn as empty rounded squares. Pink outline lands on one square. Text: your archive works the same way, but only one kind of old post.
+ListParagraph: Find it. Off-white. A column of 20 bars of different heights (drawn, no real data). A pink line marks the middle one, labelled "typical post". Text: last 20 posts, the middle view count is your typical post.
+ListParagraph: Divide. Near-black. Three example rows, made-up and marked "example": a bar divided by the typical post gives a multiplier. Rows at 2x or more turn pink. Text: anything 2x or more is a candidate.
+ListParagraph: Rerun. Off-white. Two identical cards side by side, the second with a new first line highlighted in pink. Label: RERUN, new first line.
+ListParagraph: Sequel. Off-white. A card marked "part 2" slides out from behind the first. Label: SEQUEL.
+ListParagraph: Then vs now. Split slide, left plum, right off-white. Old post card beside a fresh one. Label: THEN VS NOW.
+ListParagraph: Close. Near-black. Large pink word ARCHIVE in quote marks, with a line asking viewers to comment it for the full framework. Small Rosaville tagline "Know what to post next" and rosaville.ai at the bottom. Keep this to wording already allowed; do not add pricing or launch claims.
+Heading3: Rights and risks
+ListParagraph: All four news items are used as headline or list-row commentary with credit and date. Keep clips short; no lead photos (Tubefilter's is Getty).
+ListParagraph: No private people named; no creators' posts shown. The BuzzFeed embed is another creator's TikTok: do not use.
+ListParagraph: No song audio, album art or artist photos. Mention song titles as text only.
+ListParagraph: "Beat It" is Michael Jackson's song; use the title in text only.
+ListParagraph: Do not claim TikTok's ranking method; the notes say TikTok gave none. Show ranks, no figures.
+ListParagraph: TikTok's primary post was not opened. The "more than a decade" wording comes from PPC Land. Open the primary before publishing or credit PPC Land.
+ListParagraph: PPC Land says the songs are #3 and #6 on global and US lists; the notes say global. Check the primary.
+ListParagraph: BuzzFeed's item is "2016 nostalgia", not the trend name.
+ListParagraph: The multiplier slides are examples with made-up numbers and must say "example". The middle-of-20 method is from the notes; add no performance claim.
+ListParagraph: Style references are thin (see above). Treat them as unverified until a human opens real posts.
+Heading1: 2. Doomscrolling
+Format: Origin story reel
+Shape: About 55 seconds, 11 lines, at most 145 words. One breath a line, 14 words at most.
+News peg: Merriam-Webster named "doomscrolling" its 2026 Word of the Year (8 Dec). "Touch grass" was a finalist.
+Ending: Closed: the last line pays off the 2018 tweet.
+Why this plan: Ranked second by both judges, who ranked the three plans in opposite orders. It also had the most high-stakes questions.
+Heading2: Line plan
+The question that holds it: What did the earliest known tweet with 'doomscrolling' in it actually say?
+What it pays off with: The 7 October 2018 tweet said she was taking a break from doomscrolling: the earliest known use of the word for what the viewer is doing right now came from someone trying to stop.
+#
+What this line reveals
+It answers
+It must raise (stakes 0–3)
+Still held back
+1
+The viewer did Merriam-Webster's 2026 Word of the Year this morning, before getting out of bed. The word itself is not said.
+Opens the piece
+What's the word? (1)
+the word; the date it was named; where it came from; the 2018 tweet
+2
+The word is 'doomscrolling', named Word of the Year by Merriam-Webster on 8 December 2026. Its earliest known trace is one single tweet (the object, introduced but not opened).
+Q1
+What did that first tweet say? (2)
+when the tweet was posted; who posted it; its wording; the finalist it beat
+3
+A Wall Street Journal language columnist went looking for the word's earliest use and found that tweet: 7 October 2018. (The one time jump, from 2026 back to 2018; the piece runs forward from here.)
+Q2 (partly: when, and who found it)
+Who posted it? (1)
+the poster's role; the tweet's wording; how the word spread
+4
+Not a journalist or a researcher: an artist and jewellery maker. Described by role only, never named. Her words stay hidden.
+Q3
+So when did everyone else start saying it? (2)
+what her tweet said; the March 2020 spread; the dictionary
+5
+14 March 2020, the week lockdowns began: a history professor tweets that she is 'nervously doomscrolling'. It gets about 300 likes.
+Q4
+Is 300 likes enough to turn a tweet into a word? (2)
+Urban Dictionary; the newspaper; the 2018 tweet's wording
+6
+Ten days later, on 24 March 2020, the word is in Urban Dictionary (two entries) and in the Winnipeg Free Press.
+Q5
+Did anyone try to get people to stop? (2)
+the finance reporter; her reminders; the dictionary addition
+7
+That spring, a finance reporter started posting late-night reminders to stop: drink water, go to bed. Her following more than doubled, to over 44,000 within a year.
+Q6
+Did the word outlast the lockdowns? (2)
+Merriam-Webster's three years of watching; the September 2023 entry; the 2018 tweet's wording
+8
+Merriam-Webster watched it for three years, then added it to the dictionary in September 2023.
+Q7
+What did it have to beat to become Word of the Year? (2)
+'touch grass'; the 2018 tweet's wording
+9
+On 8 December 2026 it was named Word of the Year, beating a finalist that is its own opposite: 'touch grass'.
+Q8
+So who's doomscrolling right now? (3)
+that the viewer's own viewer is doing it; the 2018 tweet's wording
+10
+Turn it on the poster: the viewer's own viewer is doing it to their post, right now. Then back to the object: the 2018 tweet whose words have been held since line 2.
+Q9
+So what was the first person to write it down actually doing? (3)
+the tweet's wording: 'taking a break from doomscrolling'
+11
+The 7 October 2018 tweet said she was taking a break from doomscrolling. The earliest known use of the word for what the viewer is doing right now came from someone trying to stop. (Say 'earliest known use', never 'invented by'.)
+Q10, Q2
+Nothing: this line ends it.
+Nothing left
+Heading2: Notes for the writer
+ListParagraph: Line 1 does not say the word. The word lands in line 2.
+ListParagraph: The 2018 tweet's wording is held back from line 2 to the last line. Do not leak it early.
+ListParagraph: People by role only: a jewellery maker, a history professor, a finance reporter. Never names or handles.
+ListParagraph: Say "earliest known use", never "invented by" or "coined". Who said it first is disputed.
+ListParagraph: The 2026 pick rests on Euronews (Merriam-Webster's own page refused automated reads). Keep a dated screenshot of the source.
+ListParagraph: No product name in this reel. End on the line, then the profile pointer only.
+Heading2: Storyboard
+One key frame per line. Under each line the edit cuts about every half second, so each frame stands for a short run of shots.
+Heading3: Line 1
+[IMG image1.jpg]
+Shots: Dark bedroom, face lit by a phone; thumb flicking up; alarm clock at 06:47; eyes in phone light.
+
+Source: Stand-in: dark cinematic stock.
+
+Edit and type: Hook. Slow for the style (about 1 s a shot). The word is not said or shown.
+Heading3: Line 2
+[IMG image2.jpg]
+Shots: Big word "doomscrolling" lands; cut to the tweet as a floating card, its words blurred.
+
+Source: Big type. Tweet card is a mock with blurred text (the real tweet is held back).
+
+Edit and type: Big type moment 1 (the claim). The tweet card is the object that returns in lines 10 and 11.
+Heading3: Line 3
+[IMG image3.jpg]
+Shots: A language column on a card; tracking box closes on one line; date typed in.
+
+Source: Real: the WSJ column headline as a screenshot on a card (cite it).
+
+Edit and type: Date in the accent colour. The one jump back in time.
+Heading3: Line 4
+[IMG image4.jpg]
+Shots: A jeweller's bench, hands and rings in warm light; the poster's profile as a mosaic.
+
+Source: Stand-in: stock of jewellery making. Never her real photo, name or handle.
+
+Edit and type: Mosaic over anything that could identify her.
+Heading3: Line 5
+[IMG image5.jpg]
+Shots: Empty streets, March 2020, in black and white; the professor's tweet card with "300" likes.
+
+Source: Real archive: lockdown news footage (black and white for the past). Tweet as a mock card, no name.
+
+Edit and type: Black and white marks the past.
+Heading3: Line 6
+[IMG image6.jpg]
+Shots: Urban Dictionary page and a Winnipeg Free Press clipping, stacked; "+10 days" typed.
+
+Source: Real: page screenshots on cards.
+
+Edit and type: Card move between the two. Fast run: 0.3 s shots.
+Heading3: Line 7
+[IMG image7.jpg]
+Shots: Lock screen at 01:12 with "drink water. go to bed."; follower count climbs to 44,000.
+
+Source: Mock lock screen. Reporter by role only.
+
+Edit and type: Counter types up in the accent colour.
+Heading3: Line 8
+[IMG image8.jpg]
+Shots: Macro of a dictionary page, the entry highlighted; "September 2023".
+
+Source: Stand-in: dictionary macro, or the Merriam-Webster entry as a screenshot.
+
+Edit and type: Slows down: the word becomes official.
+Heading3: Line 9
+[IMG image9.jpg]
+Shots: Split frame: phone feed against grass; then a white flash and one inverted frame.
+
+Source: Stand-in stock (grass macro, phone).
+
+Edit and type: Turn: flash plus one inverted frame. Caption goes black inside the inverted frame.
+Heading3: Line 10
+[IMG image10.jpg]
+Shots: A post on a phone with a thumb scrolling past it; tracking box on the thumb. Back to the blurred tweet.
+
+Source: Mock post (no real account).
+
+Edit and type: Turns the story on the viewer. The tweet card returns, still blurred.
+Heading3: Line 11
+[IMG image11.jpg]
+Shots: The tweet card unblurs; the word highlighted; hold.
+
+Source: Real: the 7 October 2018 tweet, words verbatim, author cropped out or blurred.
+
+Edit and type: Payoff. Hold about 2.5 s (it carries type to read). Then the mark on black. The words on the frame are a stand-in: use the tweet's exact words.
+Heading2: Visual references
+Evidence, rights and research notes. Where a shot list here differs from the storyboard, the storyboard wins.
+Format rules from the direction PDF (page "The origin story"): a roughly 54-second reel, a well-known thing whose beginnings are hard to find, one story told in steps, ends on a pointer. Reference reel: The Academy SF on Tobi Lutke. Look: Helvetica, -60 tracking, never italic. Deep plum and hot pink on near-black or off-white. No purple gradients, glowing orbs, monospace uppercase labels, 01/02/03 counters or em dashes.
+Heading3: Evidence media
+All opened on 15 Dec 2026 with a page fetcher (text only). Nothing downloaded. Images were not inspected, so check each one by eye in a browser before it goes in the edit.
+ListParagraph: Euronews headline and definition
+ListParagraph: URL: https://euronews.com/2026/12/08/merriam-webster-announces-its-depressing-word-of-the-year-for-2026 (opened)
+ListParagraph: Capture: the headline "Merriam-Webster announces its depressing Word of the Year for 2026", the byline and the 8 Dec 2026 date, and the paragraph with the Merriam-Webster definition ("To spend excessive time scrolling through online content...").
+ListParagraph: Date: 8 Dec 2026. Owner: Euronews (author David Mouriquand).
+ListParagraph: Rights: screenshot of a headline and one short passage as news commentary, with credit. Do NOT use the lead image: the page credits it to Canva.
+ListParagraph: Wordorigins citation timeline
+ListParagraph: URL: https://www.wordorigins.org/big-list-entries/doomscroll-doomscrolling (opened)
+ListParagraph: Capture: the entry heading "doomscroll / doomscrolling" and the dated list in the article body (11 Apr 2019 #BeatTheDoomScroll, 14 Mar 2020 Muehlberger tweet, 24 Mar 2020 Winnipeg Free Press and Urban Dictionary). Zoom to one line at a time.
+ListParagraph: Date: entry dated 7 Dec 2020. Owner: Wordorigins.org. The footer says Creative Commons (check the exact licence and credit as it asks).
+ListParagraph: Rights: CC with credit; best treated as a short screenshot with a visible source tag. Confirm the licence terms before using more than a line.
+ListParagraph: Scientific American, Karen K. Ho's following
+ListParagraph: URL: https://www.scientificamerican.com/article/how-to-stop-doomscrolling-news-and-social-media/ (opened)
+ListParagraph: Capture: headline "How to Stop Doomscrolling News and Social Media" (12 Feb 2021, Sophie Bushwick) and the sentence saying the following passed 44,000. Pull the role only, not her name, on screen.
+ListParagraph: Owner: Scientific American. Rights: headline and short line as news commentary.
+ListParagraph: Mozilla profile, the reminder bot
+ListParagraph: URL: https://blog.mozilla.org/en/internet-culture/interviews/karen-ho-twitter-doomscrolling-reminder-lady/ (opened)
+ListParagraph: Capture: the headline and the "more than 71,000 followers" line. Not needed for the four-beat cut unless the 71,000 figure is used; the final plan only needs 44,000+.
+ListParagraph: Date: 2 Jun 2022. Owner: Mozilla (author Kristina Bravo). Do not use the lead image (credited to Kristin Foster).
+ListParagraph: Rights: headline and line as commentary.
+ListParagraph: Merriam-Webster entry and Wikipedia
+ListParagraph: URL: https://en.wikipedia.org/wiki/Doomscrolling (opened). It confirms the September 2023 dictionary addition after about three years on the watch list. It does NOT mention the 2026 Word of the Year, so the 2026 beat rests on Euronews only.
+ListParagraph: Capture: the opening line of the article for the "added 2023" beat, or skip it and use a plain type card.
+ListParagraph: Owner: Wikimedia contributors. Rights: CC BY-SA 4.0, credit "Wikipedia" on screen.
+ListParagraph: Tweets (recreate, do not screenshot)
+ListParagraph: Calla Mounkes (jewellery maker), 7 Oct 2018; Ellen Muehlberger (history professor), 14 Mar 2020. The original tweet URLs were not found. Build a plain text card with the quoted wording, a date line and no handle, avatar or name. Wording must be checked against Ben Zimmer's WSJ column of 10 Dec 2020 (mirror: https://www.nationalpriorities.org/pressroom/articles/2020/12/10/doomscrolling-twitter-habit-hightech-slide-despair/, listed in the notes, not reopened by me).
+ListParagraph: Role labels only on screen: "a jewellery maker", "a history professor", "a finance reporter".
+ListParagraph: Archive or stock b-roll
+ListParagraph: None found for this idea. Use the viewer's own scrolling thumb as recreated screen footage (a mock feed with no real accounts or brands), shot or built in-house.
+Heading3: Style references
+Access note: Instagram and TikTok pages do not render for the fetcher, so the look of those is taken from the page text and comments only. Verify by watching before borrowing.
+ListParagraph: The Academy SF, Tobi Lutke reel (the format's own reference). https://www.instagram.com/reel/DfnpMzdP3nC/ (opened, text only: posted by @theacademy.sf, 11 Nov, 11.8K likes). Comments praise "giant kinetic type tying the archive photos into one visual language." Take only this: type at huge scale binding the photo changes together. Do not copy its edit order or music.
+ListParagraph: Adam Aleksic, @etymologynerd (word origins, Instagram 1.7M, TikTok, YouTube). Source: https://en.wikipedia.org/wiki/Adam_Aleksic (opened). It says he writes a full script and shows academic papers as screenshots. Take only this: the source shown as a screenshot while it is being cited, for the dated-proof beats. Pacing and framing not verified; watch @etymologynerd before relying on more.
+ListParagraph: The Pudding, "Where Slang Comes From" (Jennifer Lee and Matt Daniels, longlisted 2017 Information is Beautiful Awards). https://www.informationisbeautifulawards.com/showcase/1870-where-slang-comes-from (opened; page text does not describe the look, so I could not confirm type or colour). Take only this idea: one word followed back through dated sources. Look at the piece itself on pudding.cool before borrowing anything visual.
+ListParagraph: Kinetic typography roundups (Wyzowl https://wyzowl.com/kinetic-typography/ and Creative Bloq https://www.creativebloq.com/typography/examples-kinetic-typography-11121304). Both returned 403 or truncated pages, so no example was verified. A search summary says kinetic text suits silent scrolling and works best when the exact words matter. Use only as a place to find examples, not as a confirmed reference.
+Gap: I could not verify the on-screen look of any real reel beyond reference 1's comments. A human should watch references 1 and 2 on a phone and pick the single element each.
+Heading3: Shot list
+Four story beats plus hook and close. Everything vertical 9:16, Helvetica -60, off-white text on near-black unless noted, hot pink only on the one word in focus, plum as the second background. Roughly 54 seconds.
+ListParagraph: Hook (0 to 4s). Near-black. A mock phone feed scrolls under a thumb, bed-linen colours. Large type: the hook line, with "word of the year" in hot pink. No logo.
+ListParagraph: Peg (4 to 12s). Cut to a screenshot of the Euronews headline on off-white, cropped tight to the headline and the 8 Dec date. A slow push in. A small source tag "Euronews, 8 Dec 2026". The definition line slides in beneath it.
+ListParagraph: Beat 1, 2018 (12 to 22s). Plum background. Recreated tweet card: plain rounded card, no avatar or name, text "taking a break from doomscrolling", label "a jewellery maker, 2018". Beside it, the Wordorigins timeline line (CC credit) as small proof. The words "earliest known use" appear in pink.
+ListParagraph: Beat 2, March 2020 (22 to 32s). Near-black. A calendar strip showing lockdown week; recreated tweet card for the professor ("nervously doomscrolling"), date line only. Ten days later: a second card, "Urban Dictionary, 24 Mar 2020", slides up under it.
+ListParagraph: Beat 3, the reminders (32 to 42s). Off-white. Rows of reminder lines (drink water, go to bed) drawn as plain type cards, one after another. A counter-free number "44,000+" grows in hot pink. Source tag "Scientific American, Feb 2021". Role only: "a finance reporter".
+ListParagraph: Beat 4, the dictionary (42 to 50s). Dictionary page recreated as a clean card: "doomscrolling", definition, small "added Sept 2023". Then the Euronews headline returns with "Word of the Year 2026". A second word, "touch grass", appears and drops out.
+ListParagraph: Turn on the poster (50 to 54s). Cut to the mock feed again, now with a post on it. Type fills the frame: viewer doing it to your post, right now.
+ListParagraph: Close and pointer (54 to 58s). Off-white card with the close line in Helvetica. Final frame: Rosaville wordmark, tagline "Know what to post next", "waitlist at rosaville.ai". The product is named here only if the format is the scripted explainer; for this reel, keep it to the profile pointer and check with the brief.
+Heading3: Rights and risks
+ListParagraph: Coiner dispute. Wordorigins itself lists an earlier "doom scroll" tweet (19 Apr 2018) before the 8 Oct 2018 one it labels first "doomscrolling" use, and Wikipedia credits a different person. The reel must say "earliest known use" and never "invented by". Card wording must be checked against the WSJ column.
+ListParagraph: The 2026 pick rests on Euronews alone. Wikipedia has not caught up and Merriam-Webster's own page refused access. Capture the Euronews page on the day of shooting and keep a dated screenshot as record.
+ListParagraph: Private people. Jewellery maker, professor and reporter: roles only, no names, handles, avatars or tweet screenshots. Tweet cards are recreated from wording only. Confirm the wording is a short quotation, not a full tweet.
+ListParagraph: Images. Euronews lead image (Canva) and Mozilla lead image (Kristin Foster) are not cleared. Do not use. Rights notes above for headline screenshots assume short crops with source credit; a human should confirm each publisher's terms.
+ListParagraph: Wikipedia and Wordorigins are Creative Commons: on-screen credit needed.
+ListParagraph: Unverified styling. No real reel's look could be confirmed beyond the Academy SF comments. Do not state in any post that a style is "like" a named account.
+ListParagraph: No claims on lookup numbers, platforms, pricing or launch date. 71,000 and "Callamity" handle are not needed in the cut.
+Heading1: 3. Not a sale
+Format: Relatable punchline, compilation reel
+Shape: 5 shots, about 25 to 35 seconds. Every line keeps the shape: "X," I say, doing the opposite.
+News peg: Black Friday (27 Nov) and Cyber Monday (30 Nov). Context only: no figures on screen.
+Ending: Closed: line 5 explains line 1.
+Why this plan: Ranked second by both judges, who ranked the three plans in opposite orders.
+Heading2: Line plan
+The question that holds it: How does an owner who insists their customers aren't on Instagram end up packing an order marked 'saw you on insta!!'?
+What it pays off with: Because all week, on Instagram, the owner ran the very sale they denied: a 'not a sale' thank-you posted at 11:58pm on Black Friday, three 'last' reminders, filmed packing clips, and on Wednesday people are still asking if the code works. The thank-you was a code; the code was the sale.
+#
+What this line reveals
+It answers
+It must raise (stakes 0–3)
+Still held back
+1
+The owner says their customers aren't on Instagram while packing an order whose packing slip note reads 'saw you on insta!!'. Shot: packing slip beside tissue paper, the note line in focus.
+Opens the piece
+If the owner says their customers aren't on Instagram, how did this order come from there? (1)
+that the owner posts on Instagram themselves; which week this is (Black Friday); the discount code; how many orders there are
+2
+Jump back to the start of the week: Black Friday, phone clock at 23:58. The owner says 'we don't do Black Friday' while posting 'not a sale, just a little thank-you' to their Instagram story. Shot: thumb hovering over 'Share to story'.
+Q1 (partly: the owner posts on Instagram, on Black Friday, two minutes before midnight)
+If it's not a sale, what exactly is the 'little thank-you'? (2)
+that the thank-you is a discount code; whether one post is the end of it
+3
+Over the weekend the owner says 'last reminder, promise' while posting their third last reminder. Shot: a long row of story progress bars along the top of the screen.
+Q2 (partly: a 'thank-you' that needs three last reminders has a deadline, so it behaves like a sale)
+Did all those reminders actually bring in orders? (2)
+the word 'code'; the volume of orders; that the owner is now making content too
+4
+The orders came: the owner is packing boxes, and says 'I'm not a content creator' while filming the tape gun pulled across a box in slow motion, phone propped on a mug.
+Q3 (yes: there are boxes to pack, enough to film), Q1 (partly: the owner is now feeding Instagram with packing clips too)
+Once Cyber Monday is over, does the 'not a sale' finally stop? (3)
+that the thank-you was a code; that buyers are still chasing it days later
+5
+Wednesday after Cyber Monday: the owner says 'back to normal now' while still answering 'is the code still working?' in the DMs. Shot: a DM inbox with the same question three times.
+Q4 (no: it hasn't stopped, buyers are still asking on Wednesday), Q2 (the 'little thank-you' was a discount code: it was a sale), Q1 (LL: the owner ran a Black Friday sale on Instagram all week while denying both, which is how the 'saw you on insta!!' order in line 1 happened)
+Nothing: this line ends it.
+Nothing left
+Heading2: Notes for the writer
+ListParagraph: Open on the payoff picture: the "saw you on insta!!" packing slip. The rest walks back through the week.
+ListParagraph: Hold the word "code" until line 5. The "little thank-you" only turns out to be a sale there.
+ListParagraph: You may rewrite all five lines, but keep the order and the turn in each one.
+ListParagraph: Caption as drafted: "Shop owners, this was your week. Send to the one still packing."
+ListParagraph: Post this week. The peg ages fast.
+ListParagraph: No real shop, brand or account on screen. All cards are studio mocks.
+Heading2: Storyboard
+One key frame per line. Under each line the edit cuts about every half second, so each frame stands for a short run of shots.
+Heading3: Line 1
+[IMG image12.jpg]
+Shots: Packing slip on tissue paper, the note in focus; tracking box on "saw you on insta!!".
+
+Source: Filmed for the reel (props). Mock order, no real shop.
+
+Edit and type: Opens on the payoff picture. Caption over the shot; big type is held for line 5.
+Heading3: Line 2
+[IMG image13.jpg]
+Shots: 23:58 on the phone clock; thumb over "Share to story"; story reads "not a sale, just a little thank-you".
+
+Source: Screen recording of a mock story.
+
+Edit and type: "23:58" as big type with "Black Friday" in the accent colour.
+Heading3: Line 3
+[IMG image14.jpg]
+Shots: A row of story progress bars along the top; "last reminder, promise".
+
+Source: Screen recording of a mock story.
+
+Edit and type: Fast run: three or four "last reminder" stories, 0.3 s each.
+Heading3: Line 4
+[IMG image15.jpg]
+Shots: Tape gun across a box in slow motion; the phone propped on a mug is recording.
+
+Source: Filmed for the reel.
+
+Edit and type: The one slow shot, played at normal speed (the style never ramps speed).
+Heading3: Line 5
+[IMG image16.jpg]
+Shots: DM inbox, "is the code still working?" three times; the word "code" lands big.
+
+Source: Screen recording of a mock inbox.
+
+Edit and type: Big type: "code", in the accent colour. This is the reveal. End on the mark.
+Heading2: Visual references
+Evidence, rights and research notes. Where a shot list here differs from the storyboard, the storyboard wins.
+Research date 15 Dec 2026. Note: the reel is composed jokes with no stats on screen, so real evidence media is thin by design. Only items I opened are marked "opened".
+Heading3: Evidence media
+ListParagraph: Adobe newsroom release (opened). https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record
+ListParagraph: Title: "Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY". Published Tue 1 Dec 2026, 10:00. Owner: Adobe.
+ListParagraph: Capture: the title and date line only, cropped tight, as an optional 1 second opening or closing peg card. No figures, no graph (the notes say context only, no stats on screen).
+ListParagraph: Rights: screenshot of a headline as news commentary. Do not reuse the Cyber Week graph (Adobe's artwork). Use at most the headline text, or recreate the headline as a plain Rosaville card with attribution "Adobe, 1 Dec 2026".
+ListParagraph: Retail TouchPoints coverage (NOT opened, returned HTTP 403). https://www.retailtouchpoints.com/digital-commerce/cyber-monday-2026-sales-hit-record-15-6-billion-adobe-analytics
+ListParagraph: Only seen in search results. Do not use until a human opens it. If used: headline only, same news-commentary note. Owner: Retail TouchPoints.
+ListParagraph: CBS News coverage (NOT opened). https://cbsnews.com/news/cyber-monday-online-spending-record-adobe-electronics-ai . Same status as 2. Fallback only.
+ListParagraph: Buffer blog, a shop owner's no-Black-Friday story (opened). https://buffer.com/resources/small-business-black-friday/ . Published 25 Nov 2025, by a boutique founder, Buffer blog. Capture: nothing. Use as background only for the "we don't do Black Friday" stance. It describes a shop that skips the sale and runs a gift-tier promo the week before. Do not put the author or shop on screen. Rights: do not use.
+ListParagraph: Recreated prop cards (made by the studio, not captured). These are the real "evidence" the jokes need and carry no rights risk:
+ListParagraph: a story draft screen reading "not a sale, just a little thank-you" with phone clock 23:58;
+ListParagraph: a packing slip with the note "saw you on insta!!";
+ListParagraph: a DM list with the same question "is the code still working?" three times, sender names blurred or replaced with plain initials-free grey avatars.
+ListParagraph: Build them as plain cards with the wording only. Do not use any real customer's message or account, and do not use Instagram's UI assets beyond a generic phone frame (keep it a neutral phone outline, not a copy of the app screen).
+Honest gap: the "at least 4" is met only if the recreated cards count. Real captured media is the Adobe headline (usable) plus two unopened headlines.
+Heading3: Style references
+Instagram blocked me: the format's own reference (https://www.instagram.com/p/DeVLG_4Eg6u/) returned no readable content, and a search for the poster found nothing. So these are adjacent, opened pages. None is an exact same-format example, and I could not find a "not a sale" reel.
+ListParagraph: Picsart, "Instagram vs reality" trend guide (opened). https://picsart.com/blog/instagram-vs-reality-trend-guide/ . Take one thing: the single held reveal, where the ordinary real-life frame stays in view and the joke is the gap between what is said and what is shown. Apply to line 1: the packing slip sits in focus while the spoken line plays, with no cut.
+ListParagraph: Lilach Bullock, Black Friday reel ideas for small businesses (opened). https://www.lilachbullock.com/black-friday-reel-ideas-small-businesses/ . Take one thing: the packing-table and stockroom b-roll, shot in daylight near a window, unhurried and real, with a short text overlay. Apply to line 4 (tape gun). Not for the sale-price framing.
+ListParagraph: Know Your Meme / meme.com "Things to say" (opened). https://meme.com/memes/things-to-say . Take one thing: straight-faced, plain type on black with the joke carried only by the wording. Apply to the line cards: one quoted line per card, nothing decorative.
+ListParagraph: Format source (blocked, not opened). dameon.design carousel "Still punk as f*ck" (link above). From the PDF only: five slides, each a cocky line said while doing something small and ordinary. Take the structure of one line per beat, and nothing visual until a human opens it.
+Heading3: Shot list
+Look: deep plum and hot pink accents on near-black or off-white. All type Helvetica, tracking -60, never italic. No purple gradients, glowing orbs, monospace uppercase labels, counters like 01/02/03, or em dashes. Vertical 9:16. Cut order follows the FINAL section: strongest line first. Roughly 3 to 4 seconds per beat, held, no whip transitions.
+Quote marks and the "I say" tag are set as plain type. Writers write the final words; the lines below are placeholders from the notes.
+ListParagraph: Beat 1 (strongest): "Our customers aren't on Instagram." Close-up on a packing slip beside tissue paper, handwritten note line "saw you on insta!!" in sharp focus, rest soft. Static. Off-white background card behind the table, quote set in near-black Helvetica at the top third with "I say" in hot pink beneath it.
+ListParagraph: Beat 2: "We don't do Black Friday." Over-the-shoulder phone on a desk at night, thumb hovering over a "Share to story" button, clock reads 23:58, the draft text "not a sale, just a little thank-you" visible. Slow push-in of a few percent. Quote on near-black card in off-white type.
+ListParagraph: Beat 3: "Last reminder, promise." Straight-on phone screen, story progress bars along the top, many of them, filling one after another. Bars in hot pink on near-black. Quote card in plum.
+ListParagraph: Beat 4: "I'm not a content creator." Tape gun pulled across a box, slowed to about 50 percent speed, phone propped on a mug in the background frame. Shot at a window. Quote card in off-white with plum type.
+ListParagraph: Beat 5: "Back to normal now." DM inbox, same question "is the code still working?" three times, a "Wednesday" label as small plain Helvetica. Names and avatars replaced with grey placeholders. The last card holds one second longer.
+ListParagraph: End card (optional, only if the brief allows the product name in this format): plain near-black card, Rosaville wordmark if approved, tagline "Know what to post next" and rosaville.ai, hot-pink underline. No pricing or launch claims.
+ListParagraph: Caption (set in post, not on screen): from the notes, "Shop owners, this was your week. Send to the one still packing."
+Heading3: Rights and risks
+ListParagraph: No photos or video of real people or real shop accounts. All hands, phone, tape gun and tissue paper are shot fresh by the studio, or recreated as cards.
+ListParagraph: The Adobe headline is the only third-party capture, and it is optional. Headline and date only; no graph, no figures.
+ListParagraph: Retail TouchPoints and CBS pages were not opened (403 or not attempted), so nothing from them should be used until checked by a human.
+ListParagraph: Instagram UI: use a neutral phone frame or generic story-bar graphics. Do not reproduce Instagram's logo or exact interface.
+ListParagraph: Time risk: the peg is Black Friday (27 Nov) and Cyber Monday (30 Nov). The notes say to post this week, because the reel ages quickly.
+ListParagraph: Honest limitation: no existing "not a sale" reel was found and the format's own reference could not be read. Style references are adjacent, and a human should check the format's Instagram post by eye before locking the look.
+Heading1: 4. Of the people, by the people
+Format: Famous speech, then the real story (reel)
+Shape: About 50 seconds, 11 lines, at most 135 words.
+News peg: Google Year in Search 2026 (9 Dec): dot cake No. 1 on Top Trending Viral Foods.
+Ending: Closed: the last line turns Lincoln's words.
+Why this plan: Both judges picked it over the other remaining plan, in both orders.
+Heading2: Line plan
+The question that holds it: Why does Lincoln's line 'of the people, by the people, for the people' belong to an $11 cup of cake?
+What it pays off with: Because the cup's fame was made by its customers: customers filmed it, customers queued and filmed the queues, and that put it at No. 1 on Google's top trending food searches of 2026. The bakery made the cake; the customers made it famous. Marketing of the customers, by the customers, for the customers.
+#
+What this line reveals
+It answers
+It must raise (stakes 0–3)
+Still held back
+1
+The speech line, as type plus voice (no film exists): Abraham Lincoln, Gettysburg, 19 Nov 1863, '...government of the people, by the people, for the people, shall not perish from the earth.' On screen, cut to a single cup of cake.
+Opens the piece
+What does Lincoln's line have to do with a cup of cake? (1)
+what the cup is; its price; who made it famous; the Google ranking; how the line fits
+2
+In 2026 a video of this one cup of cake (a dot cake) passes 8 million views. Do not say who filmed it.
+Q1 (partly: the cup is the subject, and it is famous)
+Where does this cup come from? (1)
+who filmed the video; the bakery; the price; the ranking
+3
+The one jump, back in time: the cup comes from a small bakery on Long Island (no founding year on screen; it is disputed).
+Q2
+How does a small Long Island bakery's cup get in front of Manhattan? (1)
+the grocer; the price; the customers' role
+4
+In October 2025 a Manhattan grocer starts stocking the cups, at $11 a cup. The price is the reveal.
+Q3
+Who pays $11 for a cup of cake? (2)
+that customers will also be the marketers; the video's maker; how big it gets
+5
+Enough people do: around late April 2026 the bakery's orders jump. Then a callback to the 8-million-view video from line 2: whose was it?
+Q4
+Who made the video that 8 million people watched? (2)
+that it was a customer, not the bakery
+6
+A customer made it: a creator's 22 May TikTok of the cup, which passed 8 million views (creator described by role, never named). The cup is now being filmed by the people who bought it.
+Q5, Q1 (partly: the people are doing the filming)
+What did 8 million views do to a small bakery? (2)
+the queues; the volumes; the year-end ranking
+7
+Queues form, and other customers film the queues; one TikTok caption claims people lined up 10 hours before a restock (present it as the caption's claim).
+Q6
+Could a small bakery keep up with that? (2)
+the numbers of cups; the Google ranking
+8
+That spring, about 1,250 cups went to the Manhattan grocer twice a week, and the bakery's own shop sold about 2,600 cups in one week.
+Q7
+Where did the cup end up by the end of the year? (3)
+the No. 1 ranking; who gets the credit
+9
+9 Dec 2026: Google's Year in Search puts the dot cake at No. 1 among the top trending viral foods, ahead of Japanese cheesecake, beef broth bowls, dirty spaghetti and dirty cabbage. Say 'top trending food search', never 'most searched', and never 'America'.
+Q8
+What does the bakery say made it happen? (3)
+the founder's own words; the final meaning of the cup
+10
+The founder (by role, never named) credits the people in line: 'We're incredibly lucky that people are lining up to get it.'
+Q9, Q1 (partly: the bakery itself points at the customers)
+So who really made the cup famous? (3)
+the turn of Lincoln's line; what the cup really was
+11
+What the cup really meant: the bakery made the cake, the customers made it famous. Turn Lincoln's line from line 1: marketing of the customers, by the customers, for the customers. Callback to the single cup on screen from line 1.
+Q10, Q1
+Nothing: this line ends it.
+Nothing left
+Heading2: Notes for the writer
+ListParagraph: Lincoln's line verbatim: "...government of the people, by the people, for the people, shall not perish from the earth." It is public domain, and no film exists, so it runs as type plus voice.
+ListParagraph: Say "top trending food search", never "most searched", and never "America" (the list's country is not confirmed).
+ListParagraph: No founding year. Sources say both 2017 and 2019.
+ListParagraph: Creator, founder and customers by role only. The 10-hour queue is "one caption claimed", not a fact.
+ListParagraph: Show customers' videos only with permission. Otherwise use plain wording cards or headlines.
+ListParagraph: Before publishing, check the No. 1 on Google's own food list. It rests on Chowhound and Search Engine Roundtable.
+Heading2: Storyboard
+One key frame per line. Under each line the edit cuts about every half second, so each frame stands for a short run of shots.
+Heading3: Line 1
+[IMG image17.jpg]
+Shots: Lincoln portrait in black and white; "of the people, / by the people, / for the people" stacked; cut to one cup of cake.
+
+Source: Real: public-domain Lincoln photograph. The speech line runs as type and voice.
+
+Edit and type: Opens on a famous face (the style's rule). Stacked big type, moment 1.
+Heading3: Line 2
+[IMG image18.jpg]
+Shots: One dot cake cup on dark; "8,000,000 views" typed above it.
+
+Source: Stand-in: a cup filmed for the reel. Do not show the viral video yet.
+
+Edit and type: The number types up.
+Heading3: Line 3
+[IMG image19.jpg]
+Shots: A polaroid of a small bakery storefront, labelled "Long Island".
+
+Source: Real photo of the shop only with permission; otherwise a generic storefront stand-in. No founding year.
+
+Edit and type: Polaroid holds a soft or borrowed source.
+Heading3: Line 4
+[IMG image20.jpg]
+Shots: Grocery shelves of cups; a price tag "$11" fills the frame.
+
+Source: Stand-in: shelf filmed or stock. No grocer logo without permission.
+
+Edit and type: The price is the reveal: big type on the tag.
+Heading3: Line 5
+[IMG image21.jpg]
+Shots: Order notifications stacking on a phone; the 8-million video card slides back in.
+
+Source: Mock notifications.
+
+Edit and type: Callback to line 2. The card move carries the question.
+Heading3: Line 6
+[IMG image22.jpg]
+Shots: A hand filming the cup on a phone, recording dot on; "22 May".
+
+Source: Stand-in: a creator filming, by role. The real TikTok only with permission.
+
+Edit and type: Date in the accent colour.
+Heading3: Line 7
+[IMG image23.jpg]
+Shots: A queue at night, phones up; the claimed caption on a card.
+
+Source: Stand-in queue stock, or customers' own videos with permission.
+
+Edit and type: The caption sits in quotation marks: a claim, not a fact.
+Heading3: Line 8
+[IMG image24.jpg]
+Shots: A fast grid of cups; "1,250 twice a week" and "2,600 in one week" typed.
+
+Source: Stand-in cups filmed for the reel.
+
+Edit and type: Fastest run of the reel (0.2 to 0.3 s shots). Two big numbers.
+Heading3: Line 9
+[IMG image25.jpg]
+Shots: A list card: "1 Dot cake" highlighted above the four runners-up.
+
+Source: Real: Google's Year in Search page as a screenshot. Check it says No. 1 first.
+
+Edit and type: Card holds about 2.5 s: type to read.
+Heading3: Line 10
+[IMG image26.jpg]
+Shots: Hands boxing cups; the founder's quote on a card.
+
+Source: Stand-in hands. The quote verbatim, founder by role.
+
+Edit and type: Quote card. No name super.
+Heading3: Line 11
+[IMG image27.jpg]
+Shots: The single cup again; "of the customers, / by the customers, / for the customers", the last line in the accent colour.
+
+Source: Same cup as line 1.
+
+Edit and type: Payoff turns the stacked type from line 1. Then the mark.
+Heading2: Visual references
+Evidence, rights and research notes. Where a shot list here differs from the storyboard, the storyboard wins.
+Format rules read from the direction PDF (page "The famous speech, then the real story"): part one opens on a famous speech so attention holds; part two chips commentary in with real material. For an event, show news clippings; for a person, interviews. This idea is about an event, so part two is headlines and plain cards, not interviews.
+Notes were corrected by the FINAL section: no founding year on screen (2017 or 2019 disputed), say "top trending food search" never "most searched", no "America", customers' videos only with permission.
+Heading3: Evidence media
+All URLs below were opened in this session unless marked.
+ListParagraph: Chowhound, the ranking headline (opened)
+ListParagraph: URL: https://www.chowhound.com/2341926/this-simple-dessert-was-the-most-searched-food-item-of-2026-dot-cake/
+ListParagraph: Date: 10 Dec 2026, 9:06 a.m. EST. Byline Eugenia Lazaris. Owner: Chowhound (Static Media).
+ListParagraph: Capture: headline block only (headline plus byline and date), cropped tight. Do not use the hero photo (ice cream and cookies, third-party photo credit). The article's close-up dot cake image is also not ours.
+ListParagraph: Rights: screenshot of a headline as news commentary. Keep it brief and credit the outlet on screen.
+ListParagraph: Caveat: the headline says "Most-Searched". Our narration says "top trending food search". Show the headline as the source, and let the line on screen carry the correct wording.
+ListParagraph: NBC New York / TODAY, the price and the 8 million views (opened)
+ListParagraph: URL: https://www.nbcnewyork.com/entertainment/the-scene/dotcakes-are-everywhere-bakery-behind-them/6506939/?amp=1
+ListParagraph: Headline: "Dotcakes are everywhere. Here's what they are and the bakery behind them". By Joseph Lamour, TODAY. Published 30 May 2026. Owner: NBCUniversal local media.
+ListParagraph: Capture: (a) headline and byline; (b) the paragraph with $11 a cup at Butterfield Market, highlighted; (c) the sentence that a 22 May video has over 8 million views, highlighted; (d) the line on blocks-long queues.
+ListParagraph: Rights: headline and short highlighted excerpts as news commentary. Do not use the Getty hero photo. The page embeds TikToks; do not capture those embeds (belong to the creators).
+ListParagraph: Matador Network, Year in Search (opened)
+ListParagraph: URL: https://matadornetwork.com/read/google-search-trends-2026/
+ListParagraph: Headline: "Google Shared Unpublished 2026 Search Data With Us. Here's What Travelers Wanted." 9 Dec 2026. Owner: Matador Network.
+ListParagraph: Capture: the sentence calling dot cake "the top trending viral food of 2026", highlighted. Use this wording on screen because it is correct (trending, not volume).
+ListParagraph: Rights: excerpt as news commentary.
+ListParagraph: Google Year in Search 2026 post (opened by the researcher before; not reopened here)
+ListParagraph: URL: https://blog.google/products-and-platforms/products/search/year-in-search-2026/
+ListParagraph: Capture: page title and date only, as the peg. It does not show dot cake itself, so do not imply it does.
+ListParagraph: Owner: Google. Rights: title screenshot as commentary. Check Google's brand guidelines before showing the logo; safer to show text only.
+ListParagraph: OPEN ITEM: the No. 1 food ranking is single-sourced (Chowhound). Confirm on Google's own trends.withgoogle.com food list before publishing. Never opened.
+ListParagraph: Lincoln text, Bliss copy (opened)
+ListParagraph: URL: https://www.abrahamlincolnonline.org/lincoln/speeches/gettysburg.htm
+ListParagraph: The page shows the Bliss copy (1864, the only signed and dated version) and states Lincoln's text is public domain. Ours is the text, set fresh in Helvetica. Do not capture the site's page layout, photo or arrangement (site claims copyright on its own organisation).
+ListParagraph: Final sentence to set: "...that government of the people, by the people, for the people, shall not perish from the earth."
+ListParagraph: Rights: public domain text. No film or audio of the speech exists, so voice is a narrator over type.
+ListParagraph: Optional: manuscript image of the Nicolay copy, Library of Congress (page opened, image not viewed)
+ListParagraph: URL: https://www.loc.gov/exhibits/gettysburg-address/exhibition-items.html (credit: Manuscript Division, Library of Congress, Digital ID al0186p1)
+ListParagraph: Use: a slow push on the handwritten page under the type for the first 2 seconds. Item page loc.gov/item/2021762268 returned 403, so I could not read the item's rights field. Search results say the Lincoln Papers scans are public domain with credit line "Library of Congress, Manuscript Division, Abraham Lincoln Papers". The Nicolay copy is a different collection (Hay family donation), so confirm the item's Rights and Access box on loc.gov before use. If unconfirmed, skip it and use plain type.
+ListParagraph: Creator video passing 8 million views (NOT opened, not cleared)
+ListParagraph: The 22 May TikTok by the creator named in the NBC/TODAY piece. Do not name the creator on screen.
+ListParagraph: Do not use without written permission. Default: recreate as a plain card with the wording only, for example a phone-width card reading "8 million views" with "22 May" under it, and the NBC/TODAY headline next to it as the source.
+ListParagraph: Queue videos: same rule. Default is the TODAY sentence about queues, set as a card.
+ListParagraph: Bakery: do not show logo, shop photos or the founders without permission. Describe by role ("a Long Island bakery"). The "Funfetti in a cup" line was from search summaries only; not used.
+Heading3: Style references
+Platform note: Instagram returned only a caption and no frames for the format's own reference reel (https://www.instagram.com/reel/DdR32Wpy4mg/, opened, Lightyear Residency, 14 Sep 2026; caption "Tomorrow it begins."), and Vimeo and wyzowl returned bot checks or 403. So the entries below come from the articles that describe the examples; I did not watch any video. Each is one element only, and the writers/editors should watch the originals before borrowing.
+ListParagraph: Format reference, Lightyear Residency reel (URL above). Take only the structure from the PDF's description: famous quote lands in the first second, then a hard turn into the story. Nothing from its look.
+ListParagraph: Conan O'Brien farewell speech, kinetic type version (described at https://www.todaymade.com/blog/kinetic-typography-examples and https://wyzowl.com/kinetic-typography/; video not opened). Take: clean type in restrained palette with one accent, and the final zoom-out where the whole speech sits in one frame. For us: the whole Lincoln sentence on one card, then the camera pulls back to the headline stack.
+ListParagraph: Stephen Fry "Language" typography video (described at https://www.todaymade.com/blog/kinetic-typography-examples; not opened). Take: key words move to stress meaning, the rest of the line sits still. For us: "people" is the only word that changes, in hot pink, each time it comes back.
+ListParagraph: Pulp Fiction monologue typography (same article). Take: hard cuts and timed zooms on voice emphasis. Use sparingly: only for the three "of / by / for the people" hits. Do not take its high-contrast, shattering words, which are off-brand.
+ListParagraph: Google short film with a farmer, key phrases over real footage (same article). Take: text in sync with the voiceover over real material, quiet enough that the story leads. For us: part two, headline highlights landing on the narrator's words.
+Heading3: Shot list
+All type Helvetica, -60 tracking, never italic. Palette: near-black ground, deep plum panels, hot-pink accent for one word at a time. No gradients, orbs, mono caps, counters, em dashes. Beats are plain directions, the writers write the lines. Target about 45 to 55 seconds.
+ListParagraph: Open on the line (0 to 5 s). Near-black. The Lincoln sentence sets word by word in off-white, centered, big. Optional slow push on the manuscript page behind it at low opacity if cleared. Narrator reads it. On "people" each time, the word turns hot pink for a beat.
+ListParagraph: Turn to the viewer's point (5 to 9 s). Hard cut to off-white card, plum type, a short plain statement that customers can do your marketing. Static, no movement.
+ListParagraph: Customer video passes 8 million (9 to 16 s). Plain phone-width card on plum: the view figure ticks up to "8 million" and "22 May" under it. Beside it, the NBC/TODAY headline crop with the 8 million sentence highlighted in pink. No creator name. If permission is granted, replace the card with the actual video, 3 seconds max.
+ListParagraph: The bakery (16 to 23 s). Type on near-black: "a small Long Island bakery" with no year. Headline crop of NBC/TODAY slides in, hold on the byline and date. Nothing shown of the people.
+ListParagraph: The grocer and the price (23 to 30 s). Highlight on the $11 a cup sentence in the TODAY crop. The "$11" scales up alone, pink, then settles back into the article. Manhattan grocer named only as the source states it.
+ListParagraph: Queues form (30 to 37 s). Card with the TODAY queue sentences set as plain type, the "blocks-long" phrase highlighted. A simple row of small plum rectangles lines up left to right to suggest a line (no photos).
+ListParagraph: The list (37 to 46 s). Crop of the Chowhound headline, then the Matador sentence "top trending viral food of 2026" highlighted. Quiet beat, no motion except the highlight. Use "top trending" on screen next to it.
+ListParagraph: Close (46 to 52 s). Back to near-black. Two lines in the close, one word each change in pink ("cake" then "famous" colour change on voice). Then a plain card: Rosaville tagline "Know what to post next" and rosaville.ai. Product is not named earlier, since only the scripted explainer may name it. Check with the team whether this format may carry the tagline at all; if not, end on the second close line.
+Heading3: Rights and risks
+ListParagraph: Lincoln's words: public domain. The abrahamlincolnonline.org page design and photo are its own; do not capture them.
+ListParagraph: Headlines and short highlighted excerpts from Chowhound, NBC New York/TODAY and Matador: news commentary with credit. Keep crops small, no hero photos (third-party and Getty credits).
+ListParagraph: Creator TikToks and queue videos: do not use without permission. Do not name the creator on screen. Private people (bakery founders, customers) not named or shown. Recreate as plain wording cards.
+ListParagraph: Google logo and the Year in Search page: text title only. Ranking not confirmed on Google's own list, so hold publication until it is.
+ListParagraph: Wording risk: Chowhound headline says "Most-Searched"; narration and our type must say "top trending food search". Don't say "America" or "most searched" in our own type.
+ListParagraph: Dates: no founding year on screen (disputed). The viral moment was in May, the ranking in December; the script must not imply the video was recent.
+ListParagraph: The mother-daughter claim is unverified on pages we opened. Leave it out.
+ListParagraph: Style references were not watched (Instagram, Vimeo and wyzowl blocked me). Editors should watch before borrowing. Descriptions come from the roundup articles.
+ListParagraph: LOC manuscript rights field not read (403). Treat the image as optional until confirmed.
+Heading1: 5. Spotify's Wrapped Shorts, divided by the median
+Format: Scripted explainer (reel)
+Shape: About 60 seconds, AI voiceover, no face, 13 lines, at most 150 words. Numbers written as spoken.
+News peg: Spotify Wrapped 2026 launched 2 Dec. 21 Wrapped Shorts on Spotify's YouTube, 30 Nov to 12 Dec.
+Ending: Left open: the last word is WRAPPED.
+Why this plan: Ranked second by both judges, who ranked the three plans in opposite orders. It also had the most high-stakes questions (6).
+Heading2: Line plan
+The question that holds it: One of Spotify's Wrapped Shorts did 260 times its typical one: what made it happen, and what should you copy from it?
+What it pays off with: Not the 260x post: from outside you can't tell ad budget from fluke, so you set it aside. The post worth copying is the Wrapped Party Short that asked viewers who has the same top song, 4.4x Spotify's launch-week typical; the posts about the viewer beat the posts about Spotify. One account, one season, 21 posts: a lead, not a law.
+#
+What this line reveals
+It answers
+It must raise (stakes 0–3)
+Still held back
+1
+Event first: on 3 December, the day after Spotify Wrapped 2026 launched, one 15-second Short on Spotify's YouTube channel did 260 times what Spotify's typical Wrapped Short did.
+Opens the piece
+What made one Short do 260 times the others, and can you copy it? (2)
+which Short it was; how many Shorts Spotify posted; how 'typical' was measured; that it may not be learnable at all; the 4.4x post; Rosaville
+2
+The Short: 'BREAKING: Don Toliver thinks he's his own top artist.' By 15 December it had about 2.87 million views. Spotify posted 21 Wrapped Shorts between 30 November and 12 December; the rest got a few thousand to a few tens of thousands each.
+Q1 (partly: which Short)
+260 times what, exactly: what counts as Spotify's 'typical' Short? (1)
+the median figure; why it may not be learnable; the 4.4x post; Rosaville
+3
+Method on screen: all 21 posts in a spreadsheet, then the median of the other 20, not the average, because one monster post drags an average up. The median is about 11,000 views. 2.87 million divided by that is 260.
+Q2
+So what did this Short have that the 11,000-view ones didn't? (2)
+the ad-spend problem; the second-best post; Rosaville
+4
+The visible difference: it's written like a headline ('BREAKING:') around one named moment, an artist who thinks he's his own top artist.
+Q3
+Can a headline really explain 260 times? (2)
+that the number can't be explained from outside; the second-best post; Rosaville
+5
+Turn: no one can say. A brand Short at 260x could be ad budget or a fluke, and from outside you can't see ad spend. One post at 260x is a question, not a lesson, so it gets set aside.
+Q4, Q1 (partly: you can't copy this one)
+Then which of Spotify's other 20 Shorts is worth learning from? (2)
+which post it is; its multiple; what it did; Rosaville
+6
+Next best in the column: 'Who has the same top song? Play Wrapped Party...', posted on launch day, 2 December, 114,668 views, about 10x the median of the other 20.
+Q5
+Is it really beating the others, or did it just have longer to collect views? (2)
+the launch-week figure; the 4.4x; what the post asks
+7
+Fair check: the posts from 7 December on are younger and had less time. So compare launch week only, 30 November to 4 December: 11 other posts, median 26,321 views.
+Q6
+Against launch week alone, does the Wrapped Party Short still win? (2)
+the result, 4.4x
+8
+It does: 114,668 divided by 26,321 is 4.4x. Smaller than 260, but a number you can explain.
+Q7
+What did that post do that the rest of launch week didn't? (3)
+that it's a question to the viewer about their own Wrapped; the bottom posts
+9
+It asked the viewer about their own Wrapped: who has the same top song as you.
+Q8
+Is that a pattern, or one lucky question? (3)
+what the flattest posts were; the top-vs-bottom split
+10
+Line up the bottom: the flattest posts were plain announcements and behind-the-scenes, 1.7k to 2.8k views, including the Wrapped Party behind-the-scenes at 1,734. The post worth copying was about the viewer (your top song); the flat ones were about Spotify.
+Q9
+So is 'make it about the viewer' the rule? (3)
+the caveat; Rosaville
+11
+One account, one season, 21 posts: it's a lead, not a law. But the post to learn from was never the 260x one. It was the 4.4x that asked about your top song.
+Q10, Q1 (long loop)
+How would you find your own 4.4x without doing this by hand? (3)
+Rosaville's name; the comment word
+12
+This was done by hand in a spreadsheet. Rosaville is built to do it on your own posts: it finds the posts that beat your norm and says why, by hook, topic, format and style, each as a multiplier against your typical post. Know what to post next.
+Q11
+How do you get it? (3)
+the waitlist address; the comment word
+13
+The waitlist is at rosaville.ai; comment WRAPPED and you get the link. Ends on the word WRAPPED.
+Q12
+Which of your own posts is your 4.4x? (left open for the CTA) (3)
+the viewer's own outlier, left open on purpose
+Heading2: Notes for the writer
+ListParagraph: The 260x Short is the warning, not the hero. Say plainly that from outside you cannot see ad spend.
+ListParagraph: The hero is the Wrapped Party Short: 4.4x against launch week only. Explain the age check in one line.
+ListParagraph: Do not say "the top two posts were about you". Say only that the post worth copying asked about the viewer.
+ListParagraph: Rosaville is named only from line 12, with only the approved sentence: it finds the posts that beat your norm and says why, by hook, topic, format and style, each as a multiplier against your typical post. Know what to post next. Waitlist at rosaville.ai.
+ListParagraph: No pricing, platforms, data ingestion, AI features or launch date.
+ListParagraph: View counts change daily. Re-read them on the day of recording and redo the division.
+Heading2: Storyboard
+One key frame per line. Under each line the edit cuts about every half second, so each frame stands for a short run of shots.
+Heading3: Line 1
+[IMG image28.jpg]
+Shots: A Short on a phone; "260×" lands big.
+
+Source: Screen: the Spotify Short, recorded with its date visible.
+
+Edit and type: Big type, moment 1 (the claim).
+Heading3: Line 2
+[IMG image29.jpg]
+Shots: A wall of 21 tiles; one lit, labelled 2.87M.
+
+Source: Tiles drawn for the reel. Real thumbnails need care: Spotify owns them.
+
+Edit and type: The tile wall is the object of the reel: it returns in lines 6 and 10.
+Heading3: Line 3
+[IMG image30.jpg]
+Shots: Spreadsheet column of 21 counts; the median row boxed; "2.87M ÷ 11,000 = 260".
+
+Source: Screen recording of the real spreadsheet. Grey bars in the sketch stand for the counts.
+
+Edit and type: Numbers typed in the accent colour. No chart: the style shows numbers as type.
+Heading3: Line 4
+[IMG image31.jpg]
+Shots: Newsroom stand-in; "BREAKING:" big.
+
+Source: Stand-in: news desk stock.
+
+Edit and type: Big type, moment 2.
+Heading3: Line 5
+[IMG image32.jpg]
+Shots: Banknotes against dice; white flash and one inverted frame.
+
+Source: Stand-in stock: money, dice.
+
+Edit and type: Turn: flash plus inverted frame. Caption goes black.
+Heading3: Line 6
+[IMG image33.jpg]
+Shots: Back to the wall: the 260 tile set aside, the Wrapped Party tile lit; "10×".
+
+Source: Drawn tiles plus the Short's title as text.
+
+Edit and type: The 260 tile dims: set aside, not deleted.
+Heading3: Line 7
+[IMG image34.jpg]
+Shots: Calendar strip 30 Nov to 12 Dec, launch week lit; "26,321".
+
+Source: Drawn calendar.
+
+Edit and type: Fair check, said plainly. Medium pace.
+Heading3: Line 8
+[IMG image35.jpg]
+Shots: "114,668 ÷ 26,321" then "4.4×" huge.
+
+Source: Type only.
+
+Edit and type: Big type, moment 3 (the number). Hold about 2.5 s.
+Heading3: Line 9
+[IMG image36.jpg]
+Shots: A party, phones up in hands.
+
+Source: Stand-in stock: crowd with phones ("everyone" run).
+
+Edit and type: Fast "everyone" run, 0.2 s shots.
+Heading3: Line 10
+[IMG image37.jpg]
+Shots: The tile wall in black and white, the bottom four lit: 2.8k to 1,734.
+
+Source: Drawn tiles.
+
+Edit and type: Black and white for the flat posts.
+Heading3: Line 11
+[IMG image38.jpg]
+Shots: Black card: "a lead, not a law".
+
+Source: Type card.
+
+Edit and type: The stop: about 2 s, nothing else moves.
+Heading3: Line 12
+[IMG image39.jpg]
+Shots: A Rosaville mock: one post and its four reasons, each with a multiplier.
+
+Source: Mock screen in Rosaville colours, example numbers marked as such.
+
+Edit and type: The only frame on brand paper. Approved product sentence only.
+Heading3: Line 13
+[IMG image40.jpg]
+Shots: "WRAPPED" big on black; waitlist line under it.
+
+Source: Type card, then the Rosaville mark on black for 1.5 to 3 s.
+
+Edit and type: End on the word. Never a dead hold.
+Heading2: Visual references
+Evidence, rights and research notes. Where a shot list here differs from the storyboard, the storyboard wins.
+Research limits: YouTube pages and Forbes Brasil blocked or truncated automated reads, Instagram showed no visual detail, and one design gallery returned 403. Items marked NOT OPENED were not read by me and need a human check before use.
+Heading3: Evidence media
+ListParagraph: Spotify Shorts grid (the list of 21)
+ListParagraph: URL: https://www.youtube.com/@Spotify/shorts (opened; the read returned only the page title, no Shorts data. Counts below come from the researched notes, read from the page on 15 Dec).
+ListParagraph: Capture: screen recording by a human in Chrome, scrolling the Shorts tab from 30 Nov to 12 Dec posts, with view counts visible. Re-read counts on the day of editing; they move.
+ListParagraph: Date: 30 Nov to 12 Dec 2026, counts as of 15 Dec. Owner: Spotify.
+ListParagraph: Rights: screen recording of a public channel page with thumbnails, used as commentary on public view counts. Low risk, but keep thumbnails brief and do not use the clips themselves. Not cleared by Spotify.
+ListParagraph: The outlier Short, title and counter only
+ListParagraph: URL: https://www.youtube.com/shorts/gXu0Ot-_Iis (opened; title confirmed: "BREAKING: Don Toliver thinks he's his own top artist. And he's owning it." Views, likes and date did not load for me. Notes give 2,868,132 views and 19,113 likes on 15 Dec, posted 3 Dec).
+ListParagraph: Capture: the title line and view counter only. Do not play or reuse the 15-second video.
+ListParagraph: Owner: Spotify (artist likeness belongs to the artist). Rights: title and counter as commentary is fine; the footage and the artist's image: do not use. Recreate as a plain card with the title text.
+ListParagraph: The Wrapped Party Short (the hero)
+ListParagraph: URL: same channel Shorts tab (https://www.youtube.com/@Spotify/shorts), title "Who has the same top song? Play Wrapped Party..." posted 2 Dec, 114,668 views per notes. Direct link not opened.
+ListParagraph: Capture: title and view count only, as a plain card or grid crop.
+ListParagraph: Rights: same as item 1.
+ListParagraph: Fortune headline for the peg
+ListParagraph: URL: https://fortune.com/2026/12/03/spotify-wrapped-2026-bad-bunny-marketing/ (opened).
+ListParagraph: Headline: "Spotify Wrapped 2026: Bad Bunny wins a record fifth time as the recap doubles as a marketing engine". Byline Fernanda Tronco, 3 Dec 2026, 1:04 PM ET. States Spotify rolled out Wrapped 2026 on 2 Dec.
+ListParagraph: Capture: headline and date line only, cropped tight, with the source name visible.
+ListParagraph: Owner: Fortune. Rights: screenshot of a headline as news commentary, attributed. Do not use the article image or body text.
+ListParagraph: Forbes Brasil share record
+ListParagraph: URL: https://forbes.com.br/forbes-tech/2026/12/spotify-wrapped-atinge-recorde-de-635-milhoes-de-compartilhamentos-em-24-horas/ (returned 403, NOT OPENED by me; the 635M+ shares in 24 hours figure is from the notes only).
+ListParagraph: Use only if a human opens it, confirms the headline, and screenshots the headline. Owner: Forbes Brasil. Otherwise drop it; it is not needed for the script.
+ListParagraph: The spreadsheet (made by us)
+ListParagraph: Not external. Build a plain 21-row sheet from the notes table: date, short title, views, views divided by median. This is our own work, so no rights issue. Show shortened titles only.
+Heading3: Style references
+ListParagraph: Kallaway, "/analyze" reel (the format's own reference). URL opened: https://www.instagram.com/reel/DZU1D_8OI62/ . The page gave only the caption and counts (about 33K likes, 31.4K comments, most comments the single comment word), not the visuals. Take one thing: the comment-word close, where the whole comment section is one word. Do not copy the layout; I could not see it.
+ListParagraph: Superside, "25 explainer videos" (design gallery). URL opened: https://www.superside.com/blog/25-explainer-videos . Take from the Monday.com example: automations that snap into place and dashboards that refresh, as the model for a column filling in with multiples one row at a time. This is product explainer work, not social, so borrow motion only.
+ListParagraph: Superside, Clever Devices example (same page). Take: live numbers synced to the voice, as the model for the median being circled while the voiceover says "median".
+ListParagraph: Atlassian Loom explainer guide https://www.atlassian.com/blog/loom/explainer-videos : listed in search results, NOT OPENED. A human should check it for screen-recorded step pacing before relying on it.
+ListParagraph: Descript explainer guide https://www.descript.com/blog/article/what-is-an-explainer-video-create-compelling-explainer-videos : listed in search results, NOT OPENED. Same caveat.
+Gap: I did not find a live Reel or carousel in this exact format whose visuals I could read. A human with a logged-in Instagram should save 3 to 5 "steps on screen" reels for pacing reference.
+Heading3: Shot list
+All type: Helvetica, -60 tracking, never italic. Palette: near-black background, deep plum panels, hot-pink for the one number being talked about, off-white text. No gradients, no orbs, no monospace caps, no step counters, no em dashes. Beats are facts, not finished lines; writers write the voiceover.
+ListParagraph: Hook. Near-black frame. Large off-white text: "21 Shorts". Then the grid card of Spotify's Shorts drops in. A hot-pink "260x" appears and gets a thin plum strike-through, to show it is the warning, not the hero.
+ListParagraph: List them. Screen recording of the Shorts tab scrolling, slowed, then cut to the 21-row sheet on off-white. Rows type in with date, short title, views. Only titles and numbers, no thumbnails of people.
+ListParagraph: Median, not average. Sheet re-sorts by views. The middle row slides into a plum highlight band. Text: "median", with the figure (about 11,000, from the notes).
+ListParagraph: Divide. New column fills top to bottom with multiples. Numbers count up and settle. The 260x row turns hot-pink.
+ListParagraph: Set the outlier aside. The 260x row slides out of the sheet onto a separate plum card with the words "ad budget or fluke? can't see from outside". Fortune headline crop slides in as the peg, with the date.
+ListParagraph: Top vs bottom. Split screen. Left card (hot-pink edge): Wrapped Party title with 4.4x. Right card (plain): the flat posts about Spotify itself, 1.7k to 2.8k views. One line each of text; the viewer-addressed posts versus the about-us posts.
+ListParagraph: Payoff. Everything clears to near-black. One large line of text on screen, written by the writers. Small caption: "one account, one season: a lead, not a law."
+ListParagraph: Rosaville. Off-white card with the Rosaville wordmark, tagline "Know what to post next", and "rosaville.ai". Plain, no UI mock beyond a simple multiplier list built from our own sheet. Do not show any feature that is not in the allowed Rosaville facts (no pricing, platforms, AI claims, dates).
+ListParagraph: Close. Hot-pink comment word "WRAPPED" on near-black.
+Heading3: Rights and risks
+ListParagraph: Spotify is a large brand: show public view counts and titles as commentary; never use the Shorts footage, artist images or the Wrapped design.
+ListParagraph: The artist named in the outlier title is a public figure but the title is Spotify's text. Keep it as a text card; do not use the artist's face.
+ListParagraph: Paid versus organic for the 260x cannot be proven; the script must say it cannot be seen from outside. Counts change daily; re-read on the day of publishing and fix the numbers.
+ListParagraph: My reads of YouTube and Forbes Brasil failed, so the counts rely on the research notes (read 15 Dec by earlier work, with the Fortune date confirmed by me).
+ListParagraph: Backup D4 (UK solar channel) needs the owner's OK before any media is used; nothing gathered for it.
+Heading1: Brand sheet
+Measured from the Meet and Launch films. It governs the carousel and any Rosaville frame in the reels.
+For human editors. Taken from the two finished films, measured with video-analysis/analyze.mjs and checked against the film and site source in projects/rosaville (read only).
+ListParagraph: Meet (Rosaville_Meet_16x9.mp4): 17 s, 1920 x 1080. Bright: hot pink, violet and coral on blush-white paper, plus one dark night scene.
+ListParagraph: Launch (Rosaville_Launch_9x16_Waitlist.mp4): 21.6 s, 1080 x 1920. Quiet: one plum and its tints on pale pink paper, ends on the serif wordmark and a "Join the waitlist" button.
+Rule of thumb: plum is the brand, pink is the party. The plum system comes straight from rosaville.ai and is the default. The pink and violet system was redrawn for Meet and is not on the site, so keep it for hype moments.
+Heading2: 1. Palette
+Heading3: Shared base (both films)
+Role
+Hex
+Notes
+Paper
+#fffafb
+Blush white, never pure #ffffff as a background
+Ink
+#14081e
+All dark type, the CTA button. Never pure black
+Muted ink
+#4d4456
+Small labels, captions
+White
+#ffffff
+Type on plum, on pink fields and on the night scene
+Heading3: Plum system (Launch, the default)
+Role
+Hex
+Notes
+Plum, logo
+#8e0f66
+The mark as it shows in the film (measured about #8a0e66)
+Plum, UI accent
+#961e68
+Site token: highlight bars, chart line, the dot on "WHY?"
+Deep plum
+#7d1857
+Pressed or dark state
+Night plum
+#4d0f37
+Darkest tile, white type on it
+Tint 6
+#ae4d89
+Thin icons and strokes
+Tint 5
+#c77dab
+Mid tile, rings
+Tint 4
+#d9a7c6
+Light tile, haze
+Tint 3
+#ead2df
+Paper shade, lower half of frame
+Tint 2
+#f1dfe9
+Paper shade
+Tint 1
+#f6ebf1
+Paper shade, top of frame
+The four reasons are always four shades of the one plum: Hook #961e68, Topic #4d0f37, Format #c77dab, Style #d9a7c6. White type on Hook and Topic, ink on Format and Style. Measured on screen: 57 % #f6ebf0 paper, 31 % #e6ccdb paper shade, saturation 0.09. The frame is almost all paper, and plum is used in small, sharp amounts.
+Heading3: Pink system (Meet, hype only)
+Role
+Hex
+Notes
+Hot pink
+#f758a7
+As it renders (source #ff4fa8). 13 % of the film; full-bleed fields and spheres
+Violet
+#a08bff
+Logo field and haze (renders #a98cf8)
+Deep violet
+#7a5cff
+Spheres in the night scene
+Coral
+#ff9672
+Warm core of the bloom (renders #fc838a)
+Blush
+#ffc4e0
+Soft fill between pink and paper
+Night
+#14081e
+The dark scene renders as #200c2a to #2b072d with haze
+Gradient direction is always violet, then pink, then coral, cool to warm, left to right or top to bottom (the word "Meet", the logo bloom, the "Clearer" field).
+Heading3: Which to use where
+ListParagraph: Plum: product and UI posts, data and "why it worked" posts, tips, end cards, every CTA, anything 4:5 in the feed. Default for all posts.
+ListParagraph: Pink: launch teasers, announcements, one big kinetic word ("Meet", "Clearer"). At most one pink field per post, then back to paper.
+ListParagraph: Never mix plum UI with pink fields in one post. Both share paper, ink and the mark, so a series can move between them post to post.
+Heading2: 2. Type
+ListParagraph: All film type: Helvetica, tracking -60 (-0.06 em). Never italic or slanted, not even numbers. On the Linux machine use Nimbus Sans (same widths); the Mac draws Helvetica.
+ListParagraph: Weights: Bold 700 for headlines, big words, numbers and the CTA. Regular 400 only for small connecting lines (Meet: "Most creators on social media", "guess what to post", "Join", "tracking").
+ListParagraph: Case: sentence case, full stop at the end of a headline ("Know what to post."). Caps only for one-word shouts ("WHY?").
+ListParagraph: Sizes against the frame:
+ListParagraph: 9:16: headline 84 px of 1080 wide, two lines, line height about 1.03 (baselines 86 px apart). CTA 54 px. One-word shout about 150 to 160 px.
+ListParagraph: 16:9: big word 300 to 470 px of 1080 high; small line 66 to 98 px; counter 340 px.
+ListParagraph: Colour: ink on paper; white on plum, pink and night. Big pink-system words may carry the violet to coral gradient.
+ListParagraph: Line breaks: short lines, two at most, broken by sense ("Know what / to post next.").
+Heading3: Wordmark (separate from film type)
+ListParagraph: Official wordmark is the serif one from the site (site/rosaville-wordmark.png): "Rosaville" in an ink serif (#14081e) beside the four-petal mark in plum #8e0f66. Launch uses this one on its end card. Use it on every end card and in any plum post. Never retype it in Helvetica or any other face. Place the image.
+ListParagraph: Meet's sans lockup (mark plus "Rosaville" in Helvetica Bold, all white on the violet and pink bloom) belongs to the pink system only, and only on a coloured field. Do not use it on paper.
+ListParagraph: The mark alone (four petals, clockwise Format, Hook, Style, Topic) may sit inline in a line of text at cap height (Meet 1.9 s: "Most creators [mark] on social media") or large and cropped at 10 % opacity behind the end card (Launch).
+Heading2: 3. Layout and safe margins
+Both films keep one idea per frame and lots of empty paper.
+Heading3: 9:16 (1080 x 1920), from Launch
+ListParagraph: Grid: margins 90 px left and right, four columns of 210 px, gutters 20 px (90 + 4 x 210 + 3 x 20 + 90 = 1080).
+ListParagraph: Type sits flush left on the 90 px margin. Headlines in the upper third, objects (tiles, chart line) below and to the right.
+ListParagraph: End card: mark and wordmark around y 800, headline at y 990 and 1076, button at y 1200. All content between y 740 and 1260.
+ListParagraph: Platform overlays (platform conventions, not measured from the films): keep words and logo out of the top 250 px, the bottom 420 px and the right 140 px (buttons). For the profile grid, which shows the middle 3:4 (1080 x 1440), keep the headline inside y 240 to 1680.
+Heading3: 4:5 (1080 x 1350), no film exists, so this applies the same grid
+ListParagraph: Same 90 px side margins and four-column grid. Keep 90 px top and bottom as well.
+ListParagraph: The profile grid may show only the middle 3:4 (about 1012 x 1350), so keep text more than 120 px from the left and right edges.
+ListParagraph: Headline top-left, one object or number in the middle, the wordmark bottom-left only on a last slide.
+Heading3: 16:9, from Meet
+ListParagraph: Everything is centred on one line, at the middle of the frame. Hazes and spheres stay at the edges and crop off-frame.
+Heading2: 4. Numbers and multipliers
+ListParagraph: Multiplier: one decimal and the real multiplication sign: 3.0×, 1.1×, 2.8×. Never "3x", never "300 %". Bold, ink, with a small Regular label under it: "your typical post".
+ListParagraph: Rows: reason, value, multiplier in a table (Format / 30 to 40s / 1.0×). The winning row gets a plum #961e68 bar with white type, and the others stay white with ink.
+ListParagraph: Bars: "Typical" as a pale dashed tint, the result as a solid plum bar beside it.
+ListParagraph: Big counters (Meet): Helvetica Bold, thousands comma (18,900), ink with a slight plum tint. The number rolls up and changes once per frame, so blur never mixes two numbers. A pink chart line draws in underneath, with a violet to pink gradient fill.
+ListParagraph: Label every figure with what it is and that it is an example ("median views", "example cohort from rosaville.ai"). The site does not claim a style causes a result, so never promise growth.
+ListParagraph: Only Rosaville's own example figures. Never show another account's view counts. Show other accounts only as multiples.
+Heading2: 5. Motion
+Heading3: How type enters
+ListParagraph: Rise (Launch, the house move): each letter slides up into place from under an invisible line (masked), 0.42 s each, starting 0.024 s apart, fast start and soft landing (expo-out). The second line starts 0.08 s after the first.
+ListParagraph: Word by word (Meet): words join one at a time on the beat, each 0.12 to 0.2 s, rising 16 to 30 px as they fade in.
+ListParagraph: Typed (Meet): a short line typed letter by letter with a thin pink cursor, then framed by two big gradient brackets.
+ListParagraph: Scatter (Meet): letters arrive from slightly different heights, 0.022 s apart ("tracking").
+ListParagraph: Exits: speed up as they leave (ease out of frame, often a slight shrink to 0.7 to 0.76). Nothing fades out slowly.
+Heading3: Cut rhythm
+ListParagraph: Launch: no hard cuts. One continuous shot. Each scene turns into the next through an object: the dot falls into a sphere and the camera flies into it, a post card shrinks into a ring, the ring curls into four petals, the petals become the mark. Cut to 138 bpm: one bar is 1.304 s, and lines land on the bar or half bar.
+ListParagraph: Meet: 3 hard cuts (6.93 s, 8.83 s, 16.4 s), each a full change of colour world (paper, then the violet logo field, then night and pink, then paper). Inside a world, words change every 0.15 to 0.5 s.
+ListParagraph: Holds: the longest calm moment in both films is 1.5 s. Read-time holds go on the logo and the end card only.
+ListParagraph: Sound: in Meet, 61 % of fast picture moments have a sound hit within 0.1 s (a random moment would in 23 %), so effects follow the picture. In Launch the measure shows no link (11 % against 10 %). (Sound measured, not listened to.)
+ListParagraph: Fast moves get motion blur, not strobing copies.
+Heading2: 6. Texture and light
+ListParagraph: Paper, not flat colour. Launch paper has slow, soft diagonal light folds that move through the tints (#fffafb to #d9a7c6), lighter at the top. The corners are 17 levels brighter than the centre.
+ListParagraph: Haze: big soft radial blooms of pink (Meet) or tint 4 (Launch) at the frame edges, drifting slowly. They are never sharp shapes.
+ListParagraph: Gloss: spheres and tiles have a soft highlight and a soft plum-tinted shadow. One light flare per film at most (Meet, 10.2 s).
+ListParagraph: Grain: a fine dither only (Launch grain 0.06 plus dither 2.5, Meet dither 1.6 in source). The measure shows 0 levels after compression. No visible film grain, no bloom on paper (it washes the plum out).
+Heading2: 7. Do not
+ListParagraph: Do not use italics, slanted numbers, or any face other than Helvetica for film type.
+ListParagraph: Do not retype the wordmark. Place the serif image, and keep the sans lockup for pink fields only.
+ListParagraph: Do not use pure black or pure white as a background. Use ink #14081e and paper #fffafb.
+ListParagraph: Do not mix plum UI and hot pink fields in one post.
+ListParagraph: Do not use more than one pink field per post, and do not put plum type on pink.
+ListParagraph: Do not write "3x" or percentages for multipliers. Use 3.0×.
+ListParagraph: Do not show figures without a label, or promise growth.
+ListParagraph: Do not show another account's covers, names, view counts or exact lines (the Launch film's opening and "why it worked" sections contain some; do not reuse those frames). Rebuild them as plain mocks and show only multiples.
+ListParagraph: Do not centre type in 9:16 or 4:5. Use flush left on the 90 px margin (centring is for 16:9 only).
+ListParagraph: Do not use slow fades, drop shadows on type, outlines or emoji.
+ListParagraph: Do not hold any non-final frame longer than about 1.5 s.
+Heading1: After drafting
+Send the drafts back. The loop engine can check each one without rewriting it: a structure check for lines that answer or raise nothing, blind readers who see one line at a time, and a fact check of the final lines.

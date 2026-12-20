@@ -1,0 +1,38 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Render progress</title>
+<style>
+  body { margin: 0; height: 100vh; display: grid; place-items: center; background: #F5F1E6; color: #152266; font: 500 18px/1.4 system-ui, sans-serif; }
+  .box { width: min(640px, 86vw); }
+  h1 { font-size: 22px; margin: 0 0 14px; }
+  .bar { height: 26px; border-radius: 13px; background: #e2dccb; overflow: hidden; }
+  .fill { height: 100%; width: 0; background: #CE2030; border-radius: 13px; transition: width .4s; }
+  .row { display: flex; justify-content: space-between; margin-top: 10px; font-variant-numeric: tabular-nums; }
+  .big { font-size: 34px; font-weight: 700; }
+</style>
+<div class="box">
+  <h1>Planet Normal outro: rendering</h1>
+  <div class="bar"><div class="fill" id="fill"></div></div>
+  <div class="row"><span class="big" id="fr">0 / 174 frames</span><span class="big" id="pct">0%</span></div>
+  <div class="row"><span id="caps"></span><span id="eta"></span></div>
+</div>
+<script>
+const TOTAL = 1044, SUB = 6, hist = [];
+async function tick() {
+  try {
+    const html = await (await fetch('out/sub/?' + Date.now())).text();
+    const have = new Set([...html.matchAll(/href="s_(\d{5})\.png"/g)].map(m => +m[1]));
+    let n = 0; while (have.has(n)) n++;           // captures finished in order, so count up to the first gap
+    const now = Date.now(); hist.push([now, n]); while (hist.length > 12) hist.shift();
+    const [t0, n0] = hist[0], rate = hist.length > 1 ? (n - n0) / ((now - t0) / 1000) : 0;
+    const done = n >= TOTAL;
+    fill.style.width = (100 * n / TOTAL) + '%';
+    fr.textContent = `${Math.floor(n / SUB)} / 174 frames`;
+    pct.textContent = Math.floor(100 * n / TOTAL) + '%';
+    caps.textContent = `${n} of ${TOTAL} captures (6 per frame for motion blur)`;
+    eta.textContent = done ? 'Render finished, adding music' : rate > 0 ? `about ${Math.ceil((TOTAL - n) / rate / 60)} min left` : '';
+  } catch (e) { eta.textContent = 'waiting for render'; }
+  setTimeout(tick, 2000);
+}
+tick();
+</script>

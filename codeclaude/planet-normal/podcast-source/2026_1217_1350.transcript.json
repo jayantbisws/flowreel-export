@@ -1,0 +1,1384 @@
+{
+ "file": "2026_1217_1350.WAV",
+ "segs": [
+  {
+   "from": 0,
+   "to": 1,
+   "text": "That's great.",
+   "pitch": 107,
+   "voice": "M"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "text": "Great.",
+   "pitch": 118,
+   "voice": "M"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "text": "I mean, you don't, you don't, I mean.",
+   "pitch": 229,
+   "voice": "F"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "text": "No, I think it's right.",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 5,
+   "to": 7,
+   "text": "But you're not going to be doing too long.",
+   "pitch": 129,
+   "voice": "M"
+  },
+  {
+   "from": 7,
+   "to": 12,
+   "text": "So is there anything in the instructions at the end that needs to be different from the",
+   "pitch": 200,
+   "voice": "F"
+  },
+  {
+   "from": 12,
+   "to": 13,
+   "text": "one?",
+   "pitch": 116,
+   "voice": "M"
+  },
+  {
+   "from": 13,
+   "to": 14,
+   "text": "No, I've updated it.",
+   "pitch": 222,
+   "voice": "F"
+  },
+  {
+   "from": 14,
+   "to": 17,
+   "text": "Can you just slide the closer to the desk?",
+   "pitch": 118,
+   "voice": "M"
+  },
+  {
+   "from": 17,
+   "to": 18,
+   "text": "Yeah, of course.",
+   "pitch": 186,
+   "voice": "F"
+  },
+  {
+   "from": 18,
+   "to": 19,
+   "text": "Yeah, that's okay.",
+   "pitch": 121,
+   "voice": "M"
+  },
+  {
+   "from": 19,
+   "to": 20,
+   "text": "Yeah, that's okay.",
+   "pitch": 258,
+   "voice": "F"
+  },
+  {
+   "from": 20,
+   "to": 21,
+   "text": "Yeah, that's okay.",
+   "pitch": 211,
+   "voice": "F"
+  },
+  {
+   "from": 21,
+   "to": 23,
+   "text": "Yeah, that's okay.",
+   "pitch": 205,
+   "voice": "F"
+  },
+  {
+   "from": 23,
+   "to": 24,
+   "text": "Okay.",
+   "pitch": 0,
+   "voice": "?"
+  },
+  {
+   "from": 24,
+   "to": 32,
+   "text": "Yeah, it's all on here, don't you? Yeah. Okay.",
+   "pitch": 118,
+   "voice": "M"
+  },
+  {
+   "from": 32,
+   "to": 36,
+   "text": "Great. Well, I don't mind you. Do you want to...",
+   "pitch": 222,
+   "voice": "F"
+  },
+  {
+   "from": 36,
+   "to": 38,
+   "text": "Yeah.",
+   "pitch": 400,
+   "voice": "F"
+  },
+  {
+   "from": 38,
+   "to": 40,
+   "text": "Yeah, let's do this.",
+   "pitch": 95,
+   "voice": "M"
+  },
+  {
+   "from": 42,
+   "to": 47,
+   "text": "Maybe you didn't need the ultra-delete content, did you? No, no, no, no, thank you.",
+   "pitch": 110,
+   "voice": "M"
+  },
+  {
+   "from": 47,
+   "to": 48,
+   "text": "Right, okay.",
+   "pitch": 400,
+   "voice": "F"
+  },
+  {
+   "from": 48,
+   "to": 55,
+   "text": "So we've got the Bob the Bard here, but then we've also got Bob the Bard at the end.",
+   "pitch": 131,
+   "voice": "M"
+  },
+  {
+   "from": 55,
+   "to": 59,
+   "text": "No, no, no, no, this is the old one, yeah.",
+   "pitch": 127,
+   "voice": "M"
+  },
+  {
+   "from": 59,
+   "to": 63,
+   "text": "So we could do Charlie Laura, they're not.",
+   "pitch": 235,
+   "voice": "F"
+  },
+  {
+   "from": 63,
+   "to": 64,
+   "text": "Fiona?",
+   "pitch": 121,
+   "voice": "M"
+  },
+  {
+   "from": 64,
+   "to": 65.12,
+   "text": "Fiona.",
+   "pitch": 205,
+   "voice": "F"
+  },
+  {
+   "from": 65.12,
+   "to": 66.72,
+   "text": "And then some substats.",
+   "pitch": 127,
+   "voice": "M"
+  },
+  {
+   "from": 66.72,
+   "to": 70.6,
+   "text": "Yeah, well, let's do some substats and then do Bob the Bard.",
+   "pitch": 160,
+   "voice": "M"
+  },
+  {
+   "from": 70.6,
+   "to": 71.6,
+   "text": "Yeah, okay.",
+   "pitch": 0,
+   "voice": "?"
+  },
+  {
+   "from": 75.6,
+   "to": 76.6,
+   "text": "Sorry.",
+   "pitch": 195,
+   "voice": "F"
+  },
+  {
+   "from": 76.6,
+   "to": 77.6,
+   "text": "Right.",
+   "pitch": 250,
+   "voice": "F"
+  },
+  {
+   "from": 82.8,
+   "to": 85,
+   "text": "But there's, you're going to have to follow in here right?",
+   "pitch": 116,
+   "voice": "M"
+  },
+  {
+   "from": 85,
+   "to": 89,
+   "text": "Yeah, but this one, this Bob the Bar has been crossed out.",
+   "pitch": 127,
+   "voice": "M"
+  },
+  {
+   "from": 89,
+   "to": 91,
+   "text": "I'll listen to this Bob the Bar has been crossed out.",
+   "pitch": 107,
+   "voice": "M"
+  },
+  {
+   "from": 91,
+   "to": 94,
+   "text": "Okay, well let's, you read that in the end.",
+   "pitch": 229,
+   "voice": "F"
+  },
+  {
+   "from": 100,
+   "to": 102,
+   "text": "Now I'll try to listen to emails.",
+   "pitch": 200,
+   "voice": "F"
+  },
+  {
+   "from": 102,
+   "to": 103,
+   "text": "Please keep coming.",
+   "pitch": 170,
+   "voice": "F"
+  },
+  {
+   "from": 103,
+   "to": 104,
+   "text": "We learn so much from you.",
+   "pitch": 205,
+   "voice": "F"
+  },
+  {
+   "from": 104,
+   "to": 110,
+   "text": "The citizens of Planet Normal. And that indeed is our new email address for emails that you",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 110,
+   "to": 115,
+   "text": "want us to read out. Citizens at planetnormal.co.uk.",
+   "pitch": 133,
+   "voice": "M"
+  },
+  {
+   "from": 115,
+   "to": 120,
+   "text": "This is from Charlie Deerco Pilots. Welcome to your new launch pad. I'm confident that now",
+   "pitch": 258,
+   "voice": "F"
+  },
+  {
+   "from": 120,
+   "to": 122,
+   "text": "the shocks are off, the wheels of the rocket trolley,",
+   "pitch": 235,
+   "voice": "F"
+  },
+  {
+   "from": 122,
+   "to": 125,
+   "text": "word will spread and we will all be able to find you again.",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 125,
+   "to": 126,
+   "text": "I do hope so.",
+   "pitch": 157,
+   "voice": "M"
+  },
+  {
+   "from": 126,
+   "to": 129,
+   "text": "Our stokers stand ready to help, get up the pressure,",
+   "pitch": 235,
+   "voice": "F"
+  },
+  {
+   "from": 129,
+   "to": 133,
+   "text": "need to leave this earth's increasingly weak gravity",
+   "pitch": 216,
+   "voice": "F"
+  },
+  {
+   "from": 133,
+   "to": 137,
+   "text": "so we can voyage at right angles to unreason as ever,",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 137,
+   "to": 140,
+   "text": "once more to the last redoubt of sanity.",
+   "pitch": 160,
+   "voice": "M"
+  },
+  {
+   "from": 140,
+   "to": 142,
+   "text": "Planet Normal, mind you, says Charlie,",
+   "pitch": 250,
+   "voice": "F"
+  },
+  {
+   "from": 142,
+   "to": 144,
+   "text": "with how things are under our andy,",
+   "pitch": 170,
+   "voice": "F"
+  },
+  {
+   "from": 144,
+   "to": 145.64,
+   "text": "I think all",
+   "pitch": 178,
+   "voice": "F"
+  },
+  {
+   "from": 145.64,
+   "to": 150,
+   "text": "we might need to do is tap the vents of steam from Alison's ears.",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 150,
+   "to": 151,
+   "text": "I've seen it!",
+   "pitch": 250,
+   "voice": "F"
+  },
+  {
+   "from": 151,
+   "to": 152,
+   "text": "I've seen it!",
+   "pitch": 296,
+   "voice": "F"
+  },
+  {
+   "from": 152,
+   "to": 153,
+   "text": "You've noticed?",
+   "pitch": 216,
+   "voice": "F"
+  },
+  {
+   "from": 153,
+   "to": 155.12,
+   "text": "She's boiling this week.",
+   "pitch": 178,
+   "voice": "F"
+  },
+  {
+   "from": 155.12,
+   "to": 158.04,
+   "text": "How exciting says Charlie to launch once more.",
+   "pitch": 167,
+   "voice": "F"
+  },
+  {
+   "from": 158.04,
+   "to": 162.44,
+   "text": "I look forward to the new guests on the bridge with you, especially to find out more of the",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 162.44,
+   "to": 163.44,
+   "text": "real George.",
+   "pitch": 211,
+   "voice": "F"
+  },
+  {
+   "from": 163.44,
+   "to": 164.44,
+   "text": "Oh George.",
+   "pitch": 121,
+   "voice": "M"
+  },
+  {
+   "from": 164.44,
+   "to": 166.12,
+   "text": "I'll see Grant Saws within the NHS. And H.S. would definitely going to unveil George's eyes and ears. with you, especially to find out more of the real George George was a secret source within",
+   "pitch": 148,
+   "voice": "M"
+  },
+  {
+   "from": 166.12,
+   "to": 167.12,
+   "text": "the NHS.",
+   "pitch": 151,
+   "voice": "M"
+  },
+  {
+   "from": 167.12,
+   "to": 171.36,
+   "text": "The Stink of Planet Normal.",
+   "pitch": 157,
+   "voice": "M"
+  },
+  {
+   "from": 171.36,
+   "to": 175.8,
+   "text": "So woohoo, says Charlie, we're off again to the sanity of Planet Normal.",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 175.8,
+   "to": 179.2,
+   "text": "Bon voyage is ahead, lovely Charlie, thank you.",
+   "pitch": 170,
+   "voice": "F"
+  },
+  {
+   "from": 179.2,
+   "to": 183,
+   "text": "This is from Laura Doddsworth, a very distinguished author.",
+   "pitch": 148,
+   "voice": "M"
+  },
+  {
+   "from": 183,
+   "to": 184.8,
+   "text": "Friend of ours.",
+   "pitch": 123,
+   "voice": "M"
+  },
+  {
+   "from": 184.8,
+   "to": 185,
+   "text": "Friend of ours, one of distinguished author, friend of ours.",
+   "pitch": 133,
+   "voice": "M"
+  },
+  {
+   "from": 185,
+   "to": 189.08,
+   "text": "One of her books is State of Fear, another is Free Your Mind.",
+   "pitch": 133,
+   "voice": "M"
+  },
+  {
+   "from": 189.08,
+   "to": 192.76,
+   "text": "She says to us, Planet Normal has created a truly unique blend",
+   "pitch": 151,
+   "voice": "M"
+  },
+  {
+   "from": 192.76,
+   "to": 195.6,
+   "text": "of incisive commentary, wit and warmth.",
+   "pitch": 129,
+   "voice": "M"
+  },
+  {
+   "from": 195.6,
+   "to": 198.08,
+   "text": "I don't think there's another podcast quite like it.",
+   "pitch": 127,
+   "voice": "M"
+  },
+  {
+   "from": 198.08,
+   "to": 201.32,
+   "text": "I'm so glad you're launching it as an independent production.",
+   "pitch": 119,
+   "voice": "M"
+  },
+  {
+   "from": 201.32,
+   "to": 203.88,
+   "text": "I think it would go as Strasitz Ferric says Laura,",
+   "pitch": 123,
+   "voice": "M"
+  },
+  {
+   "from": 203.88,
+   "to": 208.5,
+   "text": "people will be happy to pair subscriptions to keep Alison and Liam in orbit, powering the rocket of",
+   "pitch": 127,
+   "voice": "M"
+  },
+  {
+   "from": 208.5,
+   "to": 213.24,
+   "text": "right thinking. It's ironic that you're launching on the very day it's announced to all households",
+   "pitch": 148,
+   "voice": "M"
+  },
+  {
+   "from": 213.24,
+   "to": 219.44,
+   "text": "that they'll have to pay the BBC tax, something many of us says Laura would rather not pay.",
+   "pitch": 151,
+   "voice": "M"
+  },
+  {
+   "from": 219.44,
+   "to": 224.48,
+   "text": "Anyone feeling like canceling their BBC TV licence? You know where you can put only a tiny",
+   "pitch": 222,
+   "voice": "F"
+  },
+  {
+   "from": 224.48,
+   "to": 225.6,
+   "text": "fraction of the money to be sent to Liam and me. Now we've got lots of comments. feeling like canceling their BBC TV licence, you know where you can put only a tiny fraction",
+   "pitch": 364,
+   "voice": "F"
+  },
+  {
+   "from": 225.6,
+   "to": 230.6,
+   "text": "of the money to be sent to Liam and me. Now we've got lots of comments appearing on",
+   "pitch": 195,
+   "voice": "F"
+  },
+  {
+   "from": 230.6,
+   "to": 236.24,
+   "text": "sub-step, we're very, very keen on the sub-step to get our community going again. And Julia",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 236.24,
+   "to": 240.04,
+   "text": "says, I'm so excited and relieved that the Phoenix has risen.",
+   "pitch": 242,
+   "voice": "F"
+  },
+  {
+   "from": 240,
+   "to": 244,
+   "text": "I felt so bereft when I knew that you had left.",
+   "pitch": 170,
+   "voice": "F"
+  },
+  {
+   "from": 244,
+   "to": 248.5,
+   "text": "I cannot wait to board the rocket of right thinking with you both each once again.",
+   "pitch": 178,
+   "voice": "F"
+  },
+  {
+   "from": 248.5,
+   "to": 253,
+   "text": "It is indeed the best Christmas present and start to 2027.",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 253,
+   "to": 255,
+   "text": "That's absolutely lovely, Julia.",
+   "pitch": 205,
+   "voice": "F"
+  },
+  {
+   "from": 255,
+   "to": 257,
+   "text": "Travis says, welcome back.",
+   "pitch": 205,
+   "voice": "F"
+  },
+  {
+   "from": 257,
+   "to": 261,
+   "text": "We need some more right thinking, especially with the infant school politicians.",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 261,
+   "to": 263,
+   "text": "We have now.",
+   "pitch": 211,
+   "voice": "F"
+  },
+  {
+   "from": 263,
+   "to": 266.9,
+   "text": "And then Russell says, so define you again, Alison and",
+   "pitch": 195,
+   "voice": "F"
+  },
+  {
+   "from": 266.9,
+   "to": 270.8,
+   "text": "Liam, life will be infinitely better on Friday than the last two weeks.",
+   "pitch": 211,
+   "voice": "F"
+  },
+  {
+   "from": 270.8,
+   "to": 276.56,
+   "text": "So remember the podcast this week we'll be going out on Friday and Kev says, the best",
+   "pitch": 186,
+   "voice": "F"
+  },
+  {
+   "from": 276.56,
+   "to": 280.88,
+   "text": "Christmas present this year I'm so glad to hear that you're continuing with Planet",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 280.88,
+   "to": 290.6,
+   "text": "Normal, my favourite podcast. We are living in a madhouse and have your inner-site common sense and opinions shared with a like-minded, minded community is genuinely",
+   "pitch": 186,
+   "voice": "F"
+  },
+  {
+   "from": 290.6,
+   "to": 295,
+   "text": "invaluable. Please keep doing what you do. There are plenty of us who appreciate it.",
+   "pitch": 170,
+   "voice": "F"
+  },
+  {
+   "from": 295,
+   "to": 299.8,
+   "text": "I hope the show goes from strengths to strengths and it helps shape the future United Kingdom",
+   "pitch": 216,
+   "voice": "F"
+  },
+  {
+   "from": 299.8,
+   "to": 303.96,
+   "text": "that we all wish for. No pressure. And we've got an email, haven't we,",
+   "pitch": 178,
+   "voice": "F"
+  },
+  {
+   "from": 303.96,
+   "to": 305.84,
+   "text": "from Planet Normal's resident GP",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 306.6,
+   "to": 311.82,
+   "text": "Yes, we have let me just let me just quit. I can do that one. So this is from Fiona. Yes",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 312.32,
+   "to": 318.44,
+   "text": "Dear Allison and Liam says Fiona so delighted you're continuing with planet normal over the past six years as we've coped with",
+   "pitch": 129,
+   "voice": "M"
+  },
+  {
+   "from": 318.44,
+   "to": 322.36,
+   "text": "successive governments complete miss handling of various crises in particular",
+   "pitch": 133,
+   "voice": "M"
+  },
+  {
+   "from": 322.76,
+   "to": 325.44,
+   "text": "COVID and the disastrous net zero fantasy",
+   "pitch": 129,
+   "voice": "M"
+  },
+  {
+   "from": 325.44,
+   "to": 331.12,
+   "text": "is been important to have the Oasis of Planet Normal and hear reasoned views and sane analysis",
+   "pitch": 125,
+   "voice": "M"
+  },
+  {
+   "from": 331.12,
+   "to": 335.52,
+   "text": "reassuring us we're not alone and not everyone in the country has gone mad. Your wide range",
+   "pitch": 107,
+   "voice": "M"
+  },
+  {
+   "from": 335.52,
+   "to": 341.12,
+   "text": "of guests have given us fascinating and informative insights into the many challenges facing the UK",
+   "pitch": 110,
+   "voice": "M"
+  },
+  {
+   "from": 341.12,
+   "to": 346.72,
+   "text": "and indeed the world. If only government ministers would listen and learn",
+   "pitch": 114,
+   "voice": "M"
+  },
+  {
+   "from": 346.72,
+   "to": 349.12,
+   "text": "from planet normal.",
+   "pitch": 91,
+   "voice": "M"
+  },
+  {
+   "from": 349.12,
+   "to": 350.12,
+   "text": "Thank you so much.",
+   "pitch": 121,
+   "voice": "M"
+  },
+  {
+   "from": 350.12,
+   "to": 356,
+   "text": "So I mean, doldren emails and messages this week but we are feeling quite warm and fuzzy",
+   "pitch": 133,
+   "voice": "M"
+  },
+  {
+   "from": 356,
+   "to": 359.9,
+   "text": "The new rocket of right thinking of the",
+   "pitch": 111,
+   "voice": "M"
+  },
+  {
+   "from": 360,
+   "to": 364.8,
+   "text": "Yeah, I mean there's a slight for me, you're more confident than I am, there's a slight",
+   "pitch": 200,
+   "voice": "F"
+  },
+  {
+   "from": 364.8,
+   "to": 367.48,
+   "text": "edge of the diving board since for me.",
+   "pitch": 167,
+   "voice": "F"
+  },
+  {
+   "from": 367.48,
+   "to": 374.48,
+   "text": "But yeah, I think we've felt very reassured by the wonderful outpouring of support and",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 374.48,
+   "to": 375.48,
+   "text": "loyalty.",
+   "pitch": 160,
+   "voice": "M"
+  },
+  {
+   "from": 375.48,
+   "to": 377.32,
+   "text": "It has been quite astonishing really.",
+   "pitch": 167,
+   "voice": "F"
+  },
+  {
+   "from": 377.32,
+   "to": 382.8,
+   "text": "So we're going to do our best to live up to all your nice words.",
+   "pitch": 167,
+   "voice": "F"
+  },
+  {
+   "from": 382.8,
+   "to": 383.8,
+   "text": "Yes, carry on.",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 383.8,
+   "to": 387.24,
+   "text": "It wouldn't be a planet normal episode would it?",
+   "pitch": 157,
+   "voice": "M"
+  },
+  {
+   "from": 387.24,
+   "to": 388.84,
+   "text": "Without what follows next.",
+   "pitch": 131,
+   "voice": "M"
+  },
+  {
+   "from": 388.84,
+   "to": 391.48,
+   "text": "It's something of a planet normal tradition.",
+   "pitch": 154,
+   "voice": "M"
+  },
+  {
+   "from": 391.48,
+   "to": 397.68,
+   "text": "Newcomers will soon understand for listeners to send in their poems, sonnets, limericks,",
+   "pitch": 123,
+   "voice": "M"
+  },
+  {
+   "from": 397.68,
+   "to": 399.56,
+   "text": "light verse, dog or all.",
+   "pitch": 151,
+   "voice": "M"
+  },
+  {
+   "from": 399.56,
+   "to": 402.96,
+   "text": "We get them all.",
+   "pitch": 216,
+   "voice": "F"
+  },
+  {
+   "from": 402.96,
+   "to": 407.32,
+   "text": "Cuck rhyming couplets of woe. And all add to the guarantee of the nation, the nation",
+   "pitch": 170,
+   "voice": "F"
+  },
+  {
+   "from": 407.32,
+   "to": 415.08,
+   "text": "of course being planet normal. By far our leading exponent of planet normal poetry is of",
+   "pitch": 140,
+   "voice": "M"
+  },
+  {
+   "from": 415.08,
+   "to": 420.68,
+   "text": "course the legendary Bob the Bard. He's got more planet than more mugs than Sharon Davies",
+   "pitch": 133,
+   "voice": "M"
+  },
+  {
+   "from": 420.68,
+   "to": 425.26,
+   "text": "has got medals and for the benefit of new planet normal listeners there is",
+   "pitch": 157,
+   "voice": "M"
+  },
+  {
+   "from": 425.26,
+   "to": 430.82,
+   "text": "no big occasion when Bob, not his real name, doesn't rise to the challenge. So here it",
+   "pitch": 118,
+   "voice": "M"
+  },
+  {
+   "from": 430.82,
+   "to": 435.5,
+   "text": "is. Bob the Bar, did Planet Normal say Bob, there's only one thing I wanted for Christmas",
+   "pitch": 148,
+   "voice": "M"
+  },
+  {
+   "from": 435.5,
+   "to": 439.26,
+   "text": "a new series of Planet Normal Well. It looks like my wish has already been granted by",
+   "pitch": 121,
+   "voice": "M"
+  },
+  {
+   "from": 439.26,
+   "to": 444.3,
+   "text": "Santa or should I say, substitute that. Thanks again for Planet Normal and good luck on",
+   "pitch": 138,
+   "voice": "M"
+  },
+  {
+   "from": 444.3,
+   "to": 446.52,
+   "text": "your new launch pad regards.",
+   "pitch": 119,
+   "voice": "M"
+  },
+  {
+   "from": 446.52,
+   "to": 448.16,
+   "text": "In quotes, pop.",
+   "pitch": 111,
+   "voice": "M"
+  },
+  {
+   "from": 448.16,
+   "to": 452.4,
+   "text": "PSR is originally going to give this poem a title inspired by Star Trek.",
+   "pitch": 131,
+   "voice": "M"
+  },
+  {
+   "from": 452.4,
+   "to": 455.6,
+   "text": "Planet Normal 2, the Roth of Pearson.",
+   "pitch": 123,
+   "voice": "M"
+  },
+  {
+   "from": 455.6,
+   "to": 460.68,
+   "text": "But it's actually called Planet Normal 2.0.",
+   "pitch": 145,
+   "voice": "M"
+  },
+  {
+   "from": 460.68,
+   "to": 467.28,
+   "text": "Analysis and I are going to read consecutive verses. Planet Normal 2.0. The and then I'm going to read consecutive verses.",
+   "pitch": 110,
+   "voice": "M"
+  },
+  {
+   "from": 467.28,
+   "to": 469.28,
+   "text": "Planet Normal 2.0.",
+   "pitch": 123,
+   "voice": "M"
+  },
+  {
+   "from": 469.28,
+   "to": 475.46,
+   "text": "The rocket has had a refit, the pilots are rearing to go, and the course is set to orthogonal",
+   "pitch": 167,
+   "voice": "F"
+  },
+  {
+   "from": 475.46,
+   "to": 477.28,
+   "text": "for this very special show.",
+   "pitch": 108,
+   "voice": "M"
+  },
+  {
+   "from": 477.28,
+   "to": 480.04,
+   "text": "Liam's refurbished the engines so we can reach Maxx.",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 480,
+   "to": 484.96,
+   "text": "33 using some parts you scavenge from a battered old Ford Capri.",
+   "pitch": 205,
+   "voice": "F"
+  },
+  {
+   "from": 484.96,
+   "to": 490.6,
+   "text": "Alison's bought us lots of supplies at the Caching Carry Tills, so the rocket's got plenty",
+   "pitch": 200,
+   "voice": "F"
+  },
+  {
+   "from": 490.6,
+   "to": 491.6,
+   "text": "of boggrel.",
+   "pitch": 167,
+   "voice": "F"
+  },
+  {
+   "from": 491.6,
+   "to": 493.6,
+   "text": "Thanks for the perfect excuse.",
+   "pitch": 154,
+   "voice": "M"
+  },
+  {
+   "from": 493.6,
+   "to": 495.6,
+   "text": "I don't know how true that is.",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 495.6,
+   "to": 500.88,
+   "text": "So let's hear it for the podcast of which we're also formed, Long Live Planet Normal",
+   "pitch": 258,
+   "voice": "F"
+  },
+  {
+   "from": 500.88,
+   "to": 503.6,
+   "text": "to infinity and beyond.",
+   "pitch": 163,
+   "voice": "M"
+  },
+  {
+   "from": 503.6,
+   "to": 507,
+   "text": "And on that bombshell that's it from Planet Normal is we leave our sanctuary for a sweet",
+   "pitch": 186,
+   "voice": "F"
+  },
+  {
+   "from": 507,
+   "to": 513,
+   "text": "reason our flying refuge of reasoned views email the week Alison is your turn no you choose",
+   "pitch": 178,
+   "voice": "F"
+  },
+  {
+   "from": 513,
+   "to": 519,
+   "text": "I'm too yes Fiona you are going to get a mug so email us",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 519,
+   "to": 527.5,
+   "text": "plan it normal. So email us citizens at Planet normal code you can almost said another website",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 530.2,
+   "to": 532.72,
+   "text": "Citizens at planet normal code UK",
+   "pitch": 163,
+   "voice": "M"
+  },
+  {
+   "from": 533.72,
+   "to": 539.8,
+   "text": "Put mug winner in the subject heading send us your postal address and a rare as rocking horse poo planet normal mug",
+   "pitch": 151,
+   "voice": "M"
+  },
+  {
+   "from": 539.84,
+   "to": 543.6,
+   "text": "Well wing it's way towards you. We haven't actually made our new planet",
+   "pitch": 186,
+   "voice": "F"
+  },
+  {
+   "from": 544.72,
+   "to": 549.36,
+   "text": "And the rocket's falling down We haven't actually made our new planet. And the rocket's falling down. We haven't actually made our new planet normal mugs yet,",
+   "pitch": 235,
+   "voice": "F"
+  },
+  {
+   "from": 549.36,
+   "to": 553.6,
+   "text": "but don't worry, they are on their way and you will get that planet normal mug.",
+   "pitch": 129,
+   "voice": "M"
+  },
+  {
+   "from": 553.6,
+   "to": 557.2,
+   "text": "This has been the very first week of an independent planet normal",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 557.2,
+   "to": 562,
+   "text": "and Liam has only had to explain to me what sub stack is 93 times.",
+   "pitch": 216,
+   "voice": "F"
+  },
+  {
+   "from": 562,
+   "to": 566,
+   "text": "Perfectly reasonable number of requests for a baffle boomer.",
+   "pitch": 222,
+   "voice": "F"
+  },
+  {
+   "from": 566,
+   "to": 567,
+   "text": "We are absolutely...",
+   "pitch": 229,
+   "voice": "F"
+  },
+  {
+   "from": 567,
+   "to": 570,
+   "text": "The answer is what it was five minutes ago!",
+   "pitch": 267,
+   "voice": "F"
+  },
+  {
+   "from": 570,
+   "to": 573,
+   "text": "Nothing has changed, nothing has changed!",
+   "pitch": 348,
+   "voice": "F"
+  },
+  {
+   "from": 573,
+   "to": 577,
+   "text": "I can't be expected to remember all these past words, it's ridiculous.",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 577,
+   "to": 580,
+   "text": "We are hugely grateful to everyone who has subscribed.",
+   "pitch": 195,
+   "voice": "F"
+  },
+  {
+   "from": 580,
+   "to": 583,
+   "text": "I think that hundreds of people are subscribing, hopefully.",
+   "pitch": 178,
+   "voice": "F"
+  },
+  {
+   "from": 583,
+   "to": 585.92,
+   "text": "And please, please do keep on subscribing.",
+   "pitch": 216,
+   "voice": "F"
+  },
+  {
+   "from": 585.92,
+   "to": 588.72,
+   "text": "Planet Normal will be free for the first couple of weeks,",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 588.72,
+   "to": 591.84,
+   "text": "but we will then be charging six pounds a month.",
+   "pitch": 170,
+   "voice": "F"
+  },
+  {
+   "from": 591.84,
+   "to": 596.4,
+   "text": "That includes Liam's weekly column brilliant economic analysis,",
+   "pitch": 200,
+   "voice": "F"
+  },
+  {
+   "from": 596.4,
+   "to": 599.16,
+   "text": "my weekly column, tremendous rant,",
+   "pitch": 178,
+   "voice": "F"
+  },
+  {
+   "from": 599.16,
+   "to": 600.44,
+   "text": "rant, you know, rant,",
+   "pitch": 178,
+   "voice": "F"
+  },
+  {
+   "from": 600,
+   "to": 605.28,
+   "text": "face who doesn't want that. It'll make you feel sane and your weekly planet normal",
+   "pitch": 167,
+   "voice": "F"
+  },
+  {
+   "from": 605.28,
+   "to": 611.4,
+   "text": "podcast. Your support does mean a great deal to us. It makes a difference to our ability",
+   "pitch": 145,
+   "voice": "M"
+  },
+  {
+   "from": 611.4,
+   "to": 617.32,
+   "text": "to keep flying. You can see we need to buy some more fishing line because the planet normal",
+   "pitch": 148,
+   "voice": "M"
+  },
+  {
+   "from": 617.32,
+   "to": 622.88,
+   "text": "rocket has come down but there you have it. Your support really makes us feel less alone.",
+   "pitch": 140,
+   "voice": "M"
+  },
+  {
+   "from": 622.88,
+   "to": 629,
+   "text": "We hope that our podcast in some small way helps you to feel less alone.",
+   "pitch": 129,
+   "voice": "M"
+  },
+  {
+   "from": 629,
+   "to": 632,
+   "text": "A huge amount of hard work has inevitably gone into this launch.",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 632,
+   "to": 635,
+   "text": "So thanks to our fantastic producer, Cass Ho,",
+   "pitch": 182,
+   "voice": "F"
+  },
+  {
+   "from": 635,
+   "to": 638,
+   "text": "who's doing her best to explain things to Alison Lim,",
+   "pitch": 170,
+   "voice": "F"
+  },
+  {
+   "from": 638,
+   "to": 641,
+   "text": "of course, requires no explanation because he knows everything.",
+   "pitch": 157,
+   "voice": "M"
+  },
+  {
+   "from": 641,
+   "to": 643,
+   "text": "This is just abuse.",
+   "pitch": 216,
+   "voice": "F"
+  },
+  {
+   "from": 643,
+   "to": 649.2,
+   "text": "And to Natalie Elliott and Jake Pugh who are making sure",
+   "pitch": 200,
+   "voice": "F"
+  },
+  {
+   "from": 649.2,
+   "to": 653.56,
+   "text": "Planet Normal reaches as many of you as is possible. Right, we got to get to the end of",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 653.56,
+   "to": 657.68,
+   "text": "this episode because my arms getting really tired holding the rocket up. That's it from",
+   "pitch": 174,
+   "voice": "F"
+  },
+  {
+   "from": 657.68,
+   "to": 662.76,
+   "text": "Planet Normal. Our newly relaunched podcast, we remain your Lord Copilot's of course",
+   "pitch": 190,
+   "voice": "F"
+  },
+  {
+   "from": 662.76,
+   "to": 668.7,
+   "text": "you do and always orthogonal to the Orthodoxy. thanks particularly to our friends at the critic magazine for",
+   "pitch": 138,
+   "voice": "M"
+  },
+  {
+   "from": 668.7,
+   "to": 673,
+   "text": "sponsoring planet normal we're very grateful to them and as ever until next",
+   "pitch": 136,
+   "voice": "M"
+  },
+  {
+   "from": 673,
+   "to": 678.24,
+   "text": "week it's goodbye from me and it's goodbye from him",
+   "pitch": 250,
+   "voice": "F"
+  },
+  {
+   "from": 680.24,
+   "to": 684,
+   "text": "I told you we shouldn't have it",
+   "pitch": 276,
+   "voice": "F"
+  },
+  {
+   "from": 684,
+   "to": 685.68,
+   "text": "It needs a refit.",
+   "pitch": 250,
+   "voice": "F"
+  },
+  {
+   "from": 685.68,
+   "to": 689.16,
+   "text": "Can't get the stuff.",
+   "pitch": 211,
+   "voice": "F"
+  },
+  {
+   "from": 689.16,
+   "to": 690.16,
+   "text": "Look at this.",
+   "pitch": 167,
+   "voice": "F"
+  },
+  {
+   "from": 690.16,
+   "to": 691.16,
+   "text": "I love that.",
+   "pitch": 235,
+   "voice": "F"
+  },
+  {
+   "from": 691.16,
+   "to": 693.96,
+   "text": "The rocket fell down on cue.",
+   "pitch": 195,
+   "voice": "F"
+  },
+  {
+   "from": 693.96,
+   "to": 694.96,
+   "text": "They'll say we staged it.",
+   "pitch": 258,
+   "voice": "F"
+  },
+  {
+   "from": 694.96,
+   "to": 695.96,
+   "text": "They'll say we staged it.",
+   "pitch": 216,
+   "voice": "F"
+  }
+ ]
+}

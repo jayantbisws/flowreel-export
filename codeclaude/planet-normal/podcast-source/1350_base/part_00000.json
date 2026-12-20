@@ -1,0 +1,213 @@
+{
+ "file": "/home/jb/Desktop/CodeClaude/planet-normal/podcast-source/2026_1217_1350.WAV",
+ "start": 0,
+ "len": 120,
+ "model": "Xenova/whisper-base",
+ "segs": [
+  {
+   "from": 0,
+   "to": 1,
+   "text": "That's great."
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "text": "Great."
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "text": "I mean, you don't, you don't, I mean."
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "text": "No, I think it's right."
+  },
+  {
+   "from": 5,
+   "to": 7,
+   "text": "But you're not going to be doing too long."
+  },
+  {
+   "from": 7,
+   "to": 12,
+   "text": "So is there anything in the instructions at the end that needs to be different from the"
+  },
+  {
+   "from": 12,
+   "to": 13,
+   "text": "one?"
+  },
+  {
+   "from": 13,
+   "to": 14,
+   "text": "No, I've updated it."
+  },
+  {
+   "from": 14,
+   "to": 17,
+   "text": "Can you just slide the closer to the desk?"
+  },
+  {
+   "from": 17,
+   "to": 18,
+   "text": "Yeah, of course."
+  },
+  {
+   "from": 18,
+   "to": 19,
+   "text": "Yeah, that's okay."
+  },
+  {
+   "from": 19,
+   "to": 20,
+   "text": "Yeah, that's okay."
+  },
+  {
+   "from": 20,
+   "to": 21,
+   "text": "Yeah, that's okay."
+  },
+  {
+   "from": 21,
+   "to": 23,
+   "text": "Yeah, that's okay."
+  },
+  {
+   "from": 23,
+   "to": 24,
+   "text": "Okay."
+  },
+  {
+   "from": 24,
+   "to": 32,
+   "text": "Yeah, it's all on here, don't you? Yeah. Okay."
+  },
+  {
+   "from": 32,
+   "to": 36,
+   "text": "Great. Well, I don't mind you. Do you want to..."
+  },
+  {
+   "from": 36,
+   "to": 38,
+   "text": "Yeah."
+  },
+  {
+   "from": 38,
+   "to": 40,
+   "text": "Yeah, let's do this."
+  },
+  {
+   "from": 42,
+   "to": 47,
+   "text": "Maybe you didn't need the ultra-delete content, did you? No, no, no, no, thank you."
+  },
+  {
+   "from": 47,
+   "to": 48,
+   "text": "Right, okay."
+  },
+  {
+   "from": 48,
+   "to": 55,
+   "text": "So we've got the Bob the Bard here, but then we've also got Bob the Bard at the end."
+  },
+  {
+   "from": 55,
+   "to": 59,
+   "text": "No, no, no, no, this is the old one, yeah."
+  },
+  {
+   "from": 59,
+   "to": 63,
+   "text": "So we could do Charlie Laura, they're not."
+  },
+  {
+   "from": 63,
+   "to": 64,
+   "text": "Fiona?"
+  },
+  {
+   "from": 64,
+   "to": 65.12,
+   "text": "Fiona."
+  },
+  {
+   "from": 65.12,
+   "to": 66.72,
+   "text": "And then some substats."
+  },
+  {
+   "from": 66.72,
+   "to": 70.6,
+   "text": "Yeah, well, let's do some substats and then do Bob the Bard."
+  },
+  {
+   "from": 70.6,
+   "to": 71.6,
+   "text": "Yeah, okay."
+  },
+  {
+   "from": 75.6,
+   "to": 76.6,
+   "text": "Sorry."
+  },
+  {
+   "from": 76.6,
+   "to": 77.6,
+   "text": "Right."
+  },
+  {
+   "from": 82.8,
+   "to": 85,
+   "text": "But there's, you're going to have to follow in here right?"
+  },
+  {
+   "from": 85,
+   "to": 89,
+   "text": "Yeah, but this one, this Bob the Bar has been crossed out."
+  },
+  {
+   "from": 89,
+   "to": 91,
+   "text": "I'll listen to this Bob the Bar has been crossed out."
+  },
+  {
+   "from": 91,
+   "to": 94,
+   "text": "Okay, well let's, you read that in the end."
+  },
+  {
+   "from": 100,
+   "to": 102,
+   "text": "Now I'll try to listen to emails."
+  },
+  {
+   "from": 102,
+   "to": 103,
+   "text": "Please keep coming."
+  },
+  {
+   "from": 103,
+   "to": 104,
+   "text": "We learn so much from you."
+  },
+  {
+   "from": 104,
+   "to": 110,
+   "text": "The citizens of Planet Normal. And that indeed is our new email address for emails that you"
+  },
+  {
+   "from": 110,
+   "to": 115,
+   "text": "want us to read out. Citizens at planetnormal.co.uk."
+  },
+  {
+   "from": 115,
+   "to": 120,
+   "text": "This is from Charlie Deerco Pilots. Welcome to your new launch pad. I'm confident that now"
+  }
+ ]
+}

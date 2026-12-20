@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Planet Normal outro</title>
+<style>
+  @font-face { font-family: Outfit; src: url(fonts/Outfit.ttf); font-weight: 100 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; height: 100%; }
+  #fit { transform-origin: 0 0; }
+  #stage {
+    position: relative; width: 1920px; height: 1080px; overflow: hidden;
+    background: radial-gradient(ellipse 70% 85% at 50% 46%, #FCFAF3 0%, #F5F1E6 45%, #E9E2D1 100%);
+  }
+  #stage > * { position: absolute; left: 0; top: 0; }
+  .L { transform-origin: 0 0; }
+  .disc { border-radius: 50%; }
+  .clip { overflow: hidden; transform-origin: 0 0; }
+  .clip canvas { display: block; transform-origin: 0 0; }
+  #url {
+    font: 400 31px Outfit, sans-serif; letter-spacing: 0.045em; color: #152266;
+    white-space: nowrap; transform-origin: 0 0;
+  }
+  #vig { width: 1920px; height: 1080px; background: radial-gradient(ellipse 72% 72% at 50% 50%, rgba(120,96,60,0) 55%, rgba(120,96,60,.20) 100%); }
+  #black { width: 1920px; height: 1080px; background: #F5F1E6; }
+  #grain { width: 1920px; height: 1080px; opacity: .9; }
+  #hud { position: fixed; left: 8px; bottom: 6px; font: 12px/1.4 monospace; color: #9aa; }
+</style>
+</head>
+<body>
+<div id="fit">
+  <div id="stage">
+    <canvas id="stars" width="1920" height="1080" style="z-index:1"></canvas>
+    <div id="haze" class="disc" style="z-index:2"></div>
+    <div id="glow" class="disc" style="z-index:3"></div>
+    <div id="backing" class="disc" style="z-index:4;background:#F7F4EA"></div>
+    <canvas id="planet" class="L" style="z-index:5"></canvas>
+    <canvas id="pfull" class="L" style="z-index:6"></canvas>
+    <canvas id="ring" class="L" style="z-index:7"></canvas>
+    <canvas id="fx" width="1920" height="1080" style="z-index:8"></canvas>
+    <canvas id="rocket" class="L" style="z-index:9"></canvas>
+    <div id="w1" class="clip" style="z-index:10"><canvas id="word1"></canvas></div>
+    <div id="w2" class="clip" style="z-index:10"><canvas id="word2"></canvas></div>
+    <div id="url" style="z-index:11">Subscribe at www.PlanetNormal.co.uk</div>
+    <div id="vig" style="z-index:12"></div>
+    <div id="black" style="z-index:13"></div>
+    <div id="grain" style="z-index:14"></div>
+  </div>
+</div>
+<div id="hud"></div>
+<audio id="aud" src="audio/outro.m4a" preload="auto"></audio>
+
+<script>
+// ---------- constants (everything is a pure function of t) ----------
+const W = 1920, H = 1080, T = 5.8;
+const K = 0.6;                         // working scale of the 3893x4000 stacked logo
+const W0 = Math.round(3893 * K), H0 = Math.round(4000 * K);
+const B = 640 / H0;                    // lockup is 640 px tall at zoom 1
+const MS = 1 / (K * 0.97325);          // working px -> "mark file" px (4000 wide)
+const SPLIT_Y = Math.round(2400 * K);  // mark above, wordmark below
+const LINE_Y = Math.round(3235 * K);   // "Planet" above, "Normal" below
+const AX = 3381 * 0.97325 * K, AY = 856 * 0.97325 * K;   // where the ring meets the rocket
+const RENDER = location.search.includes('render');
+
+// timeline (music cut starts at 1.60 s of the track: hit at 0.45, phrase at 1.35, lift at 3.65, peak 4.1)
+const T_HIT = 0.45, T_ORBIT0 = 0.95, T_ORBIT1 = 2.0, T_CAM0 = 1.9, T_CAM1 = 2.8;
+const T_W1 = 2.1, T_W2 = 2.22, T_URL = 2.95, T_ANT = 99, T_GO = 99.15, FLY = 0.85;   // rocket stays after its lap (launch disabled)
+
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const io = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const out3 = x => 1 - Math.pow(1 - x, 3);
+const expo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const smooth = x => x * x * (3 - 2 * x);
+const DEG = 180 / Math.PI;
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+let cx = 0, cy = 0, R = 0;       // planet circle, working px
+let PATH = [];                   // ring centreline, resampled by arc length: {x,y,ang}
+let P0 = null, P1 = null, P2 = null;   // fly-away bezier, frame px
+let STARS = [], SPARKS = [];
+
+// ---------- one-time setup: split the brand PNG into planet / ring / rocket / wordmark ----------
+async function init() {
+  const img = new Image(); img.src = 'brand/logos/PN_Logo_Stacked_Full-Colour.png'; await img.decode();
+  try { await document.fonts.load('400 31px Outfit'); } catch (e) {}
+  const c = document.createElement('canvas'); c.width = W0; c.height = H0;
+  const g = c.getContext('2d', { willReadFrequently: true });
+  g.imageSmoothingQuality = 'high'; g.drawImage(img, 0, 0, W0, H0);
+  const d = g.getImageData(0, 0, W0, H0).data;
+  const mk = () => new ImageData(W0, H0);
+  const iP = mk(), iR = mk(), iK = mk(), iW = mk();
+  let xmin = 1e9, xmax = -1, ymin = 1e9;
+  for (let y = 0; y < H0; y++) for (let x = 0; x < W0; x++) {
+    const i = (y * W0 + x) * 4, a = d[i + 3]; if (!a) continue;
+    let dst;
+    if (y >= SPLIT_Y) dst = iW;
+    else if (d[i] > 150 && d[i + 1] < 120) {
+      const xm = x * MS, ym = y * MS;
+      const rocket = (xm - ym > 2524) || (xm > 3100 && xm < 3400 && ym < 693 + (xm - 3144) * 0.345) || (ym > 900 && xm > 3482 + (ym - 900) * 0.28);
+      dst = rocket ? iK : iR;
+    } else { dst = iP; if (a > 128) { if (x < xmin) xmin = x; if (x > xmax) xmax = x; if (y < ymin) ymin = y; } }
+    const o = dst.data; o[i] = d[i]; o[i + 1] = d[i + 1]; o[i + 2] = d[i + 2]; o[i + 3] = a;
+  }
+  R = (xmax - xmin + 1) / 2; cx = xmin + R; cy = ymin + R;
+  const put = (id, im, w, h, oy) => { const e = $(id); e.width = w; e.height = h; e.getContext('2d').putImageData(im, 0, -oy); };
+  put('planet', iP, W0, H0, 0); put('ring', iR, W0, H0, 0); put('rocket', iK, W0, H0, 0);
+  // whole planet with no ring slot: shown until the ring actually arrives, then wiped away with it
+  { const pf = $('pfull'); pf.width = W0; pf.height = H0; const fg = pf.getContext('2d');
+    const si = (Math.round(cy - R * .5) * W0 + Math.round(cx)) * 4;
+    fg.fillStyle = `rgb(${d[si]},${d[si + 1]},${d[si + 2]})`; fg.beginPath(); fg.arc(cx, cy, R - 0.1, 0, 6.2832); fg.fill(); }
+  for (const pid of ['planet', 'pfull']) { const pg = $(pid).getContext('2d'); pg.globalCompositeOperation = 'source-atop';
+    const gr = pg.createRadialGradient(cx + R * .38, cy + R * .38, R * .1, cx, cy, R * 1.02);
+    gr.addColorStop(0, 'rgba(92,110,235,.34)'); gr.addColorStop(.55, 'rgba(60,76,190,.10)'); gr.addColorStop(1, 'rgba(4,6,40,.30)');
+    pg.fillStyle = gr; pg.fillRect(0, 0, W0, H0); }
+  { const n = document.createElement('canvas'); n.width = n.height = 512; const ng = n.getContext('2d'), im = ng.createImageData(512, 512), rn = mulberry32(99);
+    for (let i = 0; i < im.data.length; i += 4) { const v = rn(); const dark = rn() < .6; im.data[i] = im.data[i + 1] = im.data[i + 2] = dark ? 30 : 255; im.data[i + 3] = v * v * (dark ? 52 : 44); }
+    ng.putImageData(im, 0, 0); $('grain').style.backgroundImage = `url(${n.toDataURL()})`; }
+  put('word1', iW, W0, LINE_Y - SPLIT_Y, SPLIT_Y); put('word2', iW, W0, H0 - LINE_Y, LINE_Y);
+
+  // ring centreline: average ring pixel position per 1 degree of angle around the planet centre
+  const bins = new Map();
+  const rd = iR.data;
+  for (let y = 0; y < SPLIT_Y; y += 2) for (let x = 0; x < W0; x += 2) {
+    if (rd[(y * W0 + x) * 4 + 3] < 128) continue;
+    let a = Math.atan2(y - cy, x - cx) * DEG; if (a < -90) a += 360;
+    const b = Math.round(a); let e = bins.get(b); if (!e) bins.set(b, e = [0, 0, 0]);
+    e[0] += x; e[1] += y; e[2]++;
+  }
+  const aAnch = Math.atan2(AY - cy, AX - cx) * DEG;
+  let pts = [];
+  for (let b = 200; b > aAnch + 3; b--) { const e = bins.get(b); if (e && e[2] >= 3) pts.push({ x: e[0] / e[2], y: e[1] / e[2] }); }
+  pts.push({ x: AX, y: AY });
+  for (let pass = 0; pass < 3; pass++) pts = pts.map((p, i) => (i == 0 || i == pts.length - 1) ? p : { x: (pts[i - 1].x + p.x * 2 + pts[i + 1].x) / 4, y: (pts[i - 1].y + p.y * 2 + pts[i + 1].y) / 4 });
+  const cum = [0]; for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y));
+  const N = 300, total = cum[cum.length - 1]; let j = 0;
+  for (let n = 0; n < N; n++) {
+    const s = total * n / (N - 1); while (j < pts.length - 2 && cum[j + 1] < s) j++;
+    const f = clamp((s - cum[j]) / (cum[j + 1] - cum[j] || 1));
+    PATH.push({ x: lerp(pts[j].x, pts[j + 1].x, f), y: lerp(pts[j].y, pts[j + 1].y, f), ang: 0 });
+  }
+  let prev = null;
+  for (let n = 0; n < N; n++) {
+    const a = PATH[Math.max(0, n - 4)], b = PATH[Math.min(N - 1, n + 4)];
+    let ang = Math.atan2(b.y - a.y, b.x - a.x) * DEG;
+    if (prev !== null) { while (ang - prev > 180) ang -= 360; while (ang - prev < -180) ang += 360; }
+    PATH[n].ang = prev = ang;
+  }
+
+  // fly-away curve, in frame px, from where the rocket rests when it launches
+  const c0 = camAt(T_GO);
+  P0 = { x: c0.tx + AX * c0.s, y: c0.ty + AY * c0.s };
+  const h = -44 / DEG;
+  P1 = { x: P0.x + 300 * Math.cos(h), y: P0.y + 300 * Math.sin(h) };
+  P2 = { x: 2250, y: -40 };
+
+  const r1 = mulberry32(7);
+  for (let i = 0; i < 130; i++) STARS.push({ x: -200 + r1() * 2320, y: -150 + r1() * 1380, d: .2 + .8 * r1(), r: .5 + 1.2 * r1() * r1(), a: .12 + .5 * r1(), ph: r1() * 6.28 });
+  const r2 = mulberry32(21), cols = ['#152266', '#ff6b81', '#CE2030', '#152266'];
+  for (let i = 0; i < 18; i++) {
+    const s = 0.03 + 0.55 * r2();
+    SPARKS.push({ s, t0: T_GO + FLY * Math.pow((s + 0.02) / 1.5, 1 / 2.3), back: 40 + 130 * r2(), side: (r2() - .5) * 170, life: .5 + .6 * r2(), size: 2 + 3.5 * r2(), sq: r2() < .45, col: cols[Math.floor(r2() * 4)], rot: r2() * 3 });
+  }
+
+  layout(); seek(0); window.ready = true;
+}
+
+// ---------- pure helpers ----------
+function camAt(t) {
+  const e1 = io(seg(t, T_CAM0, T_CAM1));
+  let z = Math.exp(lerp(Math.log(1.58 - 0.08 * out3(seg(t, 0, T_CAM0))), 0, e1));
+  let fx = lerp(cx, W0 / 2, e1), fy = lerp(cy, H0 * 0.54, e1);
+  const e2 = out3(seg(t, T_GO, T_GO + 1.25));
+  z *= 1 - 0.10 * e2; fy -= 150 * e2;
+  z *= 1 - 0.02 * smooth(seg(t, T_CAM1 - .4, T));
+  const s = B * z;
+  return { s, z, tx: W / 2 - fx * s, ty: H / 2 - fy * s };
+}
+function pathAt(u) {
+  const f = clamp(u) * (PATH.length - 1), i = Math.min(PATH.length - 2, Math.floor(f)), k = f - i, a = PATH[i], b = PATH[i + 1];
+  return { x: lerp(a.x, b.x, k), y: lerp(a.y, b.y, k), ang: lerp(a.ang, b.ang, k) };
+}
+function flyS(t) {
+  if (t <= T_ANT) return 0;
+  if (t <= T_GO) return -0.02 * io(seg(t, T_ANT, T_GO));
+  return -0.02 + 1.5 * Math.pow((t - T_GO) / FLY, 2.3);
+}
+function bez(s) {
+  const a = (1 - s) * (1 - s), b = 2 * s * (1 - s), c = s * s;
+  return { x: a * P0.x + b * P1.x + c * P2.x, y: a * P0.y + b * P1.y + c * P2.y };
+}
+function bezAng(s) {
+  const dx = 2 * (1 - s) * (P1.x - P0.x) + 2 * s * (P2.x - P1.x), dy = 2 * (1 - s) * (P1.y - P0.y) + 2 * s * (P2.y - P1.y);
+  return Math.atan2(dy, dx);
+}
+const hit = (t, t0, decay) => t < t0 ? 0 : (1 - Math.exp(-(t - t0) * 40)) * Math.exp(-(t - t0) * decay);
+function disc(el, x, y, r) { el.style.width = el.style.height = (2 * r) + 'px'; el.style.transform = `translate(${x - r}px,${y - r}px)`; }
+
+// ---------- the film ----------
+function draw(t) {
+  t = clamp(t, 0, T);
+  const c = camAt(t), CAM = `translate(${c.tx}px,${c.ty}px) scale(${c.s})`;
+  const px = c.tx + cx * c.s, py = c.ty + cy * c.s, Rf = R * c.s;
+
+  // eclipse glow and haze
+  const flare = hit(t, T_HIT, 3.2) + 0.45 * hit(t, 3.7, 2.6);
+  const gI = 0.66 * out3(seg(t, 0, T_HIT)) + 0.5 * flare;
+  const gR = Rf * 1.78 * (1 + 0.07 * flare);
+  disc($('glow'), px + Rf * 0.075, py + Rf * 0.075, gR);
+  $('glow').style.background = 'radial-gradient(circle closest-side, rgba(255,90,115,.95) 0%, rgba(236,52,80,.9) 54%, rgba(222,50,74,.5) 63%, rgba(230,70,95,.18) 80%, rgba(230,70,95,0) 100%)';
+  $('glow').style.filter = `blur(${Rf * 0.055}px)`;
+  $('glow').style.opacity = clamp(gI);
+  disc($('haze'), px, py, Rf * 3.4);
+  $('haze').style.background = 'radial-gradient(circle closest-side, rgba(70,90,220,.16) 0%, rgba(90,100,220,.07) 50%, rgba(90,100,220,0) 100%)';
+  $('haze').style.opacity = 0.9 * out3(seg(t, 0, 1.0));
+
+  // planet: dark disc first, then light sweeps across it on the music hit
+  disc($('backing'), px, py, Rf + 0.6);
+  $('backing').style.boxShadow = `0 0 ${Rf * 0.10}px rgba(236,60,90,${0.30 * clamp(gI)})`;
+  const lit = out3(seg(t, T_HIT, T_HIT + 0.48));
+  const sweep = lerp(-25, 125, lit);
+  $('planet').style.transform = CAM;
+  $('planet').style.maskImage = lit >= 1 ? 'none' : `linear-gradient(to top left, #000 ${sweep}%, transparent ${sweep + 22}%)`;
+
+  // rocket comes round the orbit, drawing the ring behind it
+  const u = io(seg(t, T_ORBIT0, T_ORBIT1));
+  const ring = $('ring'), rk = $('rocket');
+  ring.style.transform = CAM;
+  const pf = $('pfull'); pf.style.transform = CAM; pf.style.opacity = u < 1 ? 1 : 0;
+  if (t < T_ORBIT0) { ring.style.opacity = 0; rk.style.opacity = 0; pf.style.maskImage = $('planet').style.maskImage; }
+  else {
+    ring.style.opacity = 1;
+    const s = flyS(t);
+    if (u < 1) {
+      const p = pathAt(u);
+      let th = Math.atan2(p.y - cy, p.x - cx) * DEG; if (th < -90) th += 360; th -= 1;
+      const span = 198 - th;
+      pf.style.maskImage = `conic-gradient(from ${th + 90}deg at ${cx}px ${cy}px, transparent 0deg, transparent ${span}deg, #000 ${span}deg)`;
+      ring.style.maskImage = `conic-gradient(from ${th + 90}deg at ${cx}px ${cy}px, #000 0deg, #000 ${span}deg, transparent ${span}deg)`;
+      const rot = p.ang - PATH[PATH.length - 1].ang, sc = 0.22 + 0.78 * smooth(u);
+      rk.style.opacity = seg(u, 0, 0.05);
+      rk.style.transform = `${CAM} translate(${p.x}px,${p.y}px) rotate(${rot}deg) scale(${sc}) translate(${-AX}px,${-AY}px)`;
+    } else {
+      // ring end softens into a trail once the rocket lets go
+      const f = 15 * out3(seg(t, T_GO, T_GO + .45));
+      ring.style.maskImage = f <= 0 ? 'none' : `conic-gradient(from 76deg at ${cx}px ${cy}px, transparent 0deg, #000 ${f}deg, #000 300deg, transparent 300deg)`;
+      const b = bez(s), rot = (bezAng(s) - bezAng(0)) * DEG, sc = 1 + 0.12 * clamp(s, 0, 1.5);
+      rk.style.opacity = s > 1.45 ? 0 : 1;
+      rk.style.transform = `translate(${b.x - P0.x}px,${b.y - P0.y}px) ${CAM} translate(${AX}px,${AY}px) rotate(${rot}deg) scale(${sc}) translate(${-AX}px,${-AY}px)`;
+    }
+  }
+
+  // trail and sparks
+  const fx = $('fx').getContext('2d'); fx.clearRect(0, 0, W, H);
+  if (t > T_GO) {
+    const sH = flyS(t), sT = Math.max(0, flyS(t - 0.30)), fade = 1 - seg(t, T_GO + FLY + .1, T_GO + FLY + .5);
+    if (sH - sT > 0.001 && sT < 1.6) {
+      fx.lineCap = 'round';
+      for (const pass of [0, 1]) {
+        fx.filter = pass == 0 ? 'blur(16px)' : 'blur(1.2px)';
+        const n = 56;
+        for (let i = 0; i < n; i++) {
+          const f0 = i / n, f1 = (i + 1) / n, a = bez(lerp(sT, sH, f0)), b = bez(lerp(sT, sH, f1));
+          const hot = Math.pow(f1, 3);
+          const r = 206 + 40 * hot, g = 32 + 70 * hot, bl = 48 + 60 * hot;
+          fx.strokeStyle = `rgba(${r | 0},${g | 0},${bl | 0},${(pass == 0 ? .40 : .95) * Math.pow(f1, 1.4) * fade})`;
+          fx.lineWidth = (pass == 0 ? 30 : 9) * (0.15 + 0.85 * f1) * c.z;
+          fx.beginPath(); fx.moveTo(a.x, a.y); fx.lineTo(b.x, b.y); fx.stroke();
+        }
+      }
+      fx.filter = 'none'; fx.globalCompositeOperation = 'source-over';
+    }
+    for (const k of SPARKS) {
+      const age = t - k.t0; if (age <= 0 || age >= k.life) continue;
+      const p = bez(k.s), an = bezAng(k.s), m = (1 - Math.exp(-3.2 * age)) / 3.2;
+      const x = p.x + (-Math.cos(an) * k.back - Math.sin(an) * k.side) * m, y = p.y + (-Math.sin(an) * k.back + Math.cos(an) * k.side) * m;
+      fx.globalAlpha = Math.pow(1 - age / k.life, 1.4); fx.strokeStyle = fx.fillStyle = k.col; fx.lineWidth = 1.4;
+      if (k.sq) { fx.save(); fx.translate(x, y); fx.rotate(k.rot + age * 2); fx.strokeRect(-k.size, -k.size, 2 * k.size, 2 * k.size); fx.restore(); }
+      else { fx.beginPath(); fx.arc(x, y, k.size * .8, 0, 6.283); fx.fill(); }
+    }
+    fx.globalAlpha = 1;
+  }
+
+  // wordmark: two masked lines rising
+  const h1 = LINE_Y - SPLIT_Y, h2 = H0 - LINE_Y;
+  const e1 = expo(seg(t, T_W1, T_W1 + .8)), e2 = expo(seg(t, T_W2, T_W2 + .8));
+  $('w1').style.transform = `${CAM} translate(0px,${SPLIT_Y}px)`; $('word1').style.transform = `translateY(${(1 - e1) * h1 * 1.05}px)`;
+  $('w2').style.transform = `${CAM} translate(0px,${LINE_Y}px)`; $('word2').style.transform = `translateY(${(1 - e2) * h2 * 1.05}px)`;
+
+  // subscribe line
+  const eu = out3(seg(t, T_URL, T_URL + .55)), url = $('url');
+  url.style.opacity = 0.86 * eu;
+  url.style.transform = `translate(${c.tx + W0 / 2 * c.s}px,${c.ty + (H0 + 150) * c.s + (1 - eu) * 16}px) scale(${c.z}) translate(-50%,0)`;
+
+  // stars
+  const st = $('stars').getContext('2d'); st.clearRect(0, 0, W, H); st.fillStyle = '#152266';
+  const sIn = out3(seg(t, 0, .9));
+  for (const s of STARS) {
+    const k = Math.pow(c.z, 0.22 * s.d);
+    const x = W / 2 + (s.x - W / 2) * k - t * 7 * s.d, y = H / 2 + (s.y - H / 2) * k + t * 3 * s.d + (c.ty - camAt(0).ty) * 0.02 * s.d;
+    st.globalAlpha = 0.55 * s.a * sIn * (.72 + .28 * Math.sin(t * 2.2 + s.ph));
+    st.beginPath(); st.arc(x, y, s.r, 0, 6.283); st.fill();
+  }
+  st.globalAlpha = 1;
+
+  $('black').style.opacity = 1 - out3(seg(t, 0, .3));
+  const fi = Math.floor(t * 30 + 0.5), gr2 = mulberry32(1000 + fi);
+  $('grain').style.backgroundPosition = `${Math.floor(gr2() * 512)}px ${Math.floor(gr2() * 512)}px`;
+}
+window.seek = async t => draw(t);
+
+function layout() {
+  for (const [id, y0, h] of [['w1', SPLIT_Y, LINE_Y - SPLIT_Y], ['w2', LINE_Y, H0 - LINE_Y]]) { $(id).style.width = W0 + 'px'; $(id).style.height = h + 'px'; }
+  if (RENDER) { $('hud').style.display = 'none'; return; }
+  const fit = () => { const k = Math.min(innerWidth / W, (innerHeight - 24) / H); $('fit').style.transform = `scale(${k})`; };
+  fit(); addEventListener('resize', fit);
+}
+
+// ---------- preview only (the render never uses a clock) ----------
+if (!RENDER) {
+  let playing = false, tNow = 0, last = 0;
+  const hud = () => $('hud').textContent = `${tNow.toFixed(2)} / ${T}s   Space play/pause   R replay   arrows step`;
+  const loop = now => { if (!playing) return; tNow += (now - last) / 1000; last = now; if (tNow >= T) { tNow = T; playing = false; $('aud').pause(); } seek(tNow); hud(); requestAnimationFrame(loop); };
+  const play = from => { tNow = from; playing = true; last = performance.now(); try { $('aud').currentTime = from; $('aud').play().catch(() => {}); } catch (e) {} requestAnimationFrame(loop); };
+  window.playFilm = () => play(0);
+  addEventListener('keydown', e => {
+    if (e.code == 'Space') { e.preventDefault(); if (playing) { playing = false; $('aud').pause(); } else play(tNow >= T ? 0 : tNow); }
+    else if (e.key == 'r' || e.key == 'R') play(0);
+    else if (e.key == 'ArrowRight') { playing = false; tNow = Math.min(T, tNow + 1 / 30); seek(tNow); hud(); }
+    else if (e.key == 'ArrowLeft') { playing = false; tNow = Math.max(0, tNow - 1 / 30); seek(tNow); hud(); }
+  });
+  addEventListener('load', hud);
+}
+init();
+</script>
+</body>
+</html>

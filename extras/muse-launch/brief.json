@@ -1,0 +1,279 @@
+{
+  "format": "flowreel-brief/1",
+  "made": "2026-12-17T18:21:54.548Z",
+  "ready": true,
+  "raw": [
+    "use /flowreel to make a 47 second long launch video for meta muse Agent that launched recently, use subagents for better efficiency, reserach first, then download UI kit from meta, or remake it internally (only what is required)",
+    "I want it storytelling driven, You can generate Voiceover using elevenlabs in my chrome when it comes to it.",
+    "Wrap the whole thing in a /cook loop for better output.",
+    "AT the end, I'll be expecting a world class motion graphics launch video of meta muse agent.",
+    "ask me all questions required.",
+    "Output will be rendered on my mac, and I am expecting 60 fps.",
+    "You can use my chrome to generate any asset you need using chatgpt.",
+    "Music to be downloaded, I would again want pianos, violins, and a good tension map.",
+    "B-rolls to be found on: https://publicfootagearchive.com/"
+  ],
+  "facts": {
+    "name": "Muse (Meta)",
+    "url": "https://muse.ai",
+    "does": "Muse is Meta's personal AI agent: it does real tasks for you on its own private cloud computer, keeps working after you close the app, and asks before important steps like buying or sending.",
+    "words": [
+      "AI that gets it done for you",
+      "Muse does the work. You stay in control",
+      "your personal AI agent",
+      "private cloud computer",
+      "asks before important steps"
+    ],
+    "numbers": [
+      "Meta says: over 10M people set up accounts in US and Canada (earnings call, 21 Oct 2026)"
+    ],
+    "not_claimed": [
+      "not live on AI glasses yet",
+      "not immune to prompt injection, can make mistakes",
+      "Meta can still access data today (lock-out version is 'coming later')",
+      "'world's first' is Meta's own claim: attribute it"
+    ],
+    "launched": "2026-09-08 (US)",
+    "places": "iOS, Android, muse.ai web, Mac app, WhatsApp, Muse Charm device",
+    "colours": {
+      "muse_blue": "#0064E0",
+      "muse_blue_light": "#0082FB",
+      "muse_blue_deep": "#0040DC",
+      "accent_light_mode": "#0064D4",
+      "accent_dark_mode": "#1793FF",
+      "sky": "#B5DAFB",
+      "ink": "#1C2B33",
+      "user_bubble_light": "#CBE5FF",
+      "user_bubble_dark": "#0074E8",
+      "dark_bg": "#181819"
+    },
+    "fonts": "Meta Optimistic is not public; closest free: Wix Madefor Display/Text, Inter, Figtree",
+    "logo": "Muse single-stroke blue 'm' (Jessica Hische) https://muse.ai/images/landing/brand/muse-logo.svg",
+    "disclaimer": "Spec piece: small 'Concept film. Not affiliated with Meta.' at the end (user's choice)",
+    "lines": [
+      "Muse does the work. You stay in control.",
+      "Try Muse at muse.ai"
+    ],
+    "footage_cadence": "archival 24fps footage played at 20fps (each source frame held exactly 3 output frames at 60fps)"
+  },
+  "answers": {
+    "length": {
+      "value": "47",
+      "says": "47",
+      "source": "user",
+      "note": "wrote: 47 second long"
+    },
+    "fps": {
+      "value": "60",
+      "says": "60",
+      "source": "user",
+      "note": "wrote: I am expecting 60 fps"
+    },
+    "goal": {
+      "value": "Story-driven, with strong branding, and announcing Muse as well",
+      "says": "Story-driven, with strong branding, and announcing Muse as well",
+      "source": "user",
+      "note": "user's words: I want it to driven by a story, with strong branding in mind, and announcing it as well"
+    },
+    "screens": {
+      "value": "redraw",
+      "says": "Redraw the real interface",
+      "source": "user",
+      "note": "simplified Muse screens in code: chat, live task card, Allow/Deny approval card; only what the story needs, no mascot"
+    },
+    "voice": {
+      "value": "ElevenLabs voiceover made by Claude in the user's Chrome: warm, close female voice, unhurried, intimate",
+      "says": "ElevenLabs voiceover made by Claude in the user's Chrome: warm, close female voice, unhurried, intimate",
+      "source": "user",
+      "note": "user chose: Warm, close female voice"
+    },
+    "music": {
+      "value": "find",
+      "says": "Find one",
+      "source": "user",
+      "note": "download top 5 candidates from research/music.md, measure each with track-scan, cut the best to 47s; credit CC BY tracks"
+    },
+    "mood": {
+      "value": "build",
+      "says": "Tension, then release",
+      "source": "user",
+      "note": "quiet piano, strings tighten as the old way piles up, silence at the break, warm soaring release into the logo"
+    },
+    "style": {
+      "value": "none",
+      "says": "Flowreel's own",
+      "source": "user",
+      "note": "Drawn film + B-roll: mostly code-drawn motion graphics, B-roll clips inside drawn frames and cards"
+    },
+    "place": {
+      "value": [
+        "site"
+      ],
+      "says": "Website",
+      "source": "user",
+      "note": "Website or YouTube"
+    },
+    "audience": {
+      "value": "Everyone, across time: people have always buried themselves in chores; archival film shows that, then today's version",
+      "says": "Everyone, across time: people have always buried themselves in chores; archival film shows that, then today's version",
+      "source": "user"
+    },
+    "after": {
+      "value": "try",
+      "says": "Try or download it",
+      "source": "user",
+      "note": "one clear line such as Try Muse today"
+    },
+    "idea": {
+      "value": "A century of chores, handed off: old B&W film of people doing busywork by hand gives way to Muse doing it, in colour. Muse does the work. You stay in control.",
+      "says": "A century of chores, handed off: old B&W film of people doing busywork by hand gives way to Muse doing it, in colour. Muse does the work. You stay in control.",
+      "source": "user"
+    },
+    "proof": {
+      "value": "Meta's public facts plus invented demo content on screens; tell the user which parts are invented",
+      "says": "Meta's public facts plus invented demo content on screens; tell the user which parts are invented",
+      "source": "user"
+    },
+    "words": {
+      "value": "write",
+      "says": "Write them for me",
+      "source": "user",
+      "note": "voiceover script plus a few key words on screen; user sees every line first"
+    },
+    "language": {
+      "value": "English (US)",
+      "says": "English (US)",
+      "source": "user"
+    },
+    "shape": {
+      "value": "stops",
+      "says": "The wrong way stops",
+      "source": "user",
+      "note": "decades of chores in old film speed up and pile up until it breaks; then quiet, colour, and Muse doing it"
+    },
+    "opening": {
+      "value": "statement",
+      "says": "A short statement",
+      "source": "user"
+    },
+    "pace": {
+      "value": "balanced",
+      "says": "Balanced",
+      "source": "user"
+    },
+    "camera": {
+      "value": "ride",
+      "says": "Rides along",
+      "source": "user"
+    },
+    "peak": {
+      "value": "The old way breaks: the pile of decades snaps, silence, and the first frame of colour (the turn)",
+      "says": "The old way breaks: the pile of decades snaps, silence, and the first frame of colour (the turn)",
+      "source": "user"
+    },
+    "typemove": {
+      "value": "calm",
+      "says": "Quietly",
+      "source": "user"
+    },
+    "references": {
+      "value": "Use what research finds: top 3 AI launch films 2024-2026 as the quality bar, shown to the user",
+      "says": "Use what research finds: top 3 AI launch films 2024-2026 as the quality bar, shown to the user",
+      "source": "user"
+    },
+    "avoid": {
+      "value": [
+        "hype",
+        "neon",
+        "stock"
+      ],
+      "says": "Big promises, Neon and heavy glow, Stock photos",
+      "source": "user",
+      "note": "stock = modern stock people/offices; archival film is fine"
+    },
+    "private": {
+      "value": [
+        "nothing"
+      ],
+      "says": "Nothing special",
+      "source": "user"
+    },
+    "effects": {
+      "value": "rich",
+      "says": "Every move has a sound",
+      "source": "user"
+    },
+    "world": {
+      "value": "light",
+      "says": "Light, like paper",
+      "source": "user",
+      "note": "First half: grainy B&W archival film on a deep dark stage. At the break it opens into Muse's bright white and sky-blue world and stays light"
+    },
+    "palette": {
+      "value": "site",
+      "says": "The website's colours",
+      "source": "user",
+      "note": "Muse blue #0064E0, sky #B5DAFB, white, ink #1C2B33; old film stays true black and white"
+    },
+    "surface": {
+      "value": [
+        "paper",
+        "Film texture: real grain, gate weave, light leaks, sprocket edges on the old footage",
+        "glass"
+      ],
+      "says": "Clean cards on paper, Film texture: real grain, gate weave, light leaks, sprocket edges on the old footage, Glass",
+      "source": "user"
+    },
+    "type": {
+      "value": "Wix Madefor Display",
+      "says": "Wix Madefor Display",
+      "source": "user",
+      "note": "free, by Dalton Maag, closest to Meta's Optimistic"
+    },
+    "carrier": {
+      "value": "One line that draws the Muse 'm': a single line runs through every scene (pen stroke in old film, phone cord, ticker tape, Muse's progress line) and finally draws the one-stroke Muse 'm'",
+      "says": "One line that draws the Muse 'm': a single line runs through every scene (pen stroke in old film, phone cord, ticker tape, Muse's progress line) and finally draws the one-stroke Muse 'm'",
+      "source": "user"
+    },
+    "ending": {
+      "value": "button",
+      "says": "Logo, line and button",
+      "source": "user",
+      "note": "Muse 'm', 'Muse does the work. You stay in control.' and 'Try Muse at muse.ai'"
+    },
+    "logo": {
+      "value": "site",
+      "says": "From the website",
+      "source": "user",
+      "note": "download official muse-logo.svg from muse.ai and rebuild as one clean path"
+    },
+    "frame": {
+      "value": "2560x1440",
+      "says": "2560x1440",
+      "source": "user",
+      "note": "wide 1440p for website and YouTube"
+    },
+    "review": {
+      "value": "all",
+      "says": "At every step",
+      "source": "user"
+    },
+    "photos": {
+      "value": "ChatGPT-generated images, generously: designed key art, textures and demo photos wherever they help (original, no real brands or characters)",
+      "says": "ChatGPT-generated images, generously: designed key art, textures and demo photos wherever they help (original, no real brands or characters)",
+      "source": "user"
+    }
+  },
+  "materials": [
+    {
+      "kind": "footage",
+      "url": "https://publicfootagearchive.com/",
+      "rights": "US government public-domain films via National Archives/archive.org; site grants no licence of its own, no terms page; some films flagged possibly restricted. Final picks to be cleared by the user."
+    }
+  ],
+  "references": [],
+  "accepted": [
+    "glass-light"
+  ],
+  "agreed": "2026-12-17T18:51:07.212Z"
+}

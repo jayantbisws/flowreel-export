@@ -1,0 +1,226 @@
+{
+  "format": "flowreel-brief/1",
+  "made": "2026-12-15T13:48:37.405Z",
+  "ready": true,
+  "raw": [
+    "analyze this using /flowreel's animation, then make a 30s test film on an imaginary product called \"ROCK\"",
+    "Rock is counterpart of Brick in the refernece, you are free to use my piunterest as required.",
+    "I love how everything is 2D animated that is interacting with a real object that too in 3D space, so figure that out too.",
+    "Production pipeline remains same",
+    "Announcement: ROCK itself launches ('Introducing ROCK. Notes that don't move.' The rock is the app)"
+  ],
+  "facts": {
+    "name": "ROCK",
+    "not_claimed": [
+      "ROCK is imaginary: every feature, number and logo is invented for a test film"
+    ],
+    "does": "ROCK is a rock-solid notes app: notes that never break, never vanish, always there where you left them (imaginary product)",
+    "words": [
+      "rock-solid",
+      "notes"
+    ],
+    "lines": []
+  },
+  "answers": {
+    "length": {
+      "value": "15-25",
+      "says": "15 to 25 seconds",
+      "source": "user",
+      "note": "changed from the 30 s in the first message"
+    },
+    "style": {
+      "value": "none",
+      "says": "Flowreel's own",
+      "source": "user"
+    },
+    "goal": {
+      "value": "launch",
+      "says": "Announce something new",
+      "source": "user"
+    },
+    "place": {
+      "value": [
+        "reels"
+      ],
+      "says": "Reels, TikTok, Shorts",
+      "source": "user"
+    },
+    "audience": {
+      "value": "Creators and founders: the idea from 2 a.m. is gone because the app crashed or the note got lost",
+      "says": "Creators and founders: the idea from 2 a.m. is gone because the app crashed or the note got lost",
+      "source": "user"
+    },
+    "after": {
+      "value": "try",
+      "says": "Try or download it",
+      "source": "user"
+    },
+    "idea": {
+      "value": "Notes stick to ROCK: drawn notes fly at the spinning real rock and stick to its faces like stickers, while everything else drawn falls apart. Your ideas stay put on ROCK.",
+      "says": "Notes stick to ROCK: drawn notes fly at the spinning real rock and stick to its faces like stickers, while everything else drawn falls apart. Your ideas stay put on ROCK.",
+      "source": "user"
+    },
+    "proof": {
+      "value": "demo",
+      "says": "Invented example content",
+      "source": "user"
+    },
+    "words": {
+      "value": "write",
+      "says": "Write them for me",
+      "source": "user"
+    },
+    "language": {
+      "value": "English",
+      "says": "English",
+      "source": "user"
+    },
+    "carrier": {
+      "value": "The real scanned rock itself: on screen the whole time, turning; notes collect on it until it becomes the logo object",
+      "says": "The real scanned rock itself: on screen the whole time, turning; notes collect on it until it becomes the logo object",
+      "source": "user"
+    },
+    "shape": {
+      "value": "stops",
+      "says": "The wrong way stops",
+      "source": "user"
+    },
+    "opening": {
+      "value": "motion",
+      "says": "The object already moving",
+      "source": "user"
+    },
+    "ending": {
+      "value": "button",
+      "says": "Logo, line and button",
+      "source": "user"
+    },
+    "world": {
+      "value": "light",
+      "says": "Light, like paper",
+      "source": "user"
+    },
+    "palette": {
+      "value": "From the user's Pinterest boards, shown with the concepts",
+      "says": "From the user's Pinterest boards, shown with the concepts",
+      "source": "user"
+    },
+    "surface": {
+      "value": [
+        "Flat colour, thick ink outline: cartoon notes, pins, cables, like the reference's cable"
+      ],
+      "says": "Flat colour, thick ink outline: cartoon notes, pins, cables, like the reference's cable",
+      "source": "user"
+    },
+    "type": {
+      "value": "neutral",
+      "says": "Neutral and bold",
+      "source": "user",
+      "note": "Helvetica, tracking -60, never italic (standing rule)"
+    },
+    "pace": {
+      "value": "driving",
+      "says": "Driving",
+      "source": "user"
+    },
+    "camera": {
+      "value": "still",
+      "says": "Stays calm",
+      "source": "user"
+    },
+    "peak": {
+      "value": "The rock lands, notes stick: drawn chaos peaks, the rock slams into frame, every flying note snaps onto its faces at once",
+      "says": "The rock lands, notes stick: drawn chaos peaks, the rock slams into frame, every flying note snaps onto its faces at once",
+      "source": "user"
+    },
+    "typemove": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated",
+      "note": "typed for note text, weight for ROCK lines"
+    },
+    "references": {
+      "value": "none",
+      "says": "No, surprise me",
+      "source": "user",
+      "note": "just the brick reel plus Pinterest"
+    },
+    "avoid": {
+      "value": [
+        "hype",
+        "neon",
+        "stock"
+      ],
+      "says": "Big promises, Neon and heavy glow, Stock photos",
+      "source": "user"
+    },
+    "private": {
+      "value": [
+        "nothing"
+      ],
+      "says": "Nothing special",
+      "source": "user"
+    },
+    "music": {
+      "value": "find",
+      "says": "Find one",
+      "source": "user"
+    },
+    "effects": {
+      "value": "rich",
+      "says": "Every move has a sound",
+      "source": "user"
+    },
+    "voice": {
+      "value": "none",
+      "says": "No voice",
+      "source": "user"
+    },
+    "mood": {
+      "value": "build",
+      "says": "Tension, then release",
+      "source": "user"
+    },
+    "logo": {
+      "value": "word",
+      "says": "There is no logo",
+      "source": "user",
+      "note": "ROCK in Helvetica Bold at -60; the real rock is the symbol"
+    },
+    "screens": {
+      "value": "none",
+      "says": "Not shown",
+      "source": "user"
+    },
+    "photos": {
+      "value": "A CC0 photo-scanned rock model from Poly Haven (glTF + textures), downloaded with the user's yes",
+      "says": "A CC0 photo-scanned rock model from Poly Haven (glTF + textures), downloaded with the user's yes",
+      "source": "user"
+    },
+    "frame": {
+      "value": "1080x1350",
+      "says": "Feed 4:5",
+      "source": "user"
+    },
+    "fps": {
+      "value": "60",
+      "says": "60",
+      "source": "user"
+    },
+    "review": {
+      "value": "all",
+      "says": "At every step",
+      "source": "user"
+    }
+  },
+  "materials": [],
+  "references": [
+    {
+      "url": "https://www.instagram.com/reel/Dg49cGmpyA-/",
+      "take": "2D flat animation (cable, stickers, bursts, pixel icons) interacting in depth with a real photo-scanned object turning in 3D on flat paper",
+      "avoid": "naming it; 4:3 frame; hard-to-read title reveal"
+    }
+  ],
+  "accepted": [],
+  "agreed": "2026-12-15T13:55:37.943Z"
+}

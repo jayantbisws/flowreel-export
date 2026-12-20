@@ -1,0 +1,10 @@
+// best place to jump from one passage into another: same notes before and after the join, same loudness
+//   node joins.mjs track fromA toA fromB toB
+import { spawnSync } from 'node:child_process';
+const [f, ...n] = process.argv.slice(2), [a0, a1, b0, b1] = n.map(Number), SR = 11025, r = spawnSync('ffmpeg', ['-v', 'error', '-i', f, '-ac', '1', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 30 }), x = new Float32Array(r.stdout.buffer, r.stdout.byteOffset, r.stdout.length >> 2);
+const feat = (t, d = 0.3) => { const i0 = Math.floor(t * SR), N = Math.floor(d * SR), v = []; for (let m = 40; m < 92; m++) { const c = 2 * Math.cos(2 * Math.PI * 440 * 2 ** ((m - 69) / 12) / SR); let s1 = 0, s2 = 0; for (let j = 0; j < N; j++) { const s0 = x[i0 + j] * (0.5 - 0.5 * Math.cos(2 * Math.PI * j / N)) + c * s1 - s2; s2 = s1; s1 = s0; } v.push(Math.sqrt(Math.max(0, s1 * s1 + s2 * s2 - c * s1 * s2))); } return v; };
+const cos = (p, q) => { let s = 0, u = 0, w = 0; p.forEach((v, i) => { s += v * q[i]; u += v * v; w += q[i] * q[i]; }); return s / Math.sqrt(u * w || 1); }, fold = (v) => { const o = Array(12).fill(0); v.forEach((c, i) => (o[(i + 40) % 12] += c)); return o; }, en = (v) => 20 * Math.log10(Math.hypot(...v) + 1e-9);
+const grid = (lo, hi) => { const o = []; for (let t = lo; t <= hi; t += 0.05) o.push([t, feat(t - 0.3), feat(t), feat(t + 0.3)]); return o; }, A = grid(a0, a1), B = grid(b0, b1), out = [];
+for (const p of A) for (const q of B) { const s = 0.5 * cos(p[2], q[2]) + 0.25 * cos(fold(p[1]), fold(q[1])) + 0.25 * cos(fold(p[3]), fold(q[3])) - 0.015 * Math.abs(en(p[1]) - en(q[2])); out.push([s, p[0], q[0]]); }
+out.sort((p, q) => q[0] - p[0]); const seen = []; for (const o of out) { if (seen.some((s) => Math.abs(s[1] - o[1]) < 0.2 && Math.abs(s[2] - o[2]) < 0.2)) continue; seen.push(o); if (seen.length > 14) break; }
+seen.forEach((o) => console.log(o[0].toFixed(3), 'leave', o[1].toFixed(2), 'enter', o[2].toFixed(2), 'loudness', en(feat(o[1] - 0.3)).toFixed(0), en(feat(o[2])).toFixed(0)));

@@ -1,0 +1,180 @@
+{
+  "format": "flowreel-feedback-log/1",
+  "rounds": [
+    {
+      "round": 1,
+      "format": "flowreel-feedback/1",
+      "film": "Jensen Huang: time machine",
+      "cut": "v1",
+      "made": "2026-12-14T12:00:00Z",
+      "verdict": "redo",
+      "overall": "Communicate an idea, do not showcase a product.",
+      "scenes": {},
+      "notes": [
+        {
+          "id": "R1-01",
+          "at": 1,
+          "kind": "keep",
+          "topic": "motion",
+          "weight": "must",
+          "says": "The start, as in a time machine, starts fine",
+          "status": "protect"
+        },
+        {
+          "id": "R1-02",
+          "at": 2.8,
+          "kind": "remove",
+          "topic": "look",
+          "weight": "must",
+          "says": "That glowing dot does not work",
+          "status": "done",
+          "how": "Dot removed everywhere. The worlds carry the film now",
+          "answered": "2026-12-14T19:20:29.501Z"
+        },
+        {
+          "id": "R1-03",
+          "at": 6,
+          "kind": "change",
+          "topic": "type",
+          "weight": "must",
+          "says": "The quote 'because it lets you see the future sooner' does not work at all. I want it on screen",
+          "status": "done",
+          "how": "Words stand on the full picture while the camera flies down a corridor of this film's own later moments and lands in the next shot",
+          "answered": "2026-12-14T19:20:29.552Z"
+        },
+        {
+          "id": "R1-04",
+          "at": 9,
+          "kind": "remove",
+          "topic": "look",
+          "weight": "must",
+          "says": "The audio tracking does not make sense",
+          "status": "done",
+          "how": "Waveform removed",
+          "answered": "2026-12-14T19:20:29.576Z"
+        },
+        {
+          "id": "R1-05",
+          "at": 20,
+          "kind": "change",
+          "topic": "type",
+          "weight": "must",
+          "says": "The quote 'I can do my life's work in my lifetime' the way it was done is not allowed",
+          "status": "done",
+          "how": "No card. The words stand on a full-screen cloud of light: a life's work, with one ring closing around it",
+          "answered": "2026-12-14T19:20:29.600Z"
+        },
+        {
+          "id": "R1-06",
+          "at": 25,
+          "kind": "change",
+          "topic": "motion",
+          "weight": "must",
+          "says": "Within his lifetime: the line goes beyond the glass without any effect, looks very weird",
+          "status": "done",
+          "how": "Bar and glass panel removed. The cloud spills past a ring called One lifetime, then gathers into a sphere inside it",
+          "answered": "2026-12-14T19:20:29.625Z"
+        },
+        {
+          "id": "R1-07",
+          "kind": "change",
+          "topic": "look",
+          "weight": "must",
+          "says": "A lot of polish needs to be cleared out",
+          "status": "done",
+          "how": "Every scene change redrawn and read on dense sheets; face dissolves, hair edges, label positions and type contrast fixed; a wrong frame at 22.1 s removed",
+          "answered": "2026-12-14T19:20:29.646Z"
+        },
+        {
+          "id": "R1-08",
+          "at": 41,
+          "kind": "change",
+          "topic": "look",
+          "weight": "must",
+          "says": "Virtual city and traffic properly lit, textured, feel like a world, real colour grading, not pastel shapes",
+          "status": "done",
+          "how": "City, traffic and planet are path traced: sun, shadows, reflections, haze, depth of field, wet asphalt, film grade",
+          "answered": "2026-12-14T19:20:29.667Z"
+        },
+        {
+          "id": "R1-09",
+          "kind": "change",
+          "topic": "story",
+          "weight": "must",
+          "says": "We are not showcasing a product, we are communicating an idea",
+          "status": "done",
+          "how": "Each scene now shows what the sentence means; no product panels or cards left",
+          "answered": "2026-12-14T19:20:29.689Z"
+        },
+        {
+          "id": "R1-10",
+          "kind": "change",
+          "topic": "type",
+          "weight": "must",
+          "says": "Font size slightly smaller overall",
+          "status": "done",
+          "how": "Captions 100 to 78 px, emphasis 150 to 116 px, labels 42 to 32 px",
+          "answered": "2026-12-14T19:20:29.714Z"
+        },
+        {
+          "id": "R1-11",
+          "kind": "change",
+          "topic": "look",
+          "weight": "must",
+          "says": "NVIDIA green wherever an accent is used",
+          "status": "done",
+          "how": "Accent is #76b900 in all type, the car, the path and the ring of light",
+          "answered": "2026-12-14T19:20:29.740Z"
+        },
+        {
+          "id": "R1-12",
+          "kind": "add",
+          "topic": "look",
+          "weight": "must",
+          "says": "Much more on the footage and full-screen animations, with finesse and grainy noisy textures like the reference spheres, in 3D scenes and in elements around the footage",
+          "status": "done",
+          "how": "Both speakers are cut out and stand inside the worlds; eight full-screen scenes; grain in every world and one film grain over all",
+          "answered": "2026-12-14T19:20:29.762Z"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "format": "flowreel-feedback/1",
+      "film": "Jensen Huang: time machine",
+      "cut": "v2",
+      "made": "2026-12-15T10:00:00Z",
+      "verdict": "redo",
+      "overall": "Plan it better. Think of the whole video from visual storytelling, with the ultimate experience.",
+      "scenes": {},
+      "notes": [
+        {
+          "id": "R2-01",
+          "kind": "change",
+          "topic": "story",
+          "weight": "must",
+          "says": "Plan it better: the whole video, think from a visual storytelling with ultimate experience",
+          "status": "open"
+        },
+        {
+          "id": "R2-02",
+          "at": 13,
+          "kind": "remove",
+          "topic": "look",
+          "weight": "must",
+          "says": "The whole rotoscoped part is terrible, rather not have that",
+          "status": "open"
+        },
+        {
+          "id": "R2-03",
+          "at": 13,
+          "kind": "keep",
+          "topic": "look",
+          "weight": "should",
+          "says": "We can still use the technique to put elements behind people",
+          "status": "protect"
+        }
+      ]
+    }
+  ]
+}

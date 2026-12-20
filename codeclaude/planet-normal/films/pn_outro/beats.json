@@ -1,0 +1,10 @@
+{
+  "idea": "The rocket leaves its logo and its trail writes where to follow the show, then it flies home.",
+  "mode": "light", "bpm": 133.35, "peaks": [0.76, 4.36], "hold": 5.4,
+  "scenes": [
+    { "name": "Launch", "from": 0, "to": 2.0, "says": [], "sees": "The full logo; the rocket climbs off it and arcs right while the logo glides left.", "camera": "Locked.", "becomes": { "object": "the rocket's trail", "into": "the first underline", "move": "stretch" } },
+    { "name": "Substack + YouTube", "from": 2.0, "to": 3.6, "says": ["SUBSTACK planetnormal.co.uk", "YOUTUBE @PlanetNormal"], "sees": "The trail underlines each address as it rises.", "camera": "Locked.", "becomes": { "object": "the trail", "into": "an orbit round the subscribe slot", "move": "follow the line" } },
+    { "name": "Orbit + home", "from": 3.6, "to": 6.16, "says": [], "sees": "One orbit closes on the bar, the rocket leaves the frame and comes back round the planet into the logo.", "camera": "Locked.", "becomes": { "object": "the rocket", "into": "the logo again", "move": "the original lap" } },
+    { "name": "Hold", "from": 6.16, "to": 11.56, "says": [], "sees": "Card holds for YouTube's end screen; a red light keeps running round the orbit.", "camera": "1.8% push." }
+  ]
+}

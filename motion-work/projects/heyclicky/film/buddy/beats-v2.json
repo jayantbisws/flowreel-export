@@ -1,0 +1,24 @@
+{
+  "idea": "Say it, and the little friend in your Mac does it: seven real windows in half a minute, and then everything goes home into the notch.",
+  "mode": "light",
+  "bpm": 106,
+  "peaks": [2.46, 4.89, 12.74, 19.58, 24.16, 30.09, 33.22],
+  "hold": 1.6,
+  "scenes": [
+    { "name": "Again", "from": 0, "to": 2.46, "says": ["wait, what?", "again."], "sees": "A lecture is replayed faster and faster until it all freezes.", "camera": "Pushes in.", "becomes": { "object": "the frozen pile", "into": "an empty page", "move": "fall" } },
+    { "name": "Silence", "from": 2.46, "to": 4.89, "sees": "One pointer alone. Something blue looks out from behind it.", "camera": "Closes in on the pointer.", "becomes": { "object": "the small blue triangle", "into": "the whole screen", "move": "burst" } },
+    { "name": "Hey", "from": 4.89, "to": 6.1, "says": ["hey."], "sees": "Sky and grass pour out. The menu bar and the notch drop in.", "camera": "Falls back.", "becomes": { "object": "the five sound bars", "into": "the circle of the diagram", "move": "close up and fly" } },
+    { "name": "Lecture", "from": 6.1, "to": 8.9, "says": ["a wave is a circle, unrolled."], "sees": "It circles the thing that matters and pulls the wave out of it, past the edge of the window.", "camera": "Close on the circle, then rides along.", "becomes": { "object": "the wave", "into": "a recording in the beat maker", "move": "run on" } },
+    { "name": "Beat maker", "from": 8.9, "to": 12.74, "says": ["help me make a beat."], "sees": "It rings the next step, the pointer clicks it just before the playhead arrives.", "camera": "Pushes to the steps.", "becomes": { "object": "the four lit steps", "into": "four mondays", "move": "jump" } },
+    { "name": "Calendar", "from": 12.74, "to": 15.06, "says": ["quiz me every monday."], "sees": "Each step lands as an event, one on each Monday.", "camera": "Small push in.", "becomes": { "object": "the calendar", "into": "a desktop full of files", "move": "throw up" } },
+    { "name": "Desktop", "from": 15.06, "to": 17.5, "says": ["clean this up."], "sees": "23 files fly into their folders. One is left.", "camera": "Still.", "becomes": { "object": "the last file", "into": "its own window", "move": "open" } },
+    { "name": "Lease", "from": 17.5, "to": 19.58, "says": ["what am i signing?"], "sees": "It circles the one line that costs money and says it in plain words.", "camera": "Pushes close to the line.", "becomes": { "object": "the pen ring", "into": "the ring around the figure", "move": "whip" } },
+    { "name": "3d", "from": 19.58, "to": 21.98, "says": ["show me in 3d."], "sees": "The flat ladder twists into a helix that grows out of the window.", "camera": "Still; the model comes forward.", "becomes": { "object": "the helix", "into": "the text cursor", "move": "squeeze" } },
+    { "name": "Notes", "from": 21.98, "to": 24.16, "says": ["talk in 117 languages."], "sees": "The notch says Dictating. Good morning is typed in five languages.", "camera": "Still.", "becomes": { "object": "the buddy", "into": "three agents", "move": "split" } },
+    { "name": "Mail", "from": 24.16, "to": 26.2, "says": ["answer these."], "sees": "Three agents write three replies at once and send them.", "camera": "Still.", "becomes": { "object": "the mail window", "into": "one of seven windows", "move": "step back" } },
+    { "name": "Home", "from": 26.2, "to": 27.8, "says": ["it all lives in the notch."], "sees": "All seven windows pour into the notch, one after the other.", "camera": "Still.", "becomes": { "object": "the notch", "into": "the morning view", "move": "widen" } },
+    { "name": "Morning", "from": 27.8, "to": 30.86, "sees": "The notch opens with the product's own line, 3 things i can take off your plate. Three cards fall out and draw themselves. Do it. ON IT.", "camera": "Pushes to the card.", "becomes": { "object": "the black of the notch", "into": "the dark around the face", "move": "fly in" } },
+    { "name": "Face", "from": 30.86, "to": 33.22, "sees": "The pointer draws the mouth, the buddy becomes the eye. The eyes shut on the second last chord.", "camera": "Into the notch.", "becomes": { "object": "the opening eyes", "into": "the light page", "move": "flood" } },
+    { "name": "Logo", "from": 33.22, "to": 34.95, "sees": "Eyes open on the last chord. Only the logo.", "camera": "Almost still." }
+  ]
+}

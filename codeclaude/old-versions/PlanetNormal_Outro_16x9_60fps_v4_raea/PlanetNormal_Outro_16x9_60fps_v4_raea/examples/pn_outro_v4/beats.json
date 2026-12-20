@@ -1,0 +1,10 @@
+{
+  "idea": "The logo re-sets itself to the top left and the card writes itself: where to read, where to watch, and an orbit round the subscribe button.",
+  "mode": "dark", "bpm": 133.35, "peaks": [0.77, 4.37], "hold": 5.4,
+  "scenes": [
+    { "name": "Logo", "from": 0, "to": 0.77, "says": ["Planet Normal"], "sees": "The reverse stacked logo centred, coming out of a blur.", "camera": "Locked.", "becomes": { "object": "the logo", "into": "the card's header", "move": "re-set from stacked to horizontal" } },
+    { "name": "Re-set", "from": 0.77, "to": 2.57, "says": [], "sees": "The logo glides to the top left; the planet horizon rises at the bottom right.", "camera": "Locked.", "becomes": { "object": "the hairline", "into": "the links", "move": "the links rise under it" } },
+    { "name": "Links", "from": 2.57, "to": 4.37, "says": ["planetnormal.co.uk", "@PlanetNormal"], "sees": "Read and watch it on Substack, Watch it on YouTube.", "camera": "Locked.", "becomes": { "object": "a red light", "into": "the orbit round the subscribe button", "move": "draws on" } },
+    { "name": "Orbit + hold", "from": 4.37, "to": 11.56, "says": [], "sees": "The orbit draws itself round the subscribe space, the sponsor rises, the card holds with the light circling.", "camera": "2% push." }
+  ]
+}

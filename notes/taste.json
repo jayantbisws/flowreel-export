@@ -1,0 +1,79 @@
+{
+  "format": "flowreel-taste/1",
+  "rules": [
+    {
+      "rule": "Helvetica with tracking -60 for all type; never italics or slanted type, also not for numbers",
+      "topic": "type",
+      "from": "Rosaville Meet 16x9, chat 2026-12-14",
+      "since": "2026-12-14",
+      "times": 1
+    }
+  ],
+  "seen": [
+    {
+      "topic": "look",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-02"
+    },
+    {
+      "topic": "type",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-03"
+    },
+    {
+      "topic": "look",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-04"
+    },
+    {
+      "topic": "type",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-05"
+    },
+    {
+      "topic": "motion",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-06"
+    },
+    {
+      "topic": "look",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-07"
+    },
+    {
+      "topic": "look",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-08"
+    },
+    {
+      "topic": "story",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-09"
+    },
+    {
+      "topic": "type",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-10"
+    },
+    {
+      "topic": "look",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-11"
+    },
+    {
+      "topic": "look",
+      "film": "Jensen Huang: time machine",
+      "id": "R1-12"
+    },
+    {
+      "topic": "story",
+      "film": "Jensen Huang: time machine",
+      "id": "R2-01"
+    },
+    {
+      "topic": "look",
+      "film": "Jensen Huang: time machine",
+      "id": "R2-02"
+    }
+  ]
+}

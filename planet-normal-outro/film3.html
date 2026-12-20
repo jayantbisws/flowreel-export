@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Planet Normal outro v3</title>
+<style>
+  @font-face { font-family: Helv; src: url(fonts/NimbusSans-Bold.otf); font-weight: 700; }
+  html, body { margin: 0; background: #111; overflow: hidden; height: 100%; }
+  #fit { transform-origin: 0 0; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #F5F1E6; }
+  #stage > *, .abs { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+  .clip { overflow: hidden; }
+  #hud { position: fixed; left: 8px; bottom: 6px; font: 12px/1.4 monospace; color: #9aa; }
+</style>
+</head>
+<body>
+<div id="fit"><div id="stage"></div></div>
+<div id="hud"></div>
+<audio id="aud" src="raea/media/music.wav" preload="auto"></audio>
+
+<script>
+/* Planet Normal outro v3: 8 s, 240 frames at 30 fps, 1920x1080.
+   This page is the source of truth. rowAt(frame) returns every number a frame needs, in frame pixels;
+   paint(row) draws it from flat layers (pictures + transforms only). tools/bake3.mjs exports the same
+   layers and rows for the raea composition, which is a straight port of paint(). */
+const W = 1920, H = 1080, FPS = 30, T = 8, NF = T * FPS;
+const K = 0.6, W0 = Math.round(3893 * K), H0 = Math.round(4000 * K);
+const B = 540 / H0;                      // lockup is 540 px tall at zoom 1
+const MS = 1 / (K * 0.97325), SPLIT_Y = Math.round(2400 * K), LINE_Y = Math.round(3235 * K);
+const AX = 3381 * 0.97325 * K, AY = 856 * 0.97325 * K;   // where the ring meets the rocket
+const MARK_S = 0.75;                     // baked planet/ring frames are stored at this scale
+const RENDER = location.search.includes('render');
+
+// timeline (seconds). Music: loud build 0-3 s, then the tail.
+const T_POP0 = 0.1, T_POP1 = 0.72;      // planet pops up from below the frame (frame 0 is empty paper)
+const T_IN0 = 0.8, T_IN1 = 1.3;        // rocket streaks in behind the planet
+const T_ORB1 = 2.45;                     // lap ends, rocket locks in (T_IN1 is where the lap starts)
+const T_CAM0 = 2.5, T_CAM1 = 3.4;        // camera pulls back to the full lockup
+const T_WORD = 2.8, T_BAND = 3.35, T_SUB = 3.85, T_URL = 3.97, T_PILL = 4.3;
+// end card, frame px: logo centred in the cream zone above the navy band; text on the left margin, button on the right margin
+const LOGO_Y = 372, BAND_Y = 745, MARGIN = 120, SUB_BASE = 884, URL_BASE = 983, PILL_Y = 912;
+
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const io = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const out3 = x => 1 - Math.pow(1 - x, 3);
+const expo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const smooth = x => x * x * (3 - 2 * x);
+const DEG = 180 / Math.PI;
+const r4 = v => +v.toFixed(4);
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const mk = (w, h) => { const c = document.createElement('canvas'); c.width = Math.round(w); c.height = Math.round(h); return c; };
+
+let cx = 0, cy = 0, R = 0, PATH = [], IN = null, ROCKET_BOX = null, LETTERS = [], SPARKS = [];
+const L = {};        // layers: name -> canvas (exported as PNG by the bake)
+const SRC = {};      // working canvases at K scale: planet, pfull, ring
+
+// ---------- one-time setup ----------
+async function init() {
+  const img = new Image(); img.src = 'brand/logos/PN_Logo_Stacked_Full-Colour.png'; await img.decode();
+  try { await document.fonts.load('700 60px Helv'); } catch (e) {}
+  const c = mk(W0, H0), g = c.getContext('2d', { willReadFrequently: true });
+  g.imageSmoothingQuality = 'high'; g.drawImage(img, 0, 0, W0, H0);
+  const d = g.getImageData(0, 0, W0, H0).data;
+  const iP = new ImageData(W0, H0), iR = new ImageData(W0, H0), iK = new ImageData(W0, H0), iW = new ImageData(W0, H0);
+  let xmin = 1e9, xmax = -1, ymin = 1e9, kx0 = 1e9, ky0 = 1e9, kx1 = -1, ky1 = -1;
+  for (let y = 0; y < H0; y++) for (let x = 0; x < W0; x++) {
+    const i = (y * W0 + x) * 4, a = d[i + 3]; if (!a) continue;
+    let dst;
+    if (y >= SPLIT_Y) dst = iW;
+    else if (d[i] > 150 && d[i + 1] < 120) {
+      const xm = x * MS, ym = y * MS;
+      const rocket = (xm - ym > 2524) || (xm > 3100 && xm < 3400 && ym < 693 + (xm - 3144) * 0.345) || (ym > 900 && xm > 3482 + (ym - 900) * 0.28);
+      dst = rocket ? iK : iR;
+      if (rocket) { if (x < kx0) kx0 = x; if (x > kx1) kx1 = x; if (y < ky0) ky0 = y; if (y > ky1) ky1 = y; }
+    } else { dst = iP; if (a > 128) { if (x < xmin) xmin = x; if (x > xmax) xmax = x; if (y < ymin) ymin = y; } }
+    const o = dst.data; o[i] = d[i]; o[i + 1] = d[i + 1]; o[i + 2] = d[i + 2]; o[i + 3] = a;
+  }
+  R = (xmax - xmin + 1) / 2; cx = xmin + R; cy = ymin + R;
+  const put = (im, w, h, ox, oy) => { const e = mk(w, h); e.getContext('2d').putImageData(im, -ox, -oy); return e; };
+  SRC.planet = put(iP, W0, SPLIT_Y, 0, 0); SRC.ring = put(iR, W0, SPLIT_Y, 0, 0);
+  ROCKET_BOX = [kx0 - 2, ky0 - 2, kx1 - kx0 + 5, ky1 - ky0 + 5];
+  L.rocket = put(iK, ROCKET_BOX[2], ROCKET_BOX[3], ROCKET_BOX[0], ROCKET_BOX[1]);
+
+  // whole planet with no ring slot, and soft sphere lighting on both
+  SRC.pfull = mk(W0, SPLIT_Y);
+  { const fg = SRC.pfull.getContext('2d'), si = (Math.round(cy - R * .5) * W0 + Math.round(cx)) * 4;
+    fg.fillStyle = `rgb(${d[si]},${d[si + 1]},${d[si + 2]})`; fg.beginPath(); fg.arc(cx, cy, R - 0.1, 0, 6.2832); fg.fill(); }
+  for (const k of ['planet', 'pfull']) { const pg = SRC[k].getContext('2d'); pg.globalCompositeOperation = 'source-atop';
+    const gr = pg.createRadialGradient(cx + R * .38, cy + R * .38, R * .1, cx, cy, R * 1.02);
+    gr.addColorStop(0, 'rgba(92,110,235,.34)'); gr.addColorStop(.55, 'rgba(60,76,190,.10)'); gr.addColorStop(1, 'rgba(4,6,40,.30)');
+    pg.fillStyle = gr; pg.fillRect(0, 0, W0, SPLIT_Y); pg.globalCompositeOperation = 'source-over'; }
+
+  // the ring's slot: cut the ring's own shape, grown by SLOT px, out of the whole planet (thinner than the logo file's slot)
+  { const pg = SRC.planet.getContext('2d'), SLOT = 20; pg.clearRect(0, 0, W0, SPLIT_Y); pg.drawImage(SRC.pfull, 0, 0); pg.globalCompositeOperation = 'destination-out';
+    // not at the planet's upper left, where the ring's thin tail only touches the edge and would leave a notch
+    pg.save(); pg.beginPath(); pg.rect(cx, 0, W0, SPLIT_Y); pg.rect(0, cy + R * .2, cx, SPLIT_Y); pg.clip();
+    for (let i = 0; i < 24; i++) pg.drawImage(SRC.ring, Math.cos(i / 24 * 6.2832) * SLOT, Math.sin(i / 24 * 6.2832) * SLOT);
+    pg.drawImage(SRC.ring, 0, 0); pg.restore(); pg.globalCompositeOperation = 'source-over'; }
+
+  // wordmark split into letters (runs of columns with ink), each its own picture
+  let n = 0;
+  for (const [line, y0, y1] of [[0, SPLIT_Y, LINE_Y], [1, LINE_Y, H0]]) {
+    const h = y1 - y0, ink = new Uint8Array(W0);
+    for (let x = 0; x < W0; x++) for (let y = y0; y < y1; y++) if (iW.data[(y * W0 + x) * 4 + 3] > 40) { ink[x] = 1; break; }
+    let s = -1;
+    for (let x = 0; x <= W0; x++) {
+      if (x < W0 && ink[x]) { if (s < 0) s = x; }
+      else if (s >= 0) { const x0 = Math.max(0, s - 2), w = Math.min(W0, x + 2) - x0; L['letter' + n] = put(iW, w, h, x0, y0); LETTERS.push({ x: x0, y: y0, w, h, line }); n++; s = -1; }
+    }
+  }
+
+  // ring centreline, resampled by arc length
+  const bins = new Map(), rd = iR.data;
+  for (let y = 0; y < SPLIT_Y; y += 2) for (let x = 0; x < W0; x += 2) {
+    if (rd[(y * W0 + x) * 4 + 3] < 128) continue;
+    let a = Math.atan2(y - cy, x - cx) * DEG; if (a < -90) a += 360;
+    const b = Math.round(a); let e = bins.get(b); if (!e) bins.set(b, e = [0, 0, 0]); e[0] += x; e[1] += y; e[2]++;
+  }
+  const aAnch = Math.atan2(AY - cy, AX - cx) * DEG; let pts = [];
+  for (let b = 200; b > aAnch + 3; b--) { const e = bins.get(b); if (e && e[2] >= 3) pts.push({ x: e[0] / e[2], y: e[1] / e[2] }); }
+  pts.push({ x: AX, y: AY });
+  for (let pass = 0; pass < 3; pass++) pts = pts.map((p, i) => (i == 0 || i == pts.length - 1) ? p : { x: (pts[i - 1].x + p.x * 2 + pts[i + 1].x) / 4, y: (pts[i - 1].y + p.y * 2 + pts[i + 1].y) / 4 });
+  const cum = [0]; for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y));
+  const N = 300, total = cum[cum.length - 1]; let j = 0;
+  for (let i = 0; i < N; i++) { const s = total * i / (N - 1); while (j < pts.length - 2 && cum[j + 1] < s) j++;
+    const f = clamp((s - cum[j]) / (cum[j + 1] - cum[j] || 1)); PATH.push({ x: lerp(pts[j].x, pts[j + 1].x, f), y: lerp(pts[j].y, pts[j + 1].y, f), ang: 0 }); }
+  let prev = null;
+  for (let i = 0; i < N; i++) { const a = PATH[Math.max(0, i - 4)], b = PATH[Math.min(N - 1, i + 4)]; let ang = Math.atan2(b.y - a.y, b.x - a.x) * DEG; if (ang < 0) ang += 360;
+    if (prev !== null) { while (ang - prev > 180) ang -= 360; while (ang - prev < -180) ang += 360; } PATH[i].ang = prev = ang; }
+
+  // fly-in curve (working px): from off-screen right, behind the planet, into the start of the orbit
+  { const c0 = camAt(0.9), a0 = PATH[0].ang / DEG;
+    IN = { p0: { x: (2080 - c0.tx) / c0.s, y: (250 - c0.ty) / c0.s }, p1: { x: PATH[0].x - 1.1 * R * Math.cos(a0), y: PATH[0].y - 1.1 * R * Math.sin(a0) }, p2: { x: PATH[0].x, y: PATH[0].y } }; }
+
+  // flat effect layers
+  { const gc = L.glow = mk(1024, 1024), gg = gc.getContext('2d'); gg.filter = 'blur(8px)'; const gr = gg.createRadialGradient(512, 512, 0, 512, 512, 456);
+    [[0, 'rgba(240,60,88,0)'], [.30, 'rgba(240,60,88,0)'], [.47, 'rgba(240,60,88,.9)'], [.54, 'rgba(236,52,80,.9)'], [.63, 'rgba(222,50,74,.5)'], [.80, 'rgba(230,70,95,.18)'], [1, 'rgba(230,70,95,0)']].forEach(([p, c]) => gr.addColorStop(p, c)); gg.fillStyle = gr; gg.fillRect(0, 0, 1024, 1024); }
+  { const hc = L.haze = mk(512, 512), hg = hc.getContext('2d'), gr = hg.createRadialGradient(256, 256, 0, 256, 256, 256);
+    [[0, 'rgba(70,90,220,.16)'], [.5, 'rgba(90,100,220,.07)'], [1, 'rgba(90,100,220,0)']].forEach(([p, c]) => gr.addColorStop(p, c)); hg.fillStyle = gr; hg.fillRect(0, 0, 512, 512); }
+  { const sc = L.shock = mk(1024, 1024), sg = sc.getContext('2d'); sg.filter = 'blur(5px)'; sg.strokeStyle = 'rgba(206,32,48,.9)'; sg.lineWidth = 16; sg.beginPath(); sg.arc(512, 512, 470, 0, 6.2832); sg.stroke();
+    sg.filter = 'blur(22px)'; sg.strokeStyle = 'rgba(255,110,135,.55)'; sg.lineWidth = 40; sg.beginPath(); sg.arc(512, 512, 452, 0, 6.2832); sg.stroke(); }
+  { const tc = L.trail = mk(512, 64), tg = tc.getContext('2d'); tg.filter = 'blur(5px)'; const gr = tg.createLinearGradient(0, 0, 512, 0);
+    [[0, 'rgba(206,32,48,0)'], [.45, 'rgba(206,32,48,.35)'], [.85, 'rgba(226,50,70,.9)'], [1, 'rgba(255,150,140,1)']].forEach(([p, c]) => gr.addColorStop(p, c));
+    tg.fillStyle = gr; tg.beginPath(); tg.moveTo(8, 32); tg.lineTo(500, 14); tg.lineTo(500, 50); tg.closePath(); tg.fill(); }
+  { const bc = L.bg = mk(W, H), bg = bc.getContext('2d'); let gr;
+    bg.save(); bg.translate(960, 497); bg.scale(W * .70, H * .85); gr = bg.createRadialGradient(0, 0, 0, 0, 0, 1);
+    [[0, '#FCFAF3'], [.45, '#F5F1E6'], [1, '#E9E2D1']].forEach(([p, c]) => gr.addColorStop(p, c)); bg.fillStyle = gr; bg.fillRect(-2, -2, 4, 4); bg.restore();
+    bg.save(); bg.translate(960, 540); bg.scale(W * .72, H * .72); gr = bg.createRadialGradient(0, 0, 0, 0, 0, 1);
+    [[0, 'rgba(120,96,60,0)'], [.55, 'rgba(120,96,60,0)'], [1, 'rgba(120,96,60,.20)']].forEach(([p, c]) => gr.addColorStop(p, c)); bg.fillStyle = gr; bg.fillRect(-2, -2, 4, 4); bg.restore(); }
+  { const nc = L.grain = mk(2176, 1336), ng = nc.getContext('2d'), im = ng.createImageData(nc.width, nc.height), rn = mulberry32(99);
+    for (let i = 0; i < im.data.length; i += 4) { const v = rn(), dark = rn() < .6; im.data[i] = im.data[i + 1] = im.data[i + 2] = dark ? 30 : 255; im.data[i + 3] = v * v * (dark ? 52 : 44) * .9; }
+    ng.putImageData(im, 0, 0); }
+  for (const [name, seed, rmax, amax] of [['dust0', 7, 1.6, .30], ['dust1', 8, 2.6, .20]]) {
+    const dc = L[name] = mk(2600, 1500), dg = dc.getContext('2d'), rn = mulberry32(seed); dg.fillStyle = '#152266';
+    for (let i = 0; i < 80; i++) { dg.globalAlpha = .06 + amax * rn(); dg.beginPath(); dg.arc(rn() * 2600, rn() * 1500, .6 + rmax * rn() * rn(), 0, 6.2832); dg.fill(); } }
+  // end card: a navy band with a straight top edge, with the subscribe lines and the button on it. Type is Helvetica Bold at -0.06 em.
+  { const bc = L.band = mk(W, 480), bg = bc.getContext('2d'); bg.fillStyle = '#152266'; bg.fillRect(0, 0, W, 480); }
+  const line = (w, h, size, text, base, fill) => { const c = mk(w, h), g = c.getContext('2d'); g.font = `700 ${size}px Helv`; g.letterSpacing = `${-0.06 * size}px`; g.fillStyle = fill; g.fillText(text, 4, base); return c; };
+  L.sub = line(600, 90, 60, 'Subscribe at', 62, '#F5F1E6');
+  L.url = line(1300, 150, 96, 'www.PlanetNormal.co.uk', 106, '#FFFFFF');
+  { const pc = L.pill = mk(840, 260), pg = pc.getContext('2d'); pg.fillStyle = '#CE2030'; pg.beginPath(); pg.roundRect(4, 4, 832, 252, 126); pg.fill();
+    pg.font = '700 116px Helv'; pg.letterSpacing = `${-0.06 * 116}px`; pg.fillStyle = '#fff'; const m = pg.measureText('Subscribe'); pg.fillText('Subscribe', 420 - (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2, 130 + 42); }
+  L.mark = mk(W0 * MARK_S, SPLIT_Y * MARK_S);
+
+  const rs = mulberry32(5), cols = ['#CE2030', '#152266', '#ff6b81', '#CE2030', '#152266'];
+  for (let i = 0; i < 18; i++) SPARKS.push({ ang: rs() * 6.2832, dist: 70 + 190 * rs(), life: .5 + .6 * rs(), size: 4 + 7 * rs(), col: cols[i % 5], delay: .05 * rs() });
+
+  build(); paint(rowAt(0)); window.ready = true;
+}
+
+// ---------- pure helpers ----------
+function camAt(t) {
+  const e1 = io(seg(t, T_CAM0, T_CAM1));
+  let z = Math.exp(lerp(Math.log(1.95 - 0.12 * out3(seg(t, 0, T_CAM0))), 0, e1));
+  const fx = lerp(cx, W0 / 2, e1), fy = lerp(cy, H0 / 2, e1);
+  z *= 1 + 0.035 * smooth(seg(t, T_CAM1 - .2, T));
+  const s = B * z; return { s, z, tx: W / 2 - fx * s, ty: lerp(H / 2, LOGO_Y, e1) - fy * s + popY(t) };
+}
+/** The planet's entrance: 1150 px below its place at T_POP0, rising on a velocity curve (fast, easing out, slight overshoot). */
+function popY(t) { const x = seg(t, T_POP0, T_POP1); if (x >= 1) return 0; const c1 = 1.25, c3 = c1 + 1; return 1150 * -(c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2)); }
+function pathAt(u) { const f = clamp(u) * (PATH.length - 1), i = Math.min(PATH.length - 2, Math.floor(f)), k = f - i, a = PATH[i], b = PATH[i + 1];
+  return { x: lerp(a.x, b.x, k), y: lerp(a.y, b.y, k), ang: lerp(a.ang, b.ang, k) }; }
+function inAt(a) { const { p0, p1, p2 } = IN, q = 1 - a;
+  let ang = Math.atan2(2 * q * (p1.y - p0.y) + 2 * a * (p2.y - p1.y), 2 * q * (p1.x - p0.x) + 2 * a * (p2.x - p1.x)) * DEG; if (ang < 0) ang += 360;
+  return { x: q * q * p0.x + 2 * a * q * p1.x + a * a * p2.x, y: q * q * p0.y + 2 * a * q * p1.y + a * a * p2.y, ang }; }
+const orbitU = t => 1 - Math.pow(1 - seg(t, T_IN1, T_ORB1), 2.2);
+/** Where the rocket is at time t, in working px: position of its rear, heading in degrees, scale. null before it appears. */
+function rocketAt(t) {
+  if (t < T_IN0) return null;
+  if (t < T_IN1) { const a = Math.pow(seg(t, T_IN0, T_IN1), 0.9), p = inAt(a); return { ...p, sc: lerp(0.36, 0.22, a), behind: true, o: seg(t, T_IN0, T_IN0 + .05) }; }
+  const u = orbitU(t), p = pathAt(u), wob = t > T_ORB1 ? 1 + 0.09 * Math.exp(-(t - T_ORB1) * 8) * Math.sin((t - T_ORB1) * 24) : 1;
+  return { ...p, sc: (0.22 + 0.78 * smooth(u)) * wob, behind: false, o: 1 };
+}
+const hit = (t, t0, decay) => t < t0 ? 0 : (1 - Math.exp(-(t - t0) * 40)) * Math.exp(-(t - t0) * decay);
+
+/** Planet and ring for time t: light sweep, ring drawn up to the rocket, slot opening as it passes. */
+function drawMark(c, t) {
+  const g = c.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.width, c.height); g.scale(c.width / W0, c.width / W0);
+  const lit = 1, u = orbitU(t);
+  const wedge = (from, to) => { g.beginPath(); g.moveTo(cx, cy); g.arc(cx, cy, 4000, from / DEG, to / DEG); g.closePath(); g.clip(); };
+  let th = 198;
+  if (t >= T_IN1 && u < 1) { const p = pathAt(u); th = Math.atan2(p.y - cy, p.x - cx) * DEG; if (th < -90) th += 360; th -= 1; }
+  g.drawImage(SRC.planet, 0, 0);
+  if (u < 1) { g.save(); wedge(198 - 360, th); g.drawImage(SRC.pfull, 0, 0); g.restore(); }
+  if (lit < 1) {
+    const w = W0, h = H0, hyp = Math.hypot(w, h), dx = -h / hyp, dy = -w / hyp, LL = 2 * w * h / hyp, q = LL * 2, p0 = lerp(-25, 125, lit) / 100;
+    const gr = g.createLinearGradient(w / 2 - dx * (LL / 2 + q), h / 2 - dy * (LL / 2 + q), w / 2 + dx * (LL / 2 + q), h / 2 + dy * (LL / 2 + q)), pos = p => clamp((p * LL + q) / (LL + 2 * q));
+    gr.addColorStop(0, '#000'); gr.addColorStop(pos(p0), '#000'); gr.addColorStop(pos(p0 + .22), 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.globalCompositeOperation = 'destination-in'; g.fillStyle = gr; g.fillRect(0, 0, W0, SPLIT_Y); g.globalCompositeOperation = 'source-over';
+  }
+  if (t >= T_IN1) { if (u < 1) { g.save(); wedge(th, 198); g.drawImage(SRC.ring, 0, 0); g.restore(); } else g.drawImage(SRC.ring, 0, 0); }
+}
+const MARK_FRAMES = Math.ceil(T_ORB1 * FPS) + 1;   // after this the picture no longer changes
+
+// ---------- every number for one frame, in frame px ----------
+function rowAt(f) {
+  const t = f / FPS, c = camAt(t), px = c.tx + cx * c.s, py = c.ty + cy * c.s, Rf = R * c.s;
+  const flare = hit(t, T_POP1 - .12, 3.2) + 0.7 * hit(t, T_ORB1, 3);
+  const breathe = t > 3.4 ? 0.06 * Math.sin((t - 3.4) * 2.6) * smooth(seg(t, 3.4, 4.2)) : 0;
+  const gI = clamp(lerp(0.66, 0.42, smooth(seg(t, T_CAM0, T_CAM1))) + 0.5 * flare + breathe), gR = Rf * 1.78 * (1 + 0.07 * flare);
+  const row = { cam: [c.s, c.tx, c.ty].map(r4), mark: Math.min(f, MARK_FRAMES - 1), planet: [px, py, Rf].map(r4),
+    glow: [px + Rf * .075, py + Rf * .075, gR * (512 / 456), gI].map(r4), haze: [px, py, Rf * 3.4, 0.9].map(r4) };
+
+  // rocket and its streak
+  const k = rocketAt(t); row.rocket = null; row.trail = null;
+  if (k) {
+    const rot = (k.ang - PATH[PATH.length - 1].ang) / DEG, sc = k.sc * c.s, a = Math.cos(rot) * sc, b = Math.sin(rot) * sc, ox = ROCKET_BOX[0] - AX, oy = ROCKET_BOX[1] - AY;
+    const rx = c.tx + k.x * c.s, ry = c.ty + k.y * c.s;
+    row.rocket = { m: [a, b, -b, a, rx + a * ox - b * oy, ry + b * ox + a * oy].map(r4), o: r4(k.o), behind: k.behind };
+    const k0 = rocketAt(t - 0.11), fadeT = 1 - seg(t, T_IN1 + .1, T_IN1 + .55);
+    if (k0 && fadeT > 0) {
+      const len = Math.max(30, Math.hypot(k.x - k0.x, k.y - k0.y) * c.s * 1.5), th = k.ang / DEG, sx = len / 512, sy = Math.max(10, 230 * sc) / 64;
+      const ta = Math.cos(th) * sx, tb = Math.sin(th) * sx, tc = -Math.sin(th) * sy, td = Math.cos(th) * sy;
+      row.trail = { m: [ta, tb, tc, td, rx - (ta * 512 + tc * 32), ry - (tb * 512 + td * 32)].map(r4), o: r4(0.9 * fadeT * k.o), behind: k.behind };
+    }
+  }
+
+  // lock-in: shockwave ring and sparks
+  const sp = out3(seg(t, T_ORB1, T_ORB1 + .75));
+  row.shock = t >= T_ORB1 && sp < 1 ? [px, py, Rf * lerp(1.0, 2.2, sp), 0.75 * Math.pow(1 - sp, 1.5)].map(r4) : null;
+  row.sparks = [];
+  if (t >= T_ORB1) { const ax = c.tx + (AX + 120) * c.s, ay = c.ty + (AY - 110) * c.s;
+    SPARKS.forEach((s, i) => { const age = t - T_ORB1 - s.delay; if (age <= 0 || age >= s.life) return; const m = (1 - Math.exp(-4.5 * age)) * s.dist;
+      row.sparks.push([i, ax + Math.cos(s.ang) * m, ay + Math.sin(s.ang) * m, s.size * (1 - .5 * age / s.life), Math.pow(1 - age / s.life, 1.3)].map(r4)); }); }
+
+  // wordmark letters rising one after another
+  row.letters = LETTERS.map((l, i) => r4((1 - expo(seg(t, T_WORD + 0.05 * i, T_WORD + 0.05 * i + .75))) * l.h * 1.05));
+
+  // end card: the band rises (velocity curve, slight overshoot); the two lines follow; the button pops, then two gentle pulses
+  const wx = seg(t, T_BAND, T_BAND + .7) - 1, wv = 1 + 1.9 * wx * wx * wx + 0.9 * wx * wx;
+  row.band = r4(BAND_Y + (1 - wv) * 420);
+  const rise = (t0, base, d) => { const e = expo(seg(t, t0, t0 + .7)); return [MARGIN - 4, base + (1 - e) * d, clamp((t - t0) / .25)].map(r4); };
+  row.sub = rise(T_SUB, SUB_BASE - 62, 46); row.url = rise(T_URL, URL_BASE - 106, 60);
+  const pt = t - T_PILL, pop = pt <= 0 ? 0 : 1 - Math.exp(-9 * pt) * Math.cos(13 * pt);
+  const pulse = 0.04 * (Math.exp(-Math.pow((t - 5.7) / .16, 2)) + Math.exp(-Math.pow((t - 7.0) / .16, 2)));
+  row.pill = [W - MARGIN - 208, PILL_Y, 0.5 * (pop + pulse), seg(t, T_PILL, T_PILL + .1)].map(r4);
+
+  // drifting dust (moves faster while the rocket is flying), fade-up, grain
+  const boost = smooth(seg(t, T_IN0, T_ORB1 + .2));
+  row.dust = [0.55, 1].map(dp => [-40 - 14 * dp * t - 150 * dp * boost, -150 + 6 * dp * t, 0.9 * out3(seg(t, T_POP0, 1.0))].map(r4));
+  row.fade = 0;
+  const g2 = mulberry32(1000 + f); row.grain = [Math.floor(g2() * 256), Math.floor(g2() * 256)];
+  return row;
+}
+
+// ---------- draw one row (the raea composition is a port of this) ----------
+const E = {};
+function build() {
+  const stage = $('stage'), add = (name, node) => { node.classList.add('abs'); stage.appendChild(node); E[name] = node; return node; };
+  add('bg', L.bg); add('dust0', L.dust0); add('dust1', L.dust1); add('haze', L.haze); add('glow', L.glow);
+  add('trailB', L.trail); add('rocketB', L.rocket);
+  add('mark', L.mark); add('shock', L.shock);
+  const tf = mk(512, 64); tf.getContext('2d').drawImage(L.trail, 0, 0); add('trailF', tf);
+  const rf = mk(L.rocket.width, L.rocket.height); rf.getContext('2d').drawImage(L.rocket, 0, 0); add('rocketF', rf);
+  SPARKS.forEach((s, i) => { const e = add('spark' + i, document.createElement('div')); e.style.borderRadius = '50%'; e.style.background = s.col; });
+  LETTERS.forEach((l, i) => { const box = add('lbox' + i, document.createElement('div')); box.classList.add('clip'); box.style.width = l.w + 'px'; box.style.height = l.h + 'px';
+    const cv = L['letter' + i]; cv.classList.add('abs'); box.appendChild(cv); E['letter' + i] = cv; });
+  add('band', L.band); add('sub', L.sub); add('url', L.url); add('pill', L.pill);
+  const fade = add('fade', document.createElement('div')); fade.style.width = W + 'px'; fade.style.height = H + 'px'; fade.style.background = '#F5F1E6';
+  add('grain', L.grain);
+  if (RENDER) $('hud').style.display = 'none';
+  else { const fit = () => { const k = Math.min(innerWidth / W, (innerHeight - 24) / H); $('fit').style.transform = `scale(${k})`; }; fit(); addEventListener('resize', fit); }
+}
+/** A picture of native size w x w centred on (x, y) with radius r. */
+const discT = (el, w, x, y, r, o) => { el.style.transform = `translate(${x - r}px,${y - r}px) scale(${2 * r / w})`; el.style.opacity = o; };
+function paint(r) {
+  const [s, tx, ty] = r.cam, CAM = `translate(${tx}px,${ty}px) scale(${s})`, [px, py, pr] = r.planet;
+  r.dust.forEach((d, i) => { E['dust' + i].style.transform = `translate(${d[0]}px,${d[1]}px)`; E['dust' + i].style.opacity = d[2]; });
+  discT(E.haze, 512, ...r.haze); discT(E.glow, 1024, ...r.glow);
+  drawMark(L.mark, r.mark / FPS); E.mark.style.transform = `${CAM} scale(${1 / MARK_S})`;
+  if (r.shock) discT(E.shock, 1024, ...r.shock); else E.shock.style.opacity = 0;
+  for (const [key, behind] of [['B', true], ['F', false]]) {
+    const rk = r.rocket && r.rocket.behind === behind ? r.rocket : null, tr = r.trail && r.trail.behind === behind ? r.trail : null;
+    E['rocket' + key].style.opacity = rk ? rk.o : 0; if (rk) E['rocket' + key].style.transform = `matrix(${rk.m.join(',')})`;
+    E['trail' + key].style.opacity = tr ? tr.o : 0; if (tr) E['trail' + key].style.transform = `matrix(${tr.m.join(',')})`;
+  }
+  SPARKS.forEach((_, i) => E['spark' + i].style.opacity = 0);
+  for (const [i, x, y, size, o] of r.sparks) { const e = E['spark' + i]; e.style.width = e.style.height = size + 'px'; e.style.transform = `translate(${x - size / 2}px,${y - size / 2}px)`; e.style.opacity = o; }
+  LETTERS.forEach((l, i) => { E['lbox' + i].style.transform = `${CAM} translate(${l.x}px,${l.y}px)`; E['letter' + i].style.transform = `translate(0px,${r.letters[i]}px)`; });
+  E.band.style.transform = `translate(0px,${r.band}px)`;
+  for (const k of ['sub', 'url']) { E[k].style.opacity = r[k][2]; E[k].style.transform = `translate(${r[k][0]}px,${r[k][1]}px)`; }
+  E.pill.style.opacity = r.pill[3]; E.pill.style.transform = `translate(${r.pill[0]}px,${r.pill[1]}px) scale(${r.pill[2]}) translate(-420px,-130px)`;
+  E.fade.style.opacity = r.fade; E.grain.style.transform = `translate(${-r.grain[0]}px,${-r.grain[1]}px)`;
+}
+window.seek = async t => paint(rowAt(clamp(Math.round(t * FPS), 0, NF - 1)));
+
+// ---------- export for the raea project ----------
+window.exportStatic = () => {
+  const out = {}; for (const k in L) if (k !== 'mark') out[k] = k === 'bg' ? L[k].toDataURL('image/jpeg', .97) : L[k].toDataURL('image/png');
+  const rows = []; for (let f = 0; f < NF; f++) rows.push(rowAt(f));
+  return { layers: out, meta: { fps: FPS, frames: NF, width: W, height: H, markFrames: MARK_FRAMES, markScale: MARK_S, markSize: [L.mark.width, L.mark.height],
+    rocketSize: [L.rocket.width, L.rocket.height], letters: LETTERS, sparks: SPARKS.map(s => s.col), rows } };
+};
+window.exportMark = f => { drawMark(L.mark, f / FPS); return L.mark.toDataURL('image/png'); };
+
+// ---------- preview only ----------
+if (!RENDER) {
+  let playing = false, tNow = 0, last = 0;
+  const hud = () => $('hud').textContent = `${tNow.toFixed(2)} / ${T}s   Space play/pause   R replay   arrows step`;
+  const loop = now => { if (!playing) return; tNow += (now - last) / 1000; last = now; if (tNow >= T) { tNow = T; playing = false; $('aud').pause(); } window.seek(tNow); hud(); requestAnimationFrame(loop); };
+  const play = from => { tNow = from; playing = true; last = performance.now(); try { $('aud').currentTime = from; $('aud').play().catch(() => {}); } catch (e) {} requestAnimationFrame(loop); };
+  addEventListener('keydown', e => {
+    if (e.code == 'Space') { e.preventDefault(); if (playing) { playing = false; $('aud').pause(); } else play(tNow >= T ? 0 : tNow); }
+    else if (e.key == 'r' || e.key == 'R') play(0);
+    else if (e.key == 'ArrowRight') { playing = false; tNow = Math.min(T, tNow + 1 / 30); window.seek(tNow); hud(); }
+    else if (e.key == 'ArrowLeft') { playing = false; tNow = Math.max(0, tNow - 1 / 30); window.seek(tNow); hud(); }
+  });
+  addEventListener('load', hud);
+}
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,3499 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 80,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "At some point, you have to believe something. \nWe've reinvented computing as we know it. What"
+    } ]
+  }, {
+    "tStartMs": 3760,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "is the vision for what you see coming next? We \nasked ourselves, if it can do this, how far can"
+    } ]
+  }, {
+    "tStartMs": 8480,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "it go? How do we get from the robots that \nwe have now to the future world that you"
+    } ]
+  }, {
+    "tStartMs": 13120,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "see? Cleo, everything that moves will be \nrobotic someday and it will be soon. We"
+    } ]
+  }, {
+    "tStartMs": 17200,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "invested tens of billions of dollars before \nit really happened. No that's very good, you"
+    } ]
+  }, {
+    "tStartMs": 22240,
+    "dDurationMs": 5994,
+    "segs": [ {
+      "utf8": "did some research! But the big breakthrough \nI would say is when we..."
+    } ]
+  }, {
+    "tStartMs": 28234,
+    "dDurationMs": 8013,
+    "segs": [ {
+      "utf8": "That's Jensen Huang, and whether you know it or not\nhis decisions are shaping your future. He's the CEO of"
+    } ]
+  }, {
+    "tStartMs": 36247,
+    "dDurationMs": 5113,
+    "segs": [ {
+      "utf8": "NVIDIA, the company that skyrocketed over the past few\nyears to become one of the most valuable companies in"
+    } ]
+  }, {
+    "tStartMs": 41360,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "the world because they led a fundamental shift \nin how computers work unleashing this current"
+    } ]
+  }, {
+    "tStartMs": 46880,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "explosion of what's possible with technology. \n\"NVIDIA's done it again!\" We found ourselves being"
+    } ]
+  }, {
+    "tStartMs": 51840,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "one of the most important technology companies in \nthe world and potentially ever. A huge amount of"
+    } ]
+  }, {
+    "tStartMs": 56240,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "the most futuristic tech that you're hearing about \nin AI and robotics and gaming and self-driving"
+    } ]
+  }, {
+    "tStartMs": 61000,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "cars and breakthrough medical research relies on \nnew chips and software designed by him and his"
+    } ]
+  }, {
+    "tStartMs": 66560,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "company. During the dozens of background interviews \nthat I did to prepare for this what struck me most"
+    } ]
+  }, {
+    "tStartMs": 70880,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "was how much Jensen Huang has already influenced \nall of our lives over the last 30 years, and how"
+    } ]
+  }, {
+    "tStartMs": 76160,
+    "dDurationMs": 6120,
+    "segs": [ {
+      "utf8": "many said it's just the beginning of something \neven bigger. We all need to know what he's building"
+    } ]
+  }, {
+    "tStartMs": 82280,
+    "dDurationMs": 7640,
+    "segs": [ {
+      "utf8": "and why and most importantly what he's trying \nto build next. Welcome to Huge Conversations..."
+    } ]
+  }, {
+    "tStartMs": 96240,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "Thank you so much for doing this. I'm so happy to do \nit. Before we dive in, I wanted to tell you"
+    } ]
+  }, {
+    "tStartMs": 102000,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "how this interview is going to be a little bit \ndifferent than other interviews I've seen you"
+    } ]
+  }, {
+    "tStartMs": 105440,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "do recently. Okay! I'm not going to ask you any \nquestions about - you could ask - company finances,"
+    } ]
+  }, {
+    "tStartMs": 111640,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "thank you! I'm not going to ask you questions \nabout your management style or why you don't"
+    } ]
+  }, {
+    "tStartMs": 115400,
+    "dDurationMs": 6120,
+    "segs": [ {
+      "utf8": "like one-on ones. I'm not going to ask you \nabout regulations or politics. I think all"
+    } ]
+  }, {
+    "tStartMs": 121520,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "of those things are important but I think that our \naudience can get them well covered elsewhere. Okay."
+    } ]
+  }, {
+    "tStartMs": 126600,
+    "dDurationMs": 7320,
+    "segs": [ {
+      "utf8": "What we do on huge if true is we make optimistic \nexplainer videos and we've covered - I'm the worst"
+    } ]
+  }, {
+    "tStartMs": 133920,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "person to be an explainer video. I think you \nmight be the best and I think that's what I'm"
+    } ]
+  }, {
+    "tStartMs": 138640,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "really hoping that we can do together is make a \njoint explainer video about how can we actually"
+    } ]
+  }, {
+    "tStartMs": 145280,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "use technology to make the future better. Yeah. And \nwe do it because we believe that when people see"
+    } ]
+  }, {
+    "tStartMs": 150040,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "those better futures, they help build them. So \nthe people that you're going to be talking to"
+    } ]
+  }, {
+    "tStartMs": 153720,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "are awesome. They are optimists who want to \nbuild those better futures but because we"
+    } ]
+  }, {
+    "tStartMs": 159040,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "cover so many different topics, we've covered \nsupersonic planes and quantum computers and"
+    } ]
+  }, {
+    "tStartMs": 163880,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "particle colliders, it means that millions \nof people come into every episode without"
+    } ]
+  }, {
+    "tStartMs": 168800,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "any prior knowledge whatsoever. You might be \ntalking to an expert in their field who doesn't"
+    } ]
+  }, {
+    "tStartMs": 173600,
+    "dDurationMs": 6480,
+    "segs": [ {
+      "utf8": "know the difference between a CPU and a GPU or a \n12-year-old who might grow up one day to be you"
+    } ]
+  }, {
+    "tStartMs": 180080,
+    "dDurationMs": 5920,
+    "segs": [ {
+      "utf8": "but is just starting to learn. For my part, \nI've now been preparing for this interview for"
+    } ]
+  }, {
+    "tStartMs": 186000,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "several months, including doing background \nconversations with many members of your team"
+    } ]
+  }, {
+    "tStartMs": 191240,
+    "dDurationMs": 6880,
+    "segs": [ {
+      "utf8": "but I'm not an engineer. So my goal is to help that \naudience see the future that you see so I'm going"
+    } ]
+  }, {
+    "tStartMs": 198120,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "to ask about three areas: The first is, how did we \nget here? What were the key insights that led to"
+    } ]
+  }, {
+    "tStartMs": 203960,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "this big fundamental shift in computing that we're \nin now? The second is, what's actually happening"
+    } ]
+  }, {
+    "tStartMs": 209000,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "right now? How did those insights lead to the world \nthat we're now living in that seems like so much"
+    } ]
+  }, {
+    "tStartMs": 214600,
+    "dDurationMs": 7800,
+    "segs": [ {
+      "utf8": "is going on all at once? And the third is, what is \nthe vision for what you see coming next? In order"
+    } ]
+  }, {
+    "tStartMs": 222400,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "to talk about this big moment we're in with AI \nI think we need to go back to video games in the"
+    } ]
+  }, {
+    "tStartMs": 228400,
+    "dDurationMs": 8160,
+    "segs": [ {
+      "utf8": "'90s. At the time I know game developers wanted \nto create more realistic looking graphics but"
+    } ]
+  }, {
+    "tStartMs": 236560,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "the hardware couldn't keep up with all of that \nnecessary math. NVIDIA came up with"
+    } ]
+  }, {
+    "tStartMs": 242960,
+    "dDurationMs": 6480,
+    "segs": [ {
+      "utf8": "a solution that would change not just games \nbut computing itself. Could you take us back"
+    } ]
+  }, {
+    "tStartMs": 249440,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "there and explain what was happening and what \nwere the insights that led you and the NVIDIA"
+    } ]
+  }, {
+    "tStartMs": 255240,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "team to create the first modern GPU? So in the \nearly '90s when we first started the company"
+    } ]
+  }, {
+    "tStartMs": 260040,
+    "dDurationMs": 7040,
+    "segs": [ {
+      "utf8": "we observed that in a software program inside \nit there are just a few lines of code, maybe"
+    } ]
+  }, {
+    "tStartMs": 267080,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "10% of the code, does 99% % of the processing \nand that 99% of the processing could be done"
+    } ]
+  }, {
+    "tStartMs": 273440,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "in parallel. However the other 90% of the code \nhas to be done sequentially. It turns out that"
+    } ]
+  }, {
+    "tStartMs": 280240,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "the proper computer the perfect computer is one \nthat could do sequential processing and parallel"
+    } ]
+  }, {
+    "tStartMs": 285760,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "processing not just one or the other. That was the \nbig observation and we set out to build a company"
+    } ]
+  }, {
+    "tStartMs": 292160,
+    "dDurationMs": 7480,
+    "segs": [ {
+      "utf8": "to solve computer problems that normal computers \ncan't. And that's really the beginning of NVIDIA."
+    } ]
+  }, {
+    "tStartMs": 300160,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "My favorite visual of why a CPU versus a \nGPU really matters so much is a 15-year-old"
+    } ]
+  }, {
+    "tStartMs": 305880,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "video on the NVIDIA YouTube channel where the \nMythbusters, they use a little robot shooting"
+    } ]
+  }, {
+    "tStartMs": 311160,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "paintballs one by one to show solving problems \none at a time or sequential processing on a"
+    } ]
+  }, {
+    "tStartMs": 316560,
+    "dDurationMs": 8360,
+    "segs": [ {
+      "utf8": "CPU, but then they roll out this huge robot \nthat shoots all of the paintballs at once"
+    } ]
+  }, {
+    "tStartMs": 324920,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "doing smaller problems all at the same \ntime or parallel processing on a GPU."
+    } ]
+  }, {
+    "tStartMs": 330040,
+    "dDurationMs": 11880,
+    "segs": [ {
+      "utf8": "\"3... 2... 1...\" So Nvidia unlocks all of this new power\nfor video games. Why gaming first? The video games"
+    } ]
+  }, {
+    "tStartMs": 341920,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "requires parallel processing for processing \n3D graphics and we chose video games because,"
+    } ]
+  }, {
+    "tStartMs": 347520,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "one, we loved the application, it's a simulation \nof virtual worlds and who doesn't want to go to"
+    } ]
+  }, {
+    "tStartMs": 352680,
+    "dDurationMs": 6120,
+    "segs": [ {
+      "utf8": "virtual worlds and we had the good observation \nthat video games has potential to be the largest"
+    } ]
+  }, {
+    "tStartMs": 358800,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "market for for entertainment ever. And it turned \nout to be true. And having it being a large market"
+    } ]
+  }, {
+    "tStartMs": 364840,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "is important because the technology is complicated \nand if we had a large market, our R\u0026D budget could"
+    } ]
+  }, {
+    "tStartMs": 370640,
+    "dDurationMs": 6880,
+    "segs": [ {
+      "utf8": "be large, we could create new technology. And that \nflywheel between technology and market and greater"
+    } ]
+  }, {
+    "tStartMs": 377520,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "technology was really the flywheel that \ngot NVIDIA to become one of the most important"
+    } ]
+  }, {
+    "tStartMs": 381840,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "technology companies in the world. It was all \nbecause of video games. I've heard you say that"
+    } ]
+  }, {
+    "tStartMs": 385920,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "GPUs were a time machine? Yeah. Could you tell me \nmore about what you meant by that? A GPU is like a"
+    } ]
+  }, {
+    "tStartMs": 391320,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "time machine because it lets you see the future \nsooner. One of the most amazing things anybody's"
+    } ]
+  }, {
+    "tStartMs": 397320,
+    "dDurationMs": 8760,
+    "segs": [ {
+      "utf8": "ever said to me was a quantum chemistry \nscientist. He said, Jensen, because of NVIDIA's work,"
+    } ]
+  }, {
+    "tStartMs": 406080,
+    "dDurationMs": 6880,
+    "segs": [ {
+      "utf8": "I can do my life's work in my lifetime. That's time \ntravel. He was able to do something that was beyond"
+    } ]
+  }, {
+    "tStartMs": 412960,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "his lifetime within his lifetime and this is \nbecause we make applications run so much faster"
+    } ]
+  }, {
+    "tStartMs": 420680,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "and you get to see the future. And so when you're \ndoing weather prediction for example, you're seeing"
+    } ]
+  }, {
+    "tStartMs": 425000,
+    "dDurationMs": 6760,
+    "segs": [ {
+      "utf8": "the future when you're doing a simulation \na virtual city with virtual traffic and we're"
+    } ]
+  }, {
+    "tStartMs": 431760,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "simulating our self-driving car through \nthat virtual city, we're doing time travel. So"
+    } ]
+  }, {
+    "tStartMs": 437200,
+    "dDurationMs": 7280,
+    "segs": [ {
+      "utf8": "parallel processing takes off in gaming and it's \nallowing us to create worlds in computers that"
+    } ]
+  }, {
+    "tStartMs": 444480,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "we never could have before and and gaming is sort \nof this this first incredible cas Cas of parallel"
+    } ]
+  }, {
+    "tStartMs": 450720,
+    "dDurationMs": 6760,
+    "segs": [ {
+      "utf8": "processing unlocking a lot more power and then \nas you said people begin to use that power across"
+    } ]
+  }, {
+    "tStartMs": 457480,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "many different industries. The case of the of the \nquantum chemistry researcher, when I've heard you"
+    } ]
+  }, {
+    "tStartMs": 462920,
+    "dDurationMs": 7040,
+    "segs": [ {
+      "utf8": "tell that story it's that he was running molecular \nsimulations in a way where it was much faster to"
+    } ]
+  }, {
+    "tStartMs": 469960,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "run in parallel on NVIDIA GPUs even then than it \nwas to run them on the supercomputer with the CPU"
+    } ]
+  }, {
+    "tStartMs": 476120,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "that he had been using before. Yeah that's true. So \noh my god it's revolutionizing all of these other"
+    } ]
+  }, {
+    "tStartMs": 480880,
+    "dDurationMs": 7040,
+    "segs": [ {
+      "utf8": "industries as well, it's beginning to change \nhow we see what's possible with computers and my"
+    } ]
+  }, {
+    "tStartMs": 487920,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "understanding is that in the early 2000s you \nsee this and you realize that actually doing"
+    } ]
+  }, {
+    "tStartMs": 494200,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "that is a little bit difficult because what that \nresearcher had to do is he had to sort of trick"
+    } ]
+  }, {
+    "tStartMs": 498200,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "the GPUs into thinking that his problem was a \ngraphics problem. That's exactly right, no that's"
+    } ]
+  }, {
+    "tStartMs": 503920,
+    "dDurationMs": 5920,
+    "segs": [ {
+      "utf8": "very good, you did some research. So you create \na way to make that a lot easier. That's right"
+    } ]
+  }, {
+    "tStartMs": 509840,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "Specifically it's a platform called CUDA which \nlets programmers tell the GPU what to do using"
+    } ]
+  }, {
+    "tStartMs": 514600,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "programming languages that they already know like \nC and that's a big deal because it gives way more"
+    } ]
+  }, {
+    "tStartMs": 519560,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "people easier access to all of this computing \npower. Could you explain what the vision was that"
+    } ]
+  }, {
+    "tStartMs": 524520,
+    "dDurationMs": 8920,
+    "segs": [ {
+      "utf8": "led you to create CUDA? Partly researchers \ndiscovering it, partly internal inspiration and"
+    } ]
+  }, {
+    "tStartMs": 533440,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "and partly solving a problem. And you know a \nlot of interesting interesting ideas come out"
+    } ]
+  }, {
+    "tStartMs": 540080,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "of that soup. You know some of it is aspiration \nand inspiration, some of it is just desperation you"
+    } ]
+  }, {
+    "tStartMs": 546760,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "know. And so in the case of CUDA is very \nmuch this the same way and probably the first"
+    } ]
+  }, {
+    "tStartMs": 553040,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "external ideas of using our GPUs for parallel \nprocessing emerged out of some interesting work"
+    } ]
+  }, {
+    "tStartMs": 559760,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "in medical imaging a couple of researchers \nat Mass General were using it to do CT"
+    } ]
+  }, {
+    "tStartMs": 566480,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "reconstruction. They were using our graphics \nprocessors for that reason and it inspired us."
+    } ]
+  }, {
+    "tStartMs": 572040,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "Meanwhile the problem that we're trying to solve \ninside our company has to do with the fact that"
+    } ]
+  }, {
+    "tStartMs": 576680,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "when you're trying to create these virtual worlds \nfor video games, you would like it to be beautiful"
+    } ]
+  }, {
+    "tStartMs": 581400,
+    "dDurationMs": 8960,
+    "segs": [ {
+      "utf8": "but also dynamic. Water should flow like water and \nexplosions should be like explosions. So there's"
+    } ]
+  }, {
+    "tStartMs": 590360,
+    "dDurationMs": 6520,
+    "segs": [ {
+      "utf8": "particle physics you want to do, fluid dynamics \nyou want to do and that is much harder to do if"
+    } ]
+  }, {
+    "tStartMs": 596880,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "your pipeline is only able to do computer graphics. \nAnd so we have a natural reason to want to do it"
+    } ]
+  }, {
+    "tStartMs": 602280,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "in the market that we were serving. So \nresearchers were also horsing around with using"
+    } ]
+  }, {
+    "tStartMs": 608120,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "our GPUs for general purpose uh acceleration and \nand so there there are multiple multiple factors"
+    } ]
+  }, {
+    "tStartMs": 613880,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "that were coming together in that soup, we \njust when the time came and we decided"
+    } ]
+  }, {
+    "tStartMs": 620280,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "to do something proper and created a CUDA as \na result of that. Fundamentally the reason why"
+    } ]
+  }, {
+    "tStartMs": 625840,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "I was certain that CUDA was going to be successful \nand we put the whole company behind it was"
+    } ]
+  }, {
+    "tStartMs": 631280,
+    "dDurationMs": 7360,
+    "segs": [ {
+      "utf8": "because fundamentally our GPU was going to be \nthe highest volume parallel processors built in"
+    } ]
+  }, {
+    "tStartMs": 638640,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "the world because the market of video games was so \nlarge and so this architecture has a good chance"
+    } ]
+  }, {
+    "tStartMs": 643520,
+    "dDurationMs": 8040,
+    "segs": [ {
+      "utf8": "of reaching many people. It has seemed to me like \ncreating CUDA was this incredibly optimistic \"huge"
+    } ]
+  }, {
+    "tStartMs": 651560,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "if true\" thing to do where you were saying, if we \ncreate a way for many more people to use much"
+    } ]
+  }, {
+    "tStartMs": 658120,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "more computing power, they might create incredible \nthings. And then of course it came true. They did."
+    } ]
+  }, {
+    "tStartMs": 664480,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "In 2012, a group of three researchers submits an \nentry to a famous competition where the goal is"
+    } ]
+  }, {
+    "tStartMs": 669760,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "to create computer systems that could recognize \nimages and label them with categories. And their"
+    } ]
+  }, {
+    "tStartMs": 674920,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "entry just crushes the competition. It gets way \nfewer answers wrong. It was incredible. It blows"
+    } ]
+  }, {
+    "tStartMs": 680480,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "everyone away. It's called AlexNet, and it's a kind \nof AI called the neural network. My understanding"
+    } ]
+  }, {
+    "tStartMs": 684880,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "is one reason it was so good is that they used \na huge amount of data to train that system"
+    } ]
+  }, {
+    "tStartMs": 689560,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "and they did it on NVIDIA GPUs. All of a sudden, \nGPUs weren't just a way to make computers faster"
+    } ]
+  }, {
+    "tStartMs": 695280,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "and more efficient they're becoming the engines \nof a whole new way of computing. We're moving from"
+    } ]
+  }, {
+    "tStartMs": 700800,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "instructing computers with step-by-step directions \nto training computers to learn by showing them a"
+    } ]
+  }, {
+    "tStartMs": 707480,
+    "dDurationMs": 6880,
+    "segs": [ {
+      "utf8": "huge number of examples. This moment in 2012 really \nkicked off this truly seismic shift that we're"
+    } ]
+  }, {
+    "tStartMs": 714360,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "all seeing with AI right now. Could you describe \nwhat that moment was like from your perspective"
+    } ]
+  }, {
+    "tStartMs": 719360,
+    "dDurationMs": 7080,
+    "segs": [ {
+      "utf8": "and what did you see it would mean for all of \nour futures? When you create something new like"
+    } ]
+  }, {
+    "tStartMs": 726440,
+    "dDurationMs": 8480,
+    "segs": [ {
+      "utf8": "CUDA, if you build it, they might not come. And\nthat's always the cynic's perspective"
+    } ]
+  }, {
+    "tStartMs": 734920,
+    "dDurationMs": 5920,
+    "segs": [ {
+      "utf8": "however the optimist's perspective would say, but \nif you don't build it, they can't come. And that's"
+    } ]
+  }, {
+    "tStartMs": 740840,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "usually how we look at the world. You know we \nhave to reason about intuitively why this would"
+    } ]
+  }, {
+    "tStartMs": 745680,
+    "dDurationMs": 7800,
+    "segs": [ {
+      "utf8": "be very useful. And in fac, in 2012 Ilya Sutskever, \nand Alex Krizhevsky and Geoff Hinton in the University"
+    } ]
+  }, {
+    "tStartMs": 753480,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "of Toronto the lab that they were at they reached \nout to a gForce GTX 580 because they learned about"
+    } ]
+  }, {
+    "tStartMs": 759720,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "CUDA and that CUDA might be able to to be used as \na parallel processor for training AlexNet and"
+    } ]
+  }, {
+    "tStartMs": 765680,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "so our inspiration that GeForce could be the the \nvehicle to bring out this parallel architecture"
+    } ]
+  }, {
+    "tStartMs": 771920,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "into the world and that researchers would somehow \nfind it someday was a good was a good strategy. It"
+    } ]
+  }, {
+    "tStartMs": 777400,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "was a strategy based on hope, but it was also \nreasoned hope. The thing that really caught"
+    } ]
+  }, {
+    "tStartMs": 783200,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "our attention was simultaneously we were trying \nto solve the computer vision problem inside the"
+    } ]
+  }, {
+    "tStartMs": 787360,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "company and we were trying to get CUDA to \nbe a good computer vision processor and we"
+    } ]
+  }, {
+    "tStartMs": 793200,
+    "dDurationMs": 6600,
+    "segs": [ {
+      "utf8": "were frustrated by a whole bunch of early \ndevelopments internally with respect to our"
+    } ]
+  }, {
+    "tStartMs": 799800,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "computer vision effort and getting CUDA to be \nable to do it. And all of a sudden we saw AlexNet,"
+    } ]
+  }, {
+    "tStartMs": 805480,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "this new algorithm that is completely \ndifferent than computer vision algorithms before"
+    } ]
+  }, {
+    "tStartMs": 811640,
+    "dDurationMs": 6880,
+    "segs": [ {
+      "utf8": "it, take a giant leap in terms of capability \nfor computer vision. And when we saw that it was"
+    } ]
+  }, {
+    "tStartMs": 818520,
+    "dDurationMs": 5360,
+    "segs": [ {
+      "utf8": "partly out of interest but partly because we were \nstruggling with something ourselves. And so we were"
+    } ]
+  }, {
+    "tStartMs": 823880,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "we were highly interested to want to see it work. \nAnd so when we when we looked at AlexNet we were"
+    } ]
+  }, {
+    "tStartMs": 829400,
+    "dDurationMs": 8080,
+    "segs": [ {
+      "utf8": "inspired by that. But the big breakthrough I \nwould say is when we when we saw AlexNet, we"
+    } ]
+  }, {
+    "tStartMs": 837480,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "asked ourselves you know, how far can AlexNet \ngo? If it can do this with computer vision, how"
+    } ]
+  }, {
+    "tStartMs": 844320,
+    "dDurationMs": 7560,
+    "segs": [ {
+      "utf8": "far can it go? And if it if it could go to the \nlimits of what we think it could go, the type"
+    } ]
+  }, {
+    "tStartMs": 851880,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "of problems it could solve, what would it mean for \nthe computer industry? And what would it mean for"
+    } ]
+  }, {
+    "tStartMs": 856560,
+    "dDurationMs": 9120,
+    "segs": [ {
+      "utf8": "the computer architecture? And we were, \nwe rightfully reasoned that if machine learning,"
+    } ]
+  }, {
+    "tStartMs": 865680,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "if the deep learning architecture can scale, \nthe vast majority of machine learning problems"
+    } ]
+  }, {
+    "tStartMs": 870880,
+    "dDurationMs": 5920,
+    "segs": [ {
+      "utf8": "could be represented with deep neural networks. And \nthe type of problems we could solve with machine"
+    } ]
+  }, {
+    "tStartMs": 876800,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "learning is so vast that it has the potential of \nreshaping the computer industry altogether,"
+    } ]
+  }, {
+    "tStartMs": 882880,
+    "dDurationMs": 6880,
+    "segs": [ {
+      "utf8": "which prompted us to re-engineer the entire \ncomputing stack which is where DGX came from"
+    } ]
+  }, {
+    "tStartMs": 889760,
+    "dDurationMs": 6760,
+    "segs": [ {
+      "utf8": "and this little baby DGX sitting here, all of \nthis came from from that observation that we ought"
+    } ]
+  }, {
+    "tStartMs": 896520,
+    "dDurationMs": 7000,
+    "segs": [ {
+      "utf8": "to reinvent the entire computing stack layer by \nlayer by layer. You know computers, after 65 years"
+    } ]
+  }, {
+    "tStartMs": 903520,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "since IBM System 360 introduced modern general \npurpose computing, we've reinvented computing as we"
+    } ]
+  }, {
+    "tStartMs": 909800,
+    "dDurationMs": 7000,
+    "segs": [ {
+      "utf8": "know it. To think about this as a whole story, so \nparallel processing reinvents modern gaming and"
+    } ]
+  }, {
+    "tStartMs": 916800,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "revolutionizes an entire industry then that way \nof computing that parallel processing begins to"
+    } ]
+  }, {
+    "tStartMs": 922200,
+    "dDurationMs": 6760,
+    "segs": [ {
+      "utf8": "be used across different industries. You invest \nin that by building CUDA and then CUDA and the"
+    } ]
+  }, {
+    "tStartMs": 929480,
+    "dDurationMs": 8800,
+    "segs": [ {
+      "utf8": "use of GPUs allows for a a step change in neural \nnetworks and machine learning and begins a sort"
+    } ]
+  }, {
+    "tStartMs": 938280,
+    "dDurationMs": 7280,
+    "segs": [ {
+      "utf8": "of revolution that we're now seeing only \nincrease in importance today... All of a sudden"
+    } ]
+  }, {
+    "tStartMs": 945560,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "computer vision is solved. All of a sudden speech \nrecognition is solved. All of a sudden language"
+    } ]
+  }, {
+    "tStartMs": 950120,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "understanding is solved. These incredible \nproblems associated with intelligence one"
+    } ]
+  }, {
+    "tStartMs": 954640,
+    "dDurationMs": 6960,
+    "segs": [ {
+      "utf8": "by one by one by one where we had no solutions \nfor in past, desperate desire to have solutions"
+    } ]
+  }, {
+    "tStartMs": 961600,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "for, all of a sudden one after another get solved \nyou know every couple of years. It's incredible."
+    } ]
+  }, {
+    "tStartMs": 967000,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "Yeah so you're seeing that, in 2012 you're \nlooking ahead and believing that that's"
+    } ]
+  }, {
+    "tStartMs": 972280,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "the future that you're going to be living in now, \nand you're making bets that get you there, really"
+    } ]
+  }, {
+    "tStartMs": 977720,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "big bets that have very high stakes. And then my \nperception as a lay person is that it takes a"
+    } ]
+  }, {
+    "tStartMs": 982720,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "pretty long time to get there. You make these bets - \n8 years, 10 years - so my question is:"
+    } ]
+  }, {
+    "tStartMs": 990280,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "If AlexNet that happened in 2012 and this audience \nis probably seeing and hearing so much more about"
+    } ]
+  }, {
+    "tStartMs": 996560,
+    "dDurationMs": 7240,
+    "segs": [ {
+      "utf8": "AI and NVIDIA specifically 10 years later, \nwhy did it take a decade and also because you"
+    } ]
+  }, {
+    "tStartMs": 1003800,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "had placed those bets, what did the middle \nof that decade feel like for you? Wow that's"
+    } ]
+  }, {
+    "tStartMs": 1008760,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "a good question. It probably felt like today. You \nknow to me, there's always some problem and"
+    } ]
+  }, {
+    "tStartMs": 1015160,
+    "dDurationMs": 7920,
+    "segs": [ {
+      "utf8": "then there's some reason to be to be \nimpatient. There's always some reason to be"
+    } ]
+  }, {
+    "tStartMs": 1023080,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "happy about where you are and there's always \nmany reasons to carry on. And so I think as I"
+    } ]
+  }, {
+    "tStartMs": 1029880,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "was reflecting a second ago, that sounds like this \nmorning! So but I would say that in all things that"
+    } ]
+  }, {
+    "tStartMs": 1036280,
+    "dDurationMs": 9640,
+    "segs": [ {
+      "utf8": "we pursue, first you have to have core beliefs. You \nhave to reason from your best principles"
+    } ]
+  }, {
+    "tStartMs": 1045920,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "and ideally you're reasoning from it from principles \nof either physics or deep understanding of"
+    } ]
+  }, {
+    "tStartMs": 1052840,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "the industry or deep understanding of the \nscience, wherever you're reasoning from, you"
+    } ]
+  }, {
+    "tStartMs": 1058800,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "reason from first principles. And at some point you \nhave to believe something. And if those principles"
+    } ]
+  }, {
+    "tStartMs": 1065520,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "don't change and the assumptions don't change,\nthen you, there's no reason to change your"
+    } ]
+  }, {
+    "tStartMs": 1070680,
+    "dDurationMs": 8400,
+    "segs": [ {
+      "utf8": "core beliefs. And then along the way there's always \nsome evidence of you know of success and"
+    } ]
+  }, {
+    "tStartMs": 1079080,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "and that you're leading in the right \ndirection and sometimes you know you go a"
+    } ]
+  }, {
+    "tStartMs": 1084200,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "long time without evidence of success and you \nmight have to course correct a little but"
+    } ]
+  }, {
+    "tStartMs": 1088080,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "the evidence comes. And if you feel like you're \ngoing in the right direction, we just keep on going."
+    } ]
+  }, {
+    "tStartMs": 1092960,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "The question of why did we stay so committed for \nso long, the answer is actually the opposite: There"
+    } ]
+  }, {
+    "tStartMs": 1099760,
+    "dDurationMs": 8280,
+    "segs": [ {
+      "utf8": "was no reason to not be committed because we are, \nwe believed it. And I've believed in NVIDIA"
+    } ]
+  }, {
+    "tStartMs": 1108040,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "for 30 plus years and I'm still here working \nevery single day. There's no fundamental"
+    } ]
+  }, {
+    "tStartMs": 1114000,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "reason for me to change my belief system and \nI fundamentally believe that the"
+    } ]
+  }, {
+    "tStartMs": 1119240,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "work we're doing in revolutionizing computing \nis as true today, even more true today than it"
+    } ]
+  }, {
+    "tStartMs": 1123800,
+    "dDurationMs": 7560,
+    "segs": [ {
+      "utf8": "was before. And so we'll stick \nwith it you know until otherwise. There's"
+    } ]
+  }, {
+    "tStartMs": 1131360,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "of course very difficult times along the way. You \nknow when you're investing in something and nobody"
+    } ]
+  }, {
+    "tStartMs": 1138080,
+    "dDurationMs": 7680,
+    "segs": [ {
+      "utf8": "else believes in it and cost a lot of money and \nyou know maybe investors or or others would rather"
+    } ]
+  }, {
+    "tStartMs": 1145760,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "you just keep the profit or you know whatever it \nis improve the share price or whatever it is."
+    } ]
+  }, {
+    "tStartMs": 1151480,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "But you have to believe in your future. You have to \ninvest in yourself. And we believe this so"
+    } ]
+  }, {
+    "tStartMs": 1157840,
+    "dDurationMs": 7520,
+    "segs": [ {
+      "utf8": "deeply that we invested you know tens \nof billions of dollars before it really"
+    } ]
+  }, {
+    "tStartMs": 1165360,
+    "dDurationMs": 7400,
+    "segs": [ {
+      "utf8": "happened. And yeah it was, it was 10 long \nyears. But it was fun along the way."
+    } ]
+  }, {
+    "tStartMs": 1172760,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "How would you summarize those core beliefs? What \nis it that you believe about the way computers"
+    } ]
+  }, {
+    "tStartMs": 1178520,
+    "dDurationMs": 6320,
+    "segs": [ {
+      "utf8": "should work and what they can do for us that keeps \nyou not only coming through that decade but also"
+    } ]
+  }, {
+    "tStartMs": 1184840,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "doing what you're doing now, making bets I'm sure \nyou're making for the next few decades? The first"
+    } ]
+  }, {
+    "tStartMs": 1190400,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "core belief was our first discussion, was about \naccelerated computing. Parallel computing versus"
+    } ]
+  }, {
+    "tStartMs": 1196160,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "general purpose computing. We would add \ntwo of those processors together and we would do"
+    } ]
+  }, {
+    "tStartMs": 1200840,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "accelerated computing. And I continue to believe \nthat today. The second was the recognition"
+    } ]
+  }, {
+    "tStartMs": 1206840,
+    "dDurationMs": 6960,
+    "segs": [ {
+      "utf8": "that these deep learning networks, these DNNs, that \ncame to the public during 2012, these deep neural"
+    } ]
+  }, {
+    "tStartMs": 1213800,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "networks have the ability to learn patterns and \nrelationships from a whole bunch of different"
+    } ]
+  }, {
+    "tStartMs": 1218560,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "types of data. And that it can learn more and \nmore nuanced features if it could be larger"
+    } ]
+  }, {
+    "tStartMs": 1224320,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "and larger. And it's easier to make them larger and \nlarger, make them deeper and deeper or wider and"
+    } ]
+  }, {
+    "tStartMs": 1229160,
+    "dDurationMs": 11000,
+    "segs": [ {
+      "utf8": "wider, and so the scalability of the architecture \nis empirically true. The fact"
+    } ]
+  }, {
+    "tStartMs": 1240160,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "that model size and the data size being larger \nand larger, you can learn more knowledge is"
+    } ]
+  }, {
+    "tStartMs": 1247000,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "also true, empirically true. And so if that's \nthe case, you could you know, what what are the"
+    } ]
+  }, {
+    "tStartMs": 1255000,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "limits? There not, unless there's a physical limit \nor an architectural limit or mathematical limit"
+    } ]
+  }, {
+    "tStartMs": 1260840,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "and it was never found, and so we believe that you \ncould scale it. Then the question, the only other"
+    } ]
+  }, {
+    "tStartMs": 1265720,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "question is: What can you learn from data? What \ncan you learn from experience? Data is basically"
+    } ]
+  }, {
+    "tStartMs": 1271800,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "digital versions of human experience. And so what \ncan you learn? You obviously can learn object"
+    } ]
+  }, {
+    "tStartMs": 1277040,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "recognition from images. You can learn speech \nfrom just listening to sound. You can learn"
+    } ]
+  }, {
+    "tStartMs": 1282160,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "even languages and vocabulary and syntax and \ngrammar and all just by studying a whole bunch"
+    } ]
+  }, {
+    "tStartMs": 1287280,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "of letters and words. So we've now demonstrated \nthat AI or deep learning has the ability to learn"
+    } ]
+  }, {
+    "tStartMs": 1293680,
+    "dDurationMs": 8960,
+    "segs": [ {
+      "utf8": "almost any modality of data and it can translate \nto any modality of data. And so what does that mean?"
+    } ]
+  }, {
+    "tStartMs": 1302640,
+    "dDurationMs": 7040,
+    "segs": [ {
+      "utf8": "You can go from text to text, right, summarize a \nparagraph. You can go from text to text, translate"
+    } ]
+  }, {
+    "tStartMs": 1309680,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "from language to language. You can go from text \nto images, that's image generation. You can go from"
+    } ]
+  }, {
+    "tStartMs": 1315120,
+    "dDurationMs": 8120,
+    "segs": [ {
+      "utf8": "images to text, that's captioning. You can even go \nfrom amino acid sequences to protein structures."
+    } ]
+  }, {
+    "tStartMs": 1323240,
+    "dDurationMs": 8160,
+    "segs": [ {
+      "utf8": "In the future, you'll go from protein to words: \"What \ndoes this protein do?\" or \"Give me an example of a"
+    } ]
+  }, {
+    "tStartMs": 1331400,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "protein that has these properties.\" You know \nidentifying a drug target. And so you could"
+    } ]
+  }, {
+    "tStartMs": 1337960,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "just see that all of these problems are around \nthe corner to be solved. You can go from words"
+    } ]
+  }, {
+    "tStartMs": 1344800,
+    "dDurationMs": 9080,
+    "segs": [ {
+      "utf8": "to video, why can't you go from words to action \ntokens for a robot? You know from the computer's"
+    } ]
+  }, {
+    "tStartMs": 1353880,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "perspective how is it any different? And so it \nit opened up this universe of opportunities and"
+    } ]
+  }, {
+    "tStartMs": 1360160,
+    "dDurationMs": 7960,
+    "segs": [ {
+      "utf8": "universe of problems that we can go solve. And \nthat gets us quite excited. It feels like"
+    } ]
+  }, {
+    "tStartMs": 1368120,
+    "dDurationMs": 8200,
+    "segs": [ {
+      "utf8": "we are on the cusp of this truly enormous change. \nWhen I think about the next 10 years, unlike the"
+    } ]
+  }, {
+    "tStartMs": 1376320,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "last 10 years, I know we've gone through a lot of \nchange already but I don't think I can predict"
+    } ]
+  }, {
+    "tStartMs": 1382120,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "anymore how I will be using the technology that is \ncurrently being developed. That's exactly right. I"
+    } ]
+  }, {
+    "tStartMs": 1387200,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "think the last 10, the reason why you feel that way \nis, the last 10 years was really about the science"
+    } ]
+  }, {
+    "tStartMs": 1392360,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "of AI. The next 10 years we're going to have plenty \nof science of AI but the next 10 years is going to"
+    } ]
+  }, {
+    "tStartMs": 1398400,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "be the application science of AI. The fundamental \nscience versus the application science. And so the"
+    } ]
+  }, {
+    "tStartMs": 1404560,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "the applied research, the application side of AI \nnow becomes: How can I apply AI to digital biology?"
+    } ]
+  }, {
+    "tStartMs": 1411280,
+    "dDurationMs": 8360,
+    "segs": [ {
+      "utf8": "How can I apply AI to climate technology? How can \nI apply AI to agriculture, to fishery, to robotics,"
+    } ]
+  }, {
+    "tStartMs": 1419640,
+    "dDurationMs": 7400,
+    "segs": [ {
+      "utf8": "to transportation, optimizing logistics? How can \nI apply AI to you know teaching? How do I apply AI"
+    } ]
+  }, {
+    "tStartMs": 1427040,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "to you know podcasting right? I'd love to \nchoose a couple of those to help people see how"
+    } ]
+  }, {
+    "tStartMs": 1433600,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "this fundamental change in computing that we've \nbeen talking about is actually going to change"
+    } ]
+  }, {
+    "tStartMs": 1438600,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "their experience of their lives, how they're \nactually going to use technology that is based"
+    } ]
+  }, {
+    "tStartMs": 1442520,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "on everything we just talked about. One of the \nthings that I've now heard you talk a lot about"
+    } ]
+  }, {
+    "tStartMs": 1447080,
+    "dDurationMs": 8920,
+    "segs": [ {
+      "utf8": "and I have a particular interest in is physical \nAI. Or in other words, robots - \"my friends!\" - meaning"
+    } ]
+  }, {
+    "tStartMs": 1456000,
+    "dDurationMs": 7120,
+    "segs": [ {
+      "utf8": "humanoid robots but also robots like self-driving \ncars and smart buildings or autonomous warehouses"
+    } ]
+  }, {
+    "tStartMs": 1463120,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "or autonomous lawnmowers or more. From what \nI understand, we might be about to see a huge"
+    } ]
+  }, {
+    "tStartMs": 1469680,
+    "dDurationMs": 7480,
+    "segs": [ {
+      "utf8": "leap in what all of these robots are capable of \nbecause we're changing how we train them. Up until"
+    } ]
+  }, {
+    "tStartMs": 1477160,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "recently you've either had to train your robot in \nthe real world where it could get damaged or wear"
+    } ]
+  }, {
+    "tStartMs": 1483000,
+    "dDurationMs": 7240,
+    "segs": [ {
+      "utf8": "down or you could get data from fairly limited \nsources like humans in motion capture suits. But"
+    } ]
+  }, {
+    "tStartMs": 1490240,
+    "dDurationMs": 5920,
+    "segs": [ {
+      "utf8": "that means that robots aren't getting as many \nexamples as they'd need to learn more quickly."
+    } ]
+  }, {
+    "tStartMs": 1496160,
+    "dDurationMs": 7400,
+    "segs": [ {
+      "utf8": "But now we're starting to train robots in digital \nworlds, which means way more repetitions a day, way"
+    } ]
+  }, {
+    "tStartMs": 1503560,
+    "dDurationMs": 8240,
+    "segs": [ {
+      "utf8": "more conditions, learning way faster. So we could \nbe in a big bang moment for robots right now and"
+    } ]
+  }, {
+    "tStartMs": 1511800,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "NVIDIA is building tools to make that happen. You \nhave Omniverse and my understanding is this is 3D"
+    } ]
+  }, {
+    "tStartMs": 1519800,
+    "dDurationMs": 7000,
+    "segs": [ {
+      "utf8": "worlds that help train robotic systems so that \nthey don't need to train in the physical world."
+    } ]
+  }, {
+    "tStartMs": 1526800,
+    "dDurationMs": 7920,
+    "segs": [ {
+      "utf8": "That's exactly right. You just just announced \nCosmos which is ways to make that 3D universe"
+    } ]
+  }, {
+    "tStartMs": 1534720,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "much more realistic. So you can get all kinds \nof different, if we're training something on"
+    } ]
+  }, {
+    "tStartMs": 1539760,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "this table, many different kinds of lighting on the \ntable, many different times of day, many different"
+    } ]
+  }, {
+    "tStartMs": 1544560,
+    "dDurationMs": 7520,
+    "segs": [ {
+      "utf8": "you know experiences for the robot to go through \nso that it can get even more out of Omniverse. As"
+    } ]
+  }, {
+    "tStartMs": 1552080,
+    "dDurationMs": 8880,
+    "segs": [ {
+      "utf8": "a kid who grew up loving Data on Star Trek, Isaac \nAsimov's books and just dreaming about a future with"
+    } ]
+  }, {
+    "tStartMs": 1560960,
+    "dDurationMs": 7360,
+    "segs": [ {
+      "utf8": "robots, how do we get from the robots that we have \nnow to the future world that you see of robotics?"
+    } ]
+  }, {
+    "tStartMs": 1568320,
+    "dDurationMs": 9120,
+    "segs": [ {
+      "utf8": "Yeah let me use language models maybe ChatGPT \nas a reference for understanding Omniverse and"
+    } ]
+  }, {
+    "tStartMs": 1577440,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "Cosmos. So first of all when ChatGPT first \ncame out it, it was extraordinary and"
+    } ]
+  }, {
+    "tStartMs": 1584160,
+    "dDurationMs": 8160,
+    "segs": [ {
+      "utf8": "it has the ability to do to basically from \nyour prompt, generate text. However, as amazing as"
+    } ]
+  }, {
+    "tStartMs": 1592320,
+    "dDurationMs": 8480,
+    "segs": [ {
+      "utf8": "it was, it has the tendency to hallucinate if\nit goes on too long or if it pontificates about"
+    } ]
+  }, {
+    "tStartMs": 1600800,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "a topic it you know is not informed about, it'll \nstill do a good job generating plausible answers."
+    } ]
+  }, {
+    "tStartMs": 1606840,
+    "dDurationMs": 8400,
+    "segs": [ {
+      "utf8": "It just wasn't grounded in the truth. And so\npeople called it hallucination. And"
+    } ]
+  }, {
+    "tStartMs": 1615240,
+    "dDurationMs": 8080,
+    "segs": [ {
+      "utf8": "so the next generation shortly it was, it had \nthe ability to be conditioned by context, so"
+    } ]
+  }, {
+    "tStartMs": 1623320,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "you could upload your PDF and now it's grounded \nby the PDF. The PDF becomes the ground truth. It"
+    } ]
+  }, {
+    "tStartMs": 1629120,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "could be it could actually look up search and \nthen the search becomes its ground truth. And"
+    } ]
+  }, {
+    "tStartMs": 1634840,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "between that it could reason about what is how \nto produce the answer that you're asking for. And"
+    } ]
+  }, {
+    "tStartMs": 1641080,
+    "dDurationMs": 7760,
+    "segs": [ {
+      "utf8": "so the first part is a generative AI and the \nsecond part is ground truth. Okay and so now let's"
+    } ]
+  }, {
+    "tStartMs": 1648840,
+    "dDurationMs": 6320,
+    "segs": [ {
+      "utf8": "come into the the physical world. The\nworld model, we need a foundation model just like"
+    } ]
+  }, {
+    "tStartMs": 1655160,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "we need ChatGPT had a core foundation model \nthat was the breakthrough in order for robotics"
+    } ]
+  }, {
+    "tStartMs": 1661240,
+    "dDurationMs": 9120,
+    "segs": [ {
+      "utf8": "to to be smart about the physical world. It has to \nunderstand things like gravity, friction, inertia,"
+    } ]
+  }, {
+    "tStartMs": 1670360,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "geometric and spatial awareness. It has to uh \nunderstand that an object is sitting there even"
+    } ]
+  }, {
+    "tStartMs": 1677200,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "when I looked away when I come back it's still \nsitting there, object permanence. It has to"
+    } ]
+  }, {
+    "tStartMs": 1682400,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "understand cause and effect. If I tip it, it'll \nfall over. And so these kind of physical"
+    } ]
+  }, {
+    "tStartMs": 1688400,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "common sense if you will has to be captured or \nencoded into a world foundation model so that"
+    } ]
+  }, {
+    "tStartMs": 1696400,
+    "dDurationMs": 7520,
+    "segs": [ {
+      "utf8": "the AI has world common sense. Okay and so we \nhave to go, somebody has to go create that, and"
+    } ]
+  }, {
+    "tStartMs": 1703920,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "that's what we did with Cosmos. We created a world \nlanguage model. Just like ChatGPT was a language model,"
+    } ]
+  }, {
+    "tStartMs": 1709920,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "this is a world model. The second thing we have to \ngo do is we have to do the same thing that we did"
+    } ]
+  }, {
+    "tStartMs": 1715200,
+    "dDurationMs": 6880,
+    "segs": [ {
+      "utf8": "with PDFs and context and grounding it with \nground truth. And so the way we augment Cosmos"
+    } ]
+  }, {
+    "tStartMs": 1722080,
+    "dDurationMs": 7280,
+    "segs": [ {
+      "utf8": "with ground truth is with physical simulations, \nbecause Omniverse uses physics simulation which"
+    } ]
+  }, {
+    "tStartMs": 1729360,
+    "dDurationMs": 7520,
+    "segs": [ {
+      "utf8": "is based on principled solvers. The mathematics \nis Newtonian physics is the, right, it's the math we"
+    } ]
+  }, {
+    "tStartMs": 1736880,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "know, all of the the fundamental laws of \nphysics we've understood for a very long"
+    } ]
+  }, {
+    "tStartMs": 1742560,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "time. And it's encoded into, captured into Omniverse. \nThat's why Omniverse is a simulator. And using the"
+    } ]
+  }, {
+    "tStartMs": 1749480,
+    "dDurationMs": 10320,
+    "segs": [ {
+      "utf8": "simulator to ground or to condition Cosmos, we can \nnow generate an infinite number of stories of the"
+    } ]
+  }, {
+    "tStartMs": 1759800,
+    "dDurationMs": 11000,
+    "segs": [ {
+      "utf8": "future. And they're grounded on physical truth. Just \nlike between PDF or search plus ChatGPT, we can"
+    } ]
+  }, {
+    "tStartMs": 1770800,
+    "dDurationMs": 6880,
+    "segs": [ {
+      "utf8": "generate an infinite amount of interesting things, \nanswer a whole bunch of interesting questions. The"
+    } ]
+  }, {
+    "tStartMs": 1777680,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "combination of Omniverse plus Cosmos, you could \ndo that for the physical world. So to illustrate"
+    } ]
+  }, {
+    "tStartMs": 1783160,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "this for the audience, if you had a robot in a \nfactory and you wanted to make it learn every"
+    } ]
+  }, {
+    "tStartMs": 1789000,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "route that it could take, instead of manually \ngoing through all of those routes, which could"
+    } ]
+  }, {
+    "tStartMs": 1793840,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "take days and could be a lot of wear and tear on \nthe robot, we're now able to simulate all of them"
+    } ]
+  }, {
+    "tStartMs": 1799600,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "digitally in a fraction of the time and in many \ndifferent situations that the robot might face -"
+    } ]
+  }, {
+    "tStartMs": 1804240,
+    "dDurationMs": 6440,
+    "segs": [ {
+      "utf8": "it's dark, it's blocked it's etc - so the robot \nis now learning much much faster. It seems to"
+    } ]
+  }, {
+    "tStartMs": 1810680,
+    "dDurationMs": 6440,
+    "segs": [ {
+      "utf8": "me like the future might look very different than \ntoday. If you play this out 10 years, how do you see"
+    } ]
+  }, {
+    "tStartMs": 1817120,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "people actually interacting with this technology \nin the near future? Cleo, everything that moves"
+    } ]
+  }, {
+    "tStartMs": 1822640,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "will be robotic someday and it will be soon. You \nknow the the idea that you'll be pushing around"
+    } ]
+  }, {
+    "tStartMs": 1828320,
+    "dDurationMs": 7040,
+    "segs": [ {
+      "utf8": "a lawn mower is already kind of silly. You know \nmaybe people do it because because it's fun but"
+    } ]
+  }, {
+    "tStartMs": 1835360,
+    "dDurationMs": 9240,
+    "segs": [ {
+      "utf8": "but there's no need to. And every car is \ngoing to be robotic. Humanoid robots, the technology"
+    } ]
+  }, {
+    "tStartMs": 1844600,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "necessary to make it possible, is just around \nthe corner. And so everything that moves will be"
+    } ]
+  }, {
+    "tStartMs": 1850480,
+    "dDurationMs": 7440,
+    "segs": [ {
+      "utf8": "robotic and they'll learn how to be \na robot in Omniverse Cosmos and we'll generate"
+    } ]
+  }, {
+    "tStartMs": 1859200,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "all these plausible, physically plausible futures \nand the the robots will learn from them and"
+    } ]
+  }, {
+    "tStartMs": 1865880,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "then they'll come into the physical world and you \nknow it's exactly the same. A future where"
+    } ]
+  }, {
+    "tStartMs": 1871400,
+    "dDurationMs": 6760,
+    "segs": [ {
+      "utf8": "you're just surrounded by robots is for certain. \nAnd I'm just excited about having my own R2-D2."
+    } ]
+  }, {
+    "tStartMs": 1878160,
+    "dDurationMs": 7160,
+    "segs": [ {
+      "utf8": "And of course R2-D2 wouldn't be quite the can that \nit is and roll around. It'll be you know R2-D2"
+    } ]
+  }, {
+    "tStartMs": 1885320,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "yeah, it'll probably be a different physical \nembodiment, but it's always R2. You know so my R2"
+    } ]
+  }, {
+    "tStartMs": 1892000,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "is going to go around with me. Sometimes it's in my \nsmart glasses, sometimes it's in my phone, sometimes"
+    } ]
+  }, {
+    "tStartMs": 1896400,
+    "dDurationMs": 7400,
+    "segs": [ {
+      "utf8": "it's in my PC. It's in my car. So R2 is with me \nall the time including you know when I get home"
+    } ]
+  }, {
+    "tStartMs": 1903800,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "you know where I left a physical version of R2. And \nyou know whatever that version happens to"
+    } ]
+  }, {
+    "tStartMs": 1909200,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "be you know, we'll interact with R2. And so I \nthink the idea that we'll have our own R2-D2 for"
+    } ]
+  }, {
+    "tStartMs": 1915360,
+    "dDurationMs": 9760,
+    "segs": [ {
+      "utf8": "our entire life and it grows up with us, that's \na certainty now yeah. I think a lot of news media"
+    } ]
+  }, {
+    "tStartMs": 1925120,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "when they talk about futures like this they focus \non what could go wrong. And that makes sense. There"
+    } ]
+  }, {
+    "tStartMs": 1930520,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "is a lot that could go wrong. We should talk about \nwhat could go wrong so we could keep it from from"
+    } ]
+  }, {
+    "tStartMs": 1934680,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "going wrong. Yeah that's the approach that we like \nto take on the show is, what are the big challenges"
+    } ]
+  }, {
+    "tStartMs": 1939720,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "so that we can overcome them? Yeah. What buckets do \nyou think about when you're worrying about this"
+    } ]
+  }, {
+    "tStartMs": 1944520,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "future? Well there's a whole bunch of the \nstuff that everybody talks about: Bias or toxicity"
+    } ]
+  }, {
+    "tStartMs": 1950920,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "or just hallucination. You know speaking with \ngreat confidence about something it knows nothing"
+    } ]
+  }, {
+    "tStartMs": 1957120,
+    "dDurationMs": 8040,
+    "segs": [ {
+      "utf8": "about and as a result we rely on that information. \nGenerating, that's a version of generating"
+    } ]
+  }, {
+    "tStartMs": 1965160,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "fake information, fake news or fake images \nor whatever it is. Of course impersonation."
+    } ]
+  }, {
+    "tStartMs": 1970960,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "It does such a good job pretending to be a \nhuman, it could be it could do an incredibly good"
+    } ]
+  }, {
+    "tStartMs": 1976240,
+    "dDurationMs": 9600,
+    "segs": [ {
+      "utf8": "job pretending to be a specific human. And so\nthe spectrum of areas we"
+    } ]
+  }, {
+    "tStartMs": 1985840,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "have to be concerned about is fairly clear and \nthere's a lot of people who are"
+    } ]
+  }, {
+    "tStartMs": 1991080,
+    "dDurationMs": 7760,
+    "segs": [ {
+      "utf8": "working on it. There's a some of the stuff, \nsome of the stuff related to AI safety requires"
+    } ]
+  }, {
+    "tStartMs": 1998840,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "deep research and deep engineering and \nthat's simply, it wants to do the right thing it"
+    } ]
+  }, {
+    "tStartMs": 2004160,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "just didn't perform it right and as a result hurt \nsomebody. You know for example self-driving car"
+    } ]
+  }, {
+    "tStartMs": 2009200,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "that wants to drive nicely and drive properly \nand just somehow the sensor broke down or it"
+    } ]
+  }, {
+    "tStartMs": 2016040,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "didn't detect something. Or you know made it \ntoo aggressive turn or whatever it is. It did"
+    } ]
+  }, {
+    "tStartMs": 2021560,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "it poorly. It did it wrongly. And so that's\na whole bunch of engineering that has to"
+    } ]
+  }, {
+    "tStartMs": 2027280,
+    "dDurationMs": 7440,
+    "segs": [ {
+      "utf8": "be done to to make sure that AI safety is upheld \nby making sure that the product functions properly."
+    } ]
+  }, {
+    "tStartMs": 2034720,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "And then and then lastly you know whatever what \nhappens if the system, the AI wants to do a good"
+    } ]
+  }, {
+    "tStartMs": 2040120,
+    "dDurationMs": 7120,
+    "segs": [ {
+      "utf8": "job but the system failed. Meaning the AI wanted \nto stop something from happening"
+    } ]
+  }, {
+    "tStartMs": 2047240,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "and it turned out just when it wanted to do \nit, the machine broke down. And so this is"
+    } ]
+  }, {
+    "tStartMs": 2053280,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "no different than a flight computer inside \na plane having three versions of them and then"
+    } ]
+  }, {
+    "tStartMs": 2059920,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "so there's triple redundancy inside the \nsystem inside autopilots and then you have two"
+    } ]
+  }, {
+    "tStartMs": 2065160,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "pilots and then you have air traffic control \nand then you have other pilots watching out for"
+    } ]
+  }, {
+    "tStartMs": 2071440,
+    "dDurationMs": 7120,
+    "segs": [ {
+      "utf8": "these pilots. And so that the AI safety \nsystems has to be architected as a community"
+    } ]
+  }, {
+    "tStartMs": 2078560,
+    "dDurationMs": 8760,
+    "segs": [ {
+      "utf8": "such that such that these AIs one, work,\nfunction properly. When they don't"
+    } ]
+  }, {
+    "tStartMs": 2087320,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "function properly, they don't put people in harm's \nway. And that they're sufficient safety and"
+    } ]
+  }, {
+    "tStartMs": 2092000,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "security systems all around them to make sure \nthat we keep AI safe. And so there's"
+    } ]
+  }, {
+    "tStartMs": 2098680,
+    "dDurationMs": 7000,
+    "segs": [ {
+      "utf8": "this spectrum of conversation is gigantic and and \nyou know we have to take the parts, take the"
+    } ]
+  }, {
+    "tStartMs": 2105680,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "parts apart and and build them as engineers. One \nof the incredible things about this moment that"
+    } ]
+  }, {
+    "tStartMs": 2111760,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "we're in right now is that we no longer have a \nlot of the technological limits that we had in a"
+    } ]
+  }, {
+    "tStartMs": 2117840,
+    "dDurationMs": 10240,
+    "segs": [ {
+      "utf8": "world of CPUs and sequential processing. And we've \nunlocked not only a new way to do computing and"
+    } ]
+  }, {
+    "tStartMs": 2128080,
+    "dDurationMs": 7800,
+    "segs": [ {
+      "utf8": "and but also a way to continue to improve. Parallel \nprocessing has a a different kind of physics to it"
+    } ]
+  }, {
+    "tStartMs": 2135880,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "than the improvements that we were able to make \non CPUs. I'm curious, what are the scientific or"
+    } ]
+  }, {
+    "tStartMs": 2142680,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "technological limitations that we face now in \nthe current world that you're thinking a lot"
+    } ]
+  }, {
+    "tStartMs": 2147280,
+    "dDurationMs": 7360,
+    "segs": [ {
+      "utf8": "about? Well everything in the end is about how much \nwork you can get done within the limitations of"
+    } ]
+  }, {
+    "tStartMs": 2154640,
+    "dDurationMs": 7480,
+    "segs": [ {
+      "utf8": "the energy that you have. And so that's \na physical limit and the laws of"
+    } ]
+  }, {
+    "tStartMs": 2162120,
+    "dDurationMs": 9080,
+    "segs": [ {
+      "utf8": "physics about transporting information and \ntransporting bits, flipping bits and transporting"
+    } ]
+  }, {
+    "tStartMs": 2171200,
+    "dDurationMs": 7720,
+    "segs": [ {
+      "utf8": "bits, at the end of the day the energy it takes \nto do that limits what we can get done. And the"
+    } ]
+  }, {
+    "tStartMs": 2178920,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "amount of energy that we have limits what we can \nget done. We're far from having any fundamental"
+    } ]
+  }, {
+    "tStartMs": 2183600,
+    "dDurationMs": 6320,
+    "segs": [ {
+      "utf8": "limits that keep us from advancing. In the meantime, \nwe seek to build better and more energy efficient"
+    } ]
+  }, {
+    "tStartMs": 2189920,
+    "dDurationMs": 8760,
+    "segs": [ {
+      "utf8": "computers. This little computer, the the \nbig version of it was $250,000 - Pick up? - Yeah"
+    } ]
+  }, {
+    "tStartMs": 2198680,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "Yeah that's little baby DIGITS yeah. This is \nan AI supercomputer. The version that I delivered,"
+    } ]
+  }, {
+    "tStartMs": 2206680,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "this is just a prototype so it's a mockup.\nThe very first version was DGX 1, I"
+    } ]
+  }, {
+    "tStartMs": 2212560,
+    "dDurationMs": 10760,
+    "segs": [ {
+      "utf8": "delivered to Open AI in 2016 and that was $250,000. \n10,000 times more power, more energy necessary"
+    } ]
+  }, {
+    "tStartMs": 2223320,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "than this version and this version has six times \nmore performance. I know, it's incredible. We're"
+    } ]
+  }, {
+    "tStartMs": 2229720,
+    "dDurationMs": 6320,
+    "segs": [ {
+      "utf8": "in a whole in the world. And it's only since 2016 \nand so eight years later we've in increased the"
+    } ]
+  }, {
+    "tStartMs": 2236040,
+    "dDurationMs": 9640,
+    "segs": [ {
+      "utf8": "energy efficiency of computing by 10,000 times. \nAnd imagine if we became 10,000 times more energy"
+    } ]
+  }, {
+    "tStartMs": 2245680,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "efficient or if a car was 10,000 times more \nenergy efficient or electric light bulb was"
+    } ]
+  }, {
+    "tStartMs": 2251160,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "10,000 times more energy efficient. Our light \nbulb would be right now instead of 100 Watts,"
+    } ]
+  }, {
+    "tStartMs": 2258000,
+    "dDurationMs": 7880,
+    "segs": [ {
+      "utf8": "10,000 times less producing the same illumination. \nYeah and so the energy efficiency of"
+    } ]
+  }, {
+    "tStartMs": 2265880,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "computing particularly for AI computing that we've \nbeen working on has advanced incredibly and that's"
+    } ]
+  }, {
+    "tStartMs": 2271880,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "essential because we want to create you \nknow more intelligent systems and and we want to"
+    } ]
+  }, {
+    "tStartMs": 2276200,
+    "dDurationMs": 7240,
+    "segs": [ {
+      "utf8": "use more computation to be smarter and so \nenergy efficiency to do the work is our number one"
+    } ]
+  }, {
+    "tStartMs": 2283440,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "priority. When I was preparing for this interview, I \nspoke to a lot of my engineering friends and this"
+    } ]
+  }, {
+    "tStartMs": 2289000,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "is a question that they really wanted me to ask. So \nyou're really speaking to your people here. You've"
+    } ]
+  }, {
+    "tStartMs": 2295000,
+    "dDurationMs": 6760,
+    "segs": [ {
+      "utf8": "shown a value of increasing accessibility \nand abstraction, with CUDA and allowing more"
+    } ]
+  }, {
+    "tStartMs": 2301760,
+    "dDurationMs": 7080,
+    "segs": [ {
+      "utf8": "people to use more computing power in all kinds of \nother ways. As applications of technology get more"
+    } ]
+  }, {
+    "tStartMs": 2308840,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "specific, I'm thinking of transformers in AI for \nexample... For the audience, a transformer is a very"
+    } ]
+  }, {
+    "tStartMs": 2315480,
+    "dDurationMs": 5360,
+    "segs": [ {
+      "utf8": "popular more recent structure of AI that's now \nused in a huge number of the tools that you've"
+    } ]
+  }, {
+    "tStartMs": 2320840,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "seen. The reason that they're popular is because \ntransformers are structured in a way that helps"
+    } ]
+  }, {
+    "tStartMs": 2325320,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "them pay \"attention\" to key bits of information and \ngive much better results. You could build chips"
+    } ]
+  }, {
+    "tStartMs": 2331000,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "that are perfectly suited for just one kind of AI \nmodel, but if you do that then you're making them"
+    } ]
+  }, {
+    "tStartMs": 2336720,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "less able to do other things. So as these specific \nstructures or architectures of AI get more popular,"
+    } ]
+  }, {
+    "tStartMs": 2343400,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "my understanding is there's a debate between how \nmuch you place these bets on \"burning them into the"
+    } ]
+  }, {
+    "tStartMs": 2349040,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "chip\" or designing hardware that is very specific \nto a certain task versus staying more general and"
+    } ]
+  }, {
+    "tStartMs": 2355000,
+    "dDurationMs": 7800,
+    "segs": [ {
+      "utf8": "so my question is, how do you make those bets? How \ndo you think about whether the solution is a car"
+    } ]
+  }, {
+    "tStartMs": 2362800,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "that could go anywhere or it's really optimizing \na train to go from A to B? You're making bets"
+    } ]
+  }, {
+    "tStartMs": 2368120,
+    "dDurationMs": 5360,
+    "segs": [ {
+      "utf8": "with huge stakes and I'm curious how you think \nabout that. Yeah and that now comes back"
+    } ]
+  }, {
+    "tStartMs": 2373480,
+    "dDurationMs": 7720,
+    "segs": [ {
+      "utf8": "to exactly your question, what are your \ncore beliefs? And the question, the core"
+    } ]
+  }, {
+    "tStartMs": 2381200,
+    "dDurationMs": 11040,
+    "segs": [ {
+      "utf8": "belief either one, that transformer is the last AI \nalgorithm, AI architecture that any researcher will"
+    } ]
+  }, {
+    "tStartMs": 2392240,
+    "dDurationMs": 9160,
+    "segs": [ {
+      "utf8": "ever discover again, or that transformers \nis a stepping stone towards evolutions of"
+    } ]
+  }, {
+    "tStartMs": 2401400,
+    "dDurationMs": 7320,
+    "segs": [ {
+      "utf8": "transformers that are uh barely recognizable as a \ntransformer years from now. And we believe the"
+    } ]
+  }, {
+    "tStartMs": 2408720,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "latter. And the reason for that is because you \njust have to go back in history and ask yourself,"
+    } ]
+  }, {
+    "tStartMs": 2414240,
+    "dDurationMs": 6520,
+    "segs": [ {
+      "utf8": "in the world of computer algorithms, in \nthe world of software, in the world of"
+    } ]
+  }, {
+    "tStartMs": 2420760,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "engineering and innovation, has one idea stayed \nalong that long? And the answer is no. And so that's"
+    } ]
+  }, {
+    "tStartMs": 2427120,
+    "dDurationMs": 7200,
+    "segs": [ {
+      "utf8": "kind of the beauty, that's in fact \nthe essential beauty of a computer that it's able"
+    } ]
+  }, {
+    "tStartMs": 2434320,
+    "dDurationMs": 7320,
+    "segs": [ {
+      "utf8": "to do something today that no one even imagined \npossible 10 years ago. And if you would have, if"
+    } ]
+  }, {
+    "tStartMs": 2441640,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "you would have turned that computer 10 years ago \ninto a microwave, then why would the applications"
+    } ]
+  }, {
+    "tStartMs": 2448200,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "keep coming? And so we believe, we believe in the \nrichness of innovation and the"
+    } ]
+  }, {
+    "tStartMs": 2454560,
+    "dDurationMs": 5360,
+    "segs": [ {
+      "utf8": "richness of invention and we want to create an \narchitecture that let inventors and innovators"
+    } ]
+  }, {
+    "tStartMs": 2459920,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "and software programmers and AI researchers \nswim in the soup and come up with some amazing"
+    } ]
+  }, {
+    "tStartMs": 2465160,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "ideas. Look at transformers. The fundamental \ncharacteristic of a transformer is this idea"
+    } ]
+  }, {
+    "tStartMs": 2470760,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "called \"attention mechanism\" and it basically says \nthe transformer is going to understand the meaning"
+    } ]
+  }, {
+    "tStartMs": 2476240,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "and the relevance of every single word with every \nother word. So if you had 10 words, it has to figure"
+    } ]
+  }, {
+    "tStartMs": 2482000,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "out the relationship across 10 of them. But if you \nhave a 100,000 words or if your context is"
+    } ]
+  }, {
+    "tStartMs": 2487800,
+    "dDurationMs": 7280,
+    "segs": [ {
+      "utf8": "now as large as, read a PDF and that read a whole \nbunch of PDFs, and the context window is now like"
+    } ]
+  }, {
+    "tStartMs": 2495080,
+    "dDurationMs": 7720,
+    "segs": [ {
+      "utf8": "a million tokens, the processing all of it across \nall of it is just impossible. And so the way you"
+    } ]
+  }, {
+    "tStartMs": 2502800,
+    "dDurationMs": 6320,
+    "segs": [ {
+      "utf8": "solve that problem is there all kinds of new ideas, \nflash attention or hierarchical attention or you"
+    } ]
+  }, {
+    "tStartMs": 2509120,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "know all the, wave attention I just read about \nthe other day. The number of different types of"
+    } ]
+  }, {
+    "tStartMs": 2514280,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "attention mechanisms that have been invented \nsince the transformer is quite extraordinary."
+    } ]
+  }, {
+    "tStartMs": 2520360,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "And so I think that that's going to continue \nand we believe it's going to continue and that"
+    } ]
+  }, {
+    "tStartMs": 2526200,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "that computer science hasn't ended and that AI \nresearch have not all given up and we haven't"
+    } ]
+  }, {
+    "tStartMs": 2532760,
+    "dDurationMs": 9000,
+    "segs": [ {
+      "utf8": "given up anyhow and that having a \ncomputer that enables the flexibility of"
+    } ]
+  }, {
+    "tStartMs": 2541760,
+    "dDurationMs": 8040,
+    "segs": [ {
+      "utf8": "of research and innovation and new ideas is \nfundamentally the most important thing. One of the"
+    } ]
+  }, {
+    "tStartMs": 2549800,
+    "dDurationMs": 8040,
+    "segs": [ {
+      "utf8": "things that I am just so curious about, you design \nthe chips. There are companies that assemble the"
+    } ]
+  }, {
+    "tStartMs": 2557840,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "chips. There are companies that design hardware to \nmake it possible to work at nanometer scale. When"
+    } ]
+  }, {
+    "tStartMs": 2564520,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "you're designing tools like this, how do you think \nabout design in the context of what's physically"
+    } ]
+  }, {
+    "tStartMs": 2571440,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "possible right now to make? What are the things \nthat you're thinking about with sort of pushing"
+    } ]
+  }, {
+    "tStartMs": 2576640,
+    "dDurationMs": 8800,
+    "segs": [ {
+      "utf8": "that limit today? The way we do it is even \nthough even though we have things made like for"
+    } ]
+  }, {
+    "tStartMs": 2585440,
+    "dDurationMs": 8200,
+    "segs": [ {
+      "utf8": "example our chips are made by TSMC. Even though \nwe have them made by TSMC, we assume that we need"
+    } ]
+  }, {
+    "tStartMs": 2593640,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "to have the deep expertise that TSMC has. And so \nwe have people in our company who are incredibly"
+    } ]
+  }, {
+    "tStartMs": 2599680,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "good at semiconductive physics so that we have a \nfeeling for, we have an intuition for, what are the"
+    } ]
+  }, {
+    "tStartMs": 2605440,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "limits of what today's semiconductor physics \ncan do. And then we work very closely with them to"
+    } ]
+  }, {
+    "tStartMs": 2612000,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "discover the limits because we're trying to push \nthe limits and so we discover the limits together."
+    } ]
+  }, {
+    "tStartMs": 2616760,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "Now we do the same thing in system engineering and \ncooling systems. It turns out plumbing is really"
+    } ]
+  }, {
+    "tStartMs": 2621280,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "important to us because of liquid cooling. \nAnd maybe fans are really important to us"
+    } ]
+  }, {
+    "tStartMs": 2624920,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "because of air cooling and we're trying to design \nthese fans in a way almost like you know they're"
+    } ]
+  }, {
+    "tStartMs": 2629440,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "aerodynamically sound so that we could pass the \nhighest volume of air, make the least amount of"
+    } ]
+  }, {
+    "tStartMs": 2634560,
+    "dDurationMs": 7120,
+    "segs": [ {
+      "utf8": "noise. So we have aerodynamics engineers in our\ncompany. And so even though even though we don't"
+    } ]
+  }, {
+    "tStartMs": 2641680,
+    "dDurationMs": 8200,
+    "segs": [ {
+      "utf8": "make 'em, we design them and we have to deep \nexpertise of knowing how to have them made. And"
+    } ]
+  }, {
+    "tStartMs": 2649880,
+    "dDurationMs": 8120,
+    "segs": [ {
+      "utf8": "and from that we try to push the \nlimits. One of the themes of this conversation is"
+    } ]
+  }, {
+    "tStartMs": 2658000,
+    "dDurationMs": 7800,
+    "segs": [ {
+      "utf8": "that you are a person who makes big bets on the \nfuture and time and time again you've been right"
+    } ]
+  }, {
+    "tStartMs": 2665800,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "about those bets. We've talked about GPUs, we've \ntalked about CUDA, we've talked about bets you've"
+    } ]
+  }, {
+    "tStartMs": 2670520,
+    "dDurationMs": 7080,
+    "segs": [ {
+      "utf8": "made in AI - self-driving cars, and we're going to \nbe right on robotics and - this is my question. What"
+    } ]
+  }, {
+    "tStartMs": 2677600,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "are the bets you're making now? the latest bet we\njust described at the CES and I'm very very proud"
+    } ]
+  }, {
+    "tStartMs": 2683640,
+    "dDurationMs": 7160,
+    "segs": [ {
+      "utf8": "of it and I'm very excited about it is the \nfusion of Omniverse and Cosmos so that we have"
+    } ]
+  }, {
+    "tStartMs": 2690800,
+    "dDurationMs": 8200,
+    "segs": [ {
+      "utf8": "this new type of generative world generation \nsystem, this multiverse generation system. I"
+    } ]
+  }, {
+    "tStartMs": 2699000,
+    "dDurationMs": 7080,
+    "segs": [ {
+      "utf8": "think that's going to be profoundly important in \nthe future of robotics and physical systems."
+    } ]
+  }, {
+    "tStartMs": 2706080,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "Of course the work that we're doing with human \nrobots, developing the tooling systems and the"
+    } ]
+  }, {
+    "tStartMs": 2711160,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "training systems and the human demonstration \nsystems and all of this stuff that that you've"
+    } ]
+  }, {
+    "tStartMs": 2717120,
+    "dDurationMs": 6520,
+    "segs": [ {
+      "utf8": "already mentioned, we're just seeing the \nbeginnings of that work and I think the"
+    } ]
+  }, {
+    "tStartMs": 2723640,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "next 5 years are going to be very interesting in \nthe world of human robotics. Of course the work"
+    } ]
+  }, {
+    "tStartMs": 2728640,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "that we're doing in digital biology so that \nwe can understand the language of molecules and"
+    } ]
+  }, {
+    "tStartMs": 2734360,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "understand the language of cells and just as \nwe understand the language of physics and the"
+    } ]
+  }, {
+    "tStartMs": 2739440,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "physical world we'd like to understand the language \nof the human body and understand the language of"
+    } ]
+  }, {
+    "tStartMs": 2744000,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "biology. And so if we can learn that, and we can \npredict it. Then all of a sudden our ability to"
+    } ]
+  }, {
+    "tStartMs": 2750560,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "have a digital twin of the human is plausible. \nAnd so I'm very excited about that work. I love"
+    } ]
+  }, {
+    "tStartMs": 2756160,
+    "dDurationMs": 6960,
+    "segs": [ {
+      "utf8": "the work that we're doing in climate science \nand be able to, from weather predictions, understand"
+    } ]
+  }, {
+    "tStartMs": 2763120,
+    "dDurationMs": 6960,
+    "segs": [ {
+      "utf8": "and predict the high resolution regional climates, \nthe weather patterns within a kilometer above"
+    } ]
+  }, {
+    "tStartMs": 2770080,
+    "dDurationMs": 7200,
+    "segs": [ {
+      "utf8": "your head. That we can somehow predict that with \ngreat accuracy, its implications is really quite"
+    } ]
+  }, {
+    "tStartMs": 2777280,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "profound. And so the number of things that \nwe're working on is really cool. You know we"
+    } ]
+  }, {
+    "tStartMs": 2784080,
+    "dDurationMs": 12920,
+    "segs": [ {
+      "utf8": "we're fortunate that we've created this \nthis instrument that is a time machine and"
+    } ]
+  }, {
+    "tStartMs": 2797000,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "we need time machines in all of these areas that \nwe just talked about so that we can see"
+    } ]
+  }, {
+    "tStartMs": 2803040,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "the future. And if we could see the future and \nwe can predict the future then we have a better"
+    } ]
+  }, {
+    "tStartMs": 2808320,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "chance of making that future the best version \nof it. And that's the reason why scientists"
+    } ]
+  }, {
+    "tStartMs": 2813800,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "want to predict the future. That's the reason why, \nthat's the reason why we try to predict the future"
+    } ]
+  }, {
+    "tStartMs": 2818880,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "and everything that we try to design so that we \ncan optimize for the best version. So if"
+    } ]
+  }, {
+    "tStartMs": 2825080,
+    "dDurationMs": 7080,
+    "segs": [ {
+      "utf8": "someone is watching this and maybe they came into \nthis video knowing that NVIDIA is an incredibly"
+    } ]
+  }, {
+    "tStartMs": 2832160,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "important company but not fully understanding why \nor how it might affect their life and they're now"
+    } ]
+  }, {
+    "tStartMs": 2838200,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "hopefully better understanding a big shift that \nwe've gone through over the last few decades in"
+    } ]
+  }, {
+    "tStartMs": 2843240,
+    "dDurationMs": 7320,
+    "segs": [ {
+      "utf8": "computing, this very exciting, very sort of strange \nmoment that we're in right now, where we're sort"
+    } ]
+  }, {
+    "tStartMs": 2850560,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "of on the precipice of so many different things. \nIf they would like to be able to look into the"
+    } ]
+  }, {
+    "tStartMs": 2856240,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "future a little bit, how would you advise them to \nprepare or to think about this moment that they're"
+    } ]
+  }, {
+    "tStartMs": 2862280,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "in personally with respect to how these tools \nare actually going to affect them? Well there are"
+    } ]
+  }, {
+    "tStartMs": 2869120,
+    "dDurationMs": 7720,
+    "segs": [ {
+      "utf8": "several ways to reason about the future that \nwe're creating. One way to reason about it is,"
+    } ]
+  }, {
+    "tStartMs": 2877680,
+    "dDurationMs": 7120,
+    "segs": [ {
+      "utf8": "suppose the work that you do continues to \nbe important but the effort by which you"
+    } ]
+  }, {
+    "tStartMs": 2884800,
+    "dDurationMs": 10880,
+    "segs": [ {
+      "utf8": "do it went from you know being a week long \nto almost instantaneous. You know that the"
+    } ]
+  }, {
+    "tStartMs": 2895680,
+    "dDurationMs": 7320,
+    "segs": [ {
+      "utf8": "effort of drudgery basically goes to zero. \nWhat is the implication of that? This is, this"
+    } ]
+  }, {
+    "tStartMs": 2903000,
+    "dDurationMs": 7280,
+    "segs": [ {
+      "utf8": "is very similar to what would change if all \nof a sudden we had highways in this country?"
+    } ]
+  }, {
+    "tStartMs": 2910280,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "And that kind of happened you know in the last \nIndustrial Revolution, all of a sudden we have"
+    } ]
+  }, {
+    "tStartMs": 2914040,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "interstate highways and when you have interstate \nhighways what happens? Well you know suburbs start"
+    } ]
+  }, {
+    "tStartMs": 2920280,
+    "dDurationMs": 8680,
+    "segs": [ {
+      "utf8": "to be created and and all of a sudden you know \ndistribution of goods from east to west is"
+    } ]
+  }, {
+    "tStartMs": 2928960,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "no longer a concern and all of a sudden gas \nstations start cropping up on highways and"
+    } ]
+  }, {
+    "tStartMs": 2935880,
+    "dDurationMs": 7600,
+    "segs": [ {
+      "utf8": "and fast food restaurants show up and you \nknow someone, some motels show up because people"
+    } ]
+  }, {
+    "tStartMs": 2943480,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "you know traveling across the state, across the \ncountry and just wanted to stay somewhere for a"
+    } ]
+  }, {
+    "tStartMs": 2947440,
+    "dDurationMs": 6120,
+    "segs": [ {
+      "utf8": "few hours or overnight, and so all of a sudden \nnew economies and new capabilities, new economies."
+    } ]
+  }, {
+    "tStartMs": 2953560,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "What would happen if a video conference made \nit possible for us to see each other without"
+    } ]
+  }, {
+    "tStartMs": 2959320,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "having to travel anymore? All of a sudden \nit's actually okay to work further away from"
+    } ]
+  }, {
+    "tStartMs": 2964760,
+    "dDurationMs": 7640,
+    "segs": [ {
+      "utf8": "home and from work, work and live \nfurther away. And so you ask yourself kind of"
+    } ]
+  }, {
+    "tStartMs": 2972400,
+    "dDurationMs": 8560,
+    "segs": [ {
+      "utf8": "these questions. You know what would happen \nif I have a software programmer with me"
+    } ]
+  }, {
+    "tStartMs": 2980960,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "all the time and whatever it is I can dream up, \nthe software programmer could write for me. You"
+    } ]
+  }, {
+    "tStartMs": 2986680,
+    "dDurationMs": 7880,
+    "segs": [ {
+      "utf8": "know what would, what would happen \nif I just had a seed of an idea and"
+    } ]
+  }, {
+    "tStartMs": 2994560,
+    "dDurationMs": 6520,
+    "segs": [ {
+      "utf8": "and I rough it out and all of sudden a you know \na prototype of a production was put in front"
+    } ]
+  }, {
+    "tStartMs": 3001080,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "of me? And what how would that change my life and \nhow would that change my opportunity? And you"
+    } ]
+  }, {
+    "tStartMs": 3007720,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "know what does it free me to be able to do and \nand so on so forth. And so I think that the next"
+    } ]
+  }, {
+    "tStartMs": 3013520,
+    "dDurationMs": 8640,
+    "segs": [ {
+      "utf8": "the next decade intelligence, not for everything \nbut for for some things, would basically become"
+    } ]
+  }, {
+    "tStartMs": 3022160,
+    "dDurationMs": 9600,
+    "segs": [ {
+      "utf8": "superhuman. But I can tell \nyou exactly what that feels like. I'm surrounded"
+    } ]
+  }, {
+    "tStartMs": 3031760,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "by superhuman people, super intelligence from \nmy perspective because they're the best in the"
+    } ]
+  }, {
+    "tStartMs": 3038680,
+    "dDurationMs": 7960,
+    "segs": [ {
+      "utf8": "world at what they do and they do what they \ndo way better than I can do it. and I'm"
+    } ]
+  }, {
+    "tStartMs": 3046640,
+    "dDurationMs": 10160,
+    "segs": [ {
+      "utf8": "surrounded by thousands of them and yet what it \nit never one day caused me to to think all of a"
+    } ]
+  }, {
+    "tStartMs": 3056800,
+    "dDurationMs": 9080,
+    "segs": [ {
+      "utf8": "son I'm no longer necessary. It actually empowers \nme and gives me the confidence to go tackle more"
+    } ]
+  }, {
+    "tStartMs": 3065880,
+    "dDurationMs": 7800,
+    "segs": [ {
+      "utf8": "and more ambitious things. And so suppose, \nsuppose now everybody is surrounded by these"
+    } ]
+  }, {
+    "tStartMs": 3073680,
+    "dDurationMs": 6320,
+    "segs": [ {
+      "utf8": "super AIs that are very good at specific things \nor good at some of the things. What would that"
+    } ]
+  }, {
+    "tStartMs": 3080000,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "make you feel? Well it's going to empower you, \nit's going to make you feel confident and"
+    } ]
+  }, {
+    "tStartMs": 3085120,
+    "dDurationMs": 7680,
+    "segs": [ {
+      "utf8": "and I'm pretty sure you probably use ChatGPT and \nAI and I feel more empowered today, more"
+    } ]
+  }, {
+    "tStartMs": 3092800,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "confident to learn something today. The knowledge \nof almost any particular field, the barriers to"
+    } ]
+  }, {
+    "tStartMs": 3098080,
+    "dDurationMs": 6520,
+    "segs": [ {
+      "utf8": "that understanding, it has been reduced and I have \na personal tutor with me all of the time. And"
+    } ]
+  }, {
+    "tStartMs": 3104600,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "so I think that that feeling should be universal.\nIf there's one thing that I would"
+    } ]
+  }, {
+    "tStartMs": 3110640,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "encourage everybody to do is to go get yourself \nan AI tutor right away. And that AI tutor could"
+    } ]
+  }, {
+    "tStartMs": 3116160,
+    "dDurationMs": 7200,
+    "segs": [ {
+      "utf8": "of course just teach your things, anything you \nlike, help you program, help you write,"
+    } ]
+  }, {
+    "tStartMs": 3123360,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "help you analyze, help you think, help you reason, \nyou know all of those things is going to"
+    } ]
+  }, {
+    "tStartMs": 3130280,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "really make you feel empowered and and I think \nthat going to be our future. We're"
+    } ]
+  }, {
+    "tStartMs": 3136360,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "going to become, we're going to become super humans, \nnot because we have super, we're going to become"
+    } ]
+  }, {
+    "tStartMs": 3141440,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "super humans because we have super AIs. Could you \ntell us a little bit about each of these objects?"
+    } ]
+  }, {
+    "tStartMs": 3147200,
+    "dDurationMs": 11880,
+    "segs": [ {
+      "utf8": "This is a new GeForce graphics card and yes and \nthis is the RTX 50 Series. It is essentially"
+    } ]
+  }, {
+    "tStartMs": 3159080,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "a supercomputer that you put into your PC and we \nuse it for gaming, of course people today use it"
+    } ]
+  }, {
+    "tStartMs": 3165120,
+    "dDurationMs": 7160,
+    "segs": [ {
+      "utf8": "for design and creative arts and it does amazing \nAI. The real breakthrough here and this is"
+    } ]
+  }, {
+    "tStartMs": 3172280,
+    "dDurationMs": 7640,
+    "segs": [ {
+      "utf8": "this is truly an amazing thing, GeForce \nenabled AI and it enabled Geoff Hinton, Ilya Sutskever,"
+    } ]
+  }, {
+    "tStartMs": 3179920,
+    "dDurationMs": 7840,
+    "segs": [ {
+      "utf8": "Alex Krizhevsky to be able to train AlexNet. We\ndiscovered AI and we advanced AI then AI came back"
+    } ]
+  }, {
+    "tStartMs": 3187760,
+    "dDurationMs": 8320,
+    "segs": [ {
+      "utf8": "to GeForce to help computer graphics. And so here's \nthe amazing thing: Out of 8 million pixels or so in"
+    } ]
+  }, {
+    "tStartMs": 3196080,
+    "dDurationMs": 8200,
+    "segs": [ {
+      "utf8": "a 4K display we are computing, we're processing \nonly 500,000 of them. The rest of them we use AI"
+    } ]
+  }, {
+    "tStartMs": 3204280,
+    "dDurationMs": 8040,
+    "segs": [ {
+      "utf8": "to predict. The AI guessed it and yet the image is \nperfect. We inform it by the 500,000 pixels that we"
+    } ]
+  }, {
+    "tStartMs": 3212320,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "computed and we ray traced every single one and it's \nall beautiful. It's perfect. And then we tell the"
+    } ]
+  }, {
+    "tStartMs": 3218080,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "AI, if these are the 500,000 perfect pixels in this \nscreen, what are the other 8 million? And it goes it"
+    } ]
+  }, {
+    "tStartMs": 3224720,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "fills in the rest of the screen and it's perfect.\nAnd if you only have to do fewer pixels, are you"
+    } ]
+  }, {
+    "tStartMs": 3230960,
+    "dDurationMs": 7800,
+    "segs": [ {
+      "utf8": "able to invest more in doing that because you have \nfewer to do so then the quality is better so the"
+    } ]
+  }, {
+    "tStartMs": 3238760,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "extrapolation that the AI does... Exactly. Because \nwhatever computing, whatever attention you have,"
+    } ]
+  }, {
+    "tStartMs": 3243040,
+    "dDurationMs": 8280,
+    "segs": [ {
+      "utf8": "whatever resources you have, you can place it into \n500,000 pixels. Now this is a perfect example of"
+    } ]
+  }, {
+    "tStartMs": 3251320,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "why AI is going to make us all superhuman, because \nall of the other things that it can do, it'll do"
+    } ]
+  }, {
+    "tStartMs": 3257960,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "for us, allows us to take our time and energy and \nfocus it on the really really valuable things that"
+    } ]
+  }, {
+    "tStartMs": 3263760,
+    "dDurationMs": 9280,
+    "segs": [ {
+      "utf8": "we do. And so we'll take our own resource which is \nyou know energy intensive, attention intensive, and"
+    } ]
+  }, {
+    "tStartMs": 3273040,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "we'll dedicated to the few 100,000 pixels and \nuse AI to superres, upres it you know to"
+    } ]
+  }, {
+    "tStartMs": 3279600,
+    "dDurationMs": 7400,
+    "segs": [ {
+      "utf8": "everything else. And so this this graphics card \nis now powered mostly by AI and the computer"
+    } ]
+  }, {
+    "tStartMs": 3287000,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "graphics technology inside is incredible as \nwell. And then this next one, as I mentioned"
+    } ]
+  }, {
+    "tStartMs": 3292400,
+    "dDurationMs": 6520,
+    "segs": [ {
+      "utf8": "earlier, in 2016 I built the first one for AI \nresearchers and we delivered the first one to Open AI"
+    } ]
+  }, {
+    "tStartMs": 3298920,
+    "dDurationMs": 7720,
+    "segs": [ {
+      "utf8": "and Elon was there to receive it and this \nversion I built a mini mini version and the"
+    } ]
+  }, {
+    "tStartMs": 3306640,
+    "dDurationMs": 8720,
+    "segs": [ {
+      "utf8": "reason for that is because AI has now gone from AI \nresearchers to every engineer, every student, every"
+    } ]
+  }, {
+    "tStartMs": 3315360,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "AI scientist. And AI is going to be everywhere. \nAnd so instead of these $250,000 versions we're"
+    } ]
+  }, {
+    "tStartMs": 3321760,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "going to make these $3,000 versions and schools \ncan have them, you know students can have them, and"
+    } ]
+  }, {
+    "tStartMs": 3328440,
+    "dDurationMs": 7840,
+    "segs": [ {
+      "utf8": "you set it next to your PC or Mac and all of \na sudden you have your own AI supercomputer. And"
+    } ]
+  }, {
+    "tStartMs": 3336280,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "you could develop and build AIs. Build your own \nAI, build your own R2-D2. What do you feel like is"
+    } ]
+  }, {
+    "tStartMs": 3342040,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "important for this audience to know that I haven't \nasked? One of the most important things I would"
+    } ]
+  }, {
+    "tStartMs": 3348400,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "advise is for example if I were a student today \nthe first thing I would do is to learn AI. How do"
+    } ]
+  }, {
+    "tStartMs": 3354480,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "I learn to interact with ChatGPT, how do I learn \nto interact with Gemini Pro, and how do I learn"
+    } ]
+  }, {
+    "tStartMs": 3360000,
+    "dDurationMs": 10520,
+    "segs": [ {
+      "utf8": "to interact with Grok? Learning how to\ninteract with with AI is not unlike being"
+    } ]
+  }, {
+    "tStartMs": 3370520,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "someone who is really good at asking questions. \nYou're incredibly good at asking questions and"
+    } ]
+  }, {
+    "tStartMs": 3377200,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "and prompting AI is very very similar.\nYou can't just randomly ask a bunch of questions"
+    } ]
+  }, {
+    "tStartMs": 3383560,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "and so asking an AI to be assistant \nto you requires some expertise and"
+    } ]
+  }, {
+    "tStartMs": 3390280,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "artistry and how to prompt it. And so if I were, \nif I were a student today, irrespective whether"
+    } ]
+  }, {
+    "tStartMs": 3395280,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "it's for for math or for science or chemistry \nor biology or doesn't matter what field of science"
+    } ]
+  }, {
+    "tStartMs": 3400560,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "I'm going to go into or what profession, I'm \ngoing to ask myself, how can I use AI to do my job"
+    } ]
+  }, {
+    "tStartMs": 3406000,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "better? If I want to be a lawyer, how can I use \nAI to be a better lawyer? If I want to be a better"
+    } ]
+  }, {
+    "tStartMs": 3410760,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "do doctor, how can I use AI to be a better doctor? \nIf I want to be a chemist, how do I use AI to be"
+    } ]
+  }, {
+    "tStartMs": 3415320,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "a better chemist? If I want to be a biologist, I how \ndo I use AI to be a better biologist? That question"
+    } ]
+  }, {
+    "tStartMs": 3422160,
+    "dDurationMs": 8720,
+    "segs": [ {
+      "utf8": "should be persistent across everybody. And just as \nmy generation grew up as the first generation"
+    } ]
+  }, {
+    "tStartMs": 3430880,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "that has to ask ourselves, how can we use computers \nto do our jobs better? Yeah the generation before"
+    } ]
+  }, {
+    "tStartMs": 3437680,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "us had no computers, my generation was the first \ngeneration that had to ask the question, how do I"
+    } ]
+  }, {
+    "tStartMs": 3443200,
+    "dDurationMs": 9080,
+    "segs": [ {
+      "utf8": "use computers to do my job better? Remember I came \ninto the industry before Windows 95 right, 1984"
+    } ]
+  }, {
+    "tStartMs": 3452280,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "there were no computers in offices. And after that, \nshortly after that, computers started to emerge and"
+    } ]
+  }, {
+    "tStartMs": 3458680,
+    "dDurationMs": 6600,
+    "segs": [ {
+      "utf8": "so we had to ask ourselves how do we use computers \nto do our jobs better? The next generation doesn't"
+    } ]
+  }, {
+    "tStartMs": 3465280,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "have to ask that question but it has to ask \nobviously next question, how can I use AI to"
+    } ]
+  }, {
+    "tStartMs": 3469920,
+    "dDurationMs": 9120,
+    "segs": [ {
+      "utf8": "do my job better? That is start and finish I think \nfor everybody. It's a really exciting and scary and"
+    } ]
+  }, {
+    "tStartMs": 3479040,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "therefore worthwhile question I think for everyone. \nI think it's going to be incredibly fun. AI is"
+    } ]
+  }, {
+    "tStartMs": 3484480,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "obviously a word that people are just learning \nnow but it's just you know, it's"
+    } ]
+  }, {
+    "tStartMs": 3490040,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "made your computer so much more accessible. It is \neasier to prompt ChatGPT to ask it anything you"
+    } ]
+  }, {
+    "tStartMs": 3495880,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "like than to go do the research yourself. And so \nwe've lowered a barrier of understanding, we've"
+    } ]
+  }, {
+    "tStartMs": 3502440,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "lowered a barrier of knowledge, we've \nlowered a barrier of intelligence, and"
+    } ]
+  }, {
+    "tStartMs": 3506840,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "and everybody really had to just go try \nit. You know the thing that's really really crazy"
+    } ]
+  }, {
+    "tStartMs": 3512880,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "is if I put a computer in front of somebody and \nthey've never used a computer there is no chance"
+    } ]
+  }, {
+    "tStartMs": 3517920,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "they're going to learn that computer in a day.\nThere's just no chance. Somebody really has to"
+    } ]
+  }, {
+    "tStartMs": 3523000,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "show it to you and yet with ChatGPT if you \ndon't know how to use it, all you have to do is"
+    } ]
+  }, {
+    "tStartMs": 3529280,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "type in \"I don't know how to use ChatGPT, tell \nme,\" and it would come back and give you some"
+    } ]
+  }, {
+    "tStartMs": 3534680,
+    "dDurationMs": 7480,
+    "segs": [ {
+      "utf8": "examples and so that's the amazing thing.\nYou know the amazing thing about intelligence is"
+    } ]
+  }, {
+    "tStartMs": 3542160,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "it'll help you along the way and make you uh \nsuperhuman you know along the way. All right I have"
+    } ]
+  }, {
+    "tStartMs": 3548000,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "one more question if you have a second. This is \nnot something that I planned to ask you but on the"
+    } ]
+  }, {
+    "tStartMs": 3553440,
+    "dDurationMs": 8040,
+    "segs": [ {
+      "utf8": "way here, I'm a little bit afraid of planes, \nwhich is not my most reasonable quality, and"
+    } ]
+  }, {
+    "tStartMs": 3561480,
+    "dDurationMs": 8920,
+    "segs": [ {
+      "utf8": "the flight here was a little bit bumpy mhm very \nbumpy and I'm sitting there and it's moving and"
+    } ]
+  }, {
+    "tStartMs": 3570400,
+    "dDurationMs": 7360,
+    "segs": [ {
+      "utf8": "I'm thinking about what they're going to say at my \nfuneral and after - She asked good questions, that's"
+    } ]
+  }, {
+    "tStartMs": 3577760,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "what the tombstone's going to say  - I \nhope so! Yeah. And after I loved my husband and my"
+    } ]
+  }, {
+    "tStartMs": 3584480,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "friends and my family, the thing that I hoped that \nthey would talk about was optimism. I hope that"
+    } ]
+  }, {
+    "tStartMs": 3589960,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "they would recognize what I'm trying to do here. \nAnd I'm very curious for you, you've you've been"
+    } ]
+  }, {
+    "tStartMs": 3596240,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "doing this a long time, it feels like there's \nso much that you've described in this vision"
+    } ]
+  }, {
+    "tStartMs": 3600880,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "ahead, what would the theme be that you would \nwant people to say about what you're trying to do?"
+    } ]
+  }, {
+    "tStartMs": 3614648,
+    "dDurationMs": 8832,
+    "segs": [ {
+      "utf8": "Very simply, they made an extraordinary impact. \nI think that we're fortunate because of some"
+    } ]
+  }, {
+    "tStartMs": 3623480,
+    "dDurationMs": 9240,
+    "segs": [ {
+      "utf8": "core beliefs a long time ago and sticking with \nthose core beliefs and building upon them"
+    } ]
+  }, {
+    "tStartMs": 3632720,
+    "dDurationMs": 9360,
+    "segs": [ {
+      "utf8": "we found ourselves today being one of \nthe most, one of the many most important and"
+    } ]
+  }, {
+    "tStartMs": 3642080,
+    "dDurationMs": 7600,
+    "segs": [ {
+      "utf8": "consequential technology companies in\nthe world and potentially ever. And so"
+    } ]
+  }, {
+    "tStartMs": 3649680,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "we take that responsibility very seriously.\nWe work hard to make sure that"
+    } ]
+  }, {
+    "tStartMs": 3656800,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "the capabilities that we've created are \navailable to large companies as well as"
+    } ]
+  }, {
+    "tStartMs": 3663600,
+    "dDurationMs": 7200,
+    "segs": [ {
+      "utf8": "individual researchers and developers, across \nevery field of science no matter profitable or"
+    } ]
+  }, {
+    "tStartMs": 3670800,
+    "dDurationMs": 10360,
+    "segs": [ {
+      "utf8": "not, big or small, famous or otherwise. \nAnd it's because of this understanding of"
+    } ]
+  }, {
+    "tStartMs": 3681160,
+    "dDurationMs": 6600,
+    "segs": [ {
+      "utf8": "the consequential work that we're doing and the \npotential impact it has on so many people"
+    } ]
+  }, {
+    "tStartMs": 3687760,
+    "dDurationMs": 9240,
+    "segs": [ {
+      "utf8": "that we want to make make this capability \nas pervasively as possible and I"
+    } ]
+  }, {
+    "tStartMs": 3697000,
+    "dDurationMs": 10320,
+    "segs": [ {
+      "utf8": "do think that when we look back in a few \nyears, and I do hope that what the"
+    } ]
+  }, {
+    "tStartMs": 3707320,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "next generation realized is as they, well \nfirst of all they're going to know us because of"
+    } ]
+  }, {
+    "tStartMs": 3713480,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "all the you know gaming technology we create.\nI do think that we'll look back and the whole"
+    } ]
+  }, {
+    "tStartMs": 3719360,
+    "dDurationMs": 7280,
+    "segs": [ {
+      "utf8": "field of digital biology and life sciences has \nbeen transformed. Our whole understanding of of"
+    } ]
+  }, {
+    "tStartMs": 3726640,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "material sciences has completely been \nrevolutionized. That robots are helping"
+    } ]
+  }, {
+    "tStartMs": 3733280,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "us do dangerous and mundane things all over the \nplace. That if we wanted to drive we can drive"
+    } ]
+  }, {
+    "tStartMs": 3739440,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "but otherwise you know take a nap or enjoy \nyour car like it's a home theater of yours,"
+    } ]
+  }, {
+    "tStartMs": 3746000,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "you know read from work to home and at that \npoint you're hoping that you live far"
+    } ]
+  }, {
+    "tStartMs": 3751880,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "away and so you could be in a car for longer. \nAnd you look back and"
+    } ]
+  }, {
+    "tStartMs": 3757200,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "you realize that there's this company almost at \nthe epicenter of all of that and happens"
+    } ]
+  }, {
+    "tStartMs": 3763080,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "to be the company that\nyou grew up playing games with."
+    } ]
+  }, {
+    "tStartMs": 3766060,
+    "dDurationMs": 4873,
+    "segs": [ {
+      "utf8": "I hope for that to be\nwhat the next generation learn."
+    } ]
+  }, {
+    "tStartMs": 3770933,
+    "dDurationMs": 4211,
+    "segs": [ {
+      "utf8": "Thank you so much for your time.\nI enjoyed it, thank you! I'm glad!"
+    } ]
+  } ]
+}

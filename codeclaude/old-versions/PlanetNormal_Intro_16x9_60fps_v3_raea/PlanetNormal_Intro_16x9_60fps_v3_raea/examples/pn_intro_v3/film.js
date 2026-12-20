@@ -1,0 +1,281 @@
+// Planet Normal: INTRO, concept B "Back on track". 18.9 s, 1920x1080, 60 fps. Flat brand colour only.
+// The voice counts down from five. A cream planet lies under the navy night like a horizon with the rocket on its
+// launch pad; on every hit after a number the camera steps back, so more of the planet shows. After "One" the
+// engine builds. On "liftoff" the rocket climbs, passes behind the planet and comes round the front: its trail draws
+// the ring, and the camera has pulled back far enough to frame the whole mark, as on the brand guide's cover.
+// The name rises under it, then the night drains down into the brand's navy wave band and the logo turns full colour.
+import * as F from '../../engine/index.js';
+import * as B from './brand.js';
+
+const { tween, ease, lerp, clamp } = F;
+const { W, H, C, text, kicker } = B;
+
+// The countdown numerals. Brand type is Newsreader + Instrument Sans; this is the one extra face, for the count only.
+export const NUMFONT = { family: 'Big Shoulders Display', weight: 800, size: 400 };
+
+// Key times, from the voice and the music (seconds of this film; the music starts 1.6 s into the theme).
+const T = {
+  // the countdown gaps were tightened in the music cut: one number every 2 s, and one bar taken out of the engine build
+  counts: [0.25, 2.2, 4.2, 6.1, 8.05],    // "Five" "Four" "Three" "Two" "One"
+  hits: [1.15, 3.15, 5.05, 7.05],         // the hit after each of the first four: the camera steps back
+  ignite: 8.85,                           // the hit after "One": the engine starts
+  we: 10.31,                              // "We have"
+  lift: 10.81,                            // "liftoff"
+  park: 12.276,                           // the rocket lands in the logo, on a bar line
+  swap: 12.86,                            // the brightest frame of the glow: night is swapped for paper
+  word: 13.06, strap: 13.51, band: 14.076, sponsor: 14.226, end: 15.876, // band and end on bar lines
+};
+const NUM = ['5', '4', '3', '2', '1'];
+const M = 128;
+
+// ---------- the final logo: the stacked lockup, 470 px wide, its top at y = 128 ----------
+const LOGO_W = 540, LOGO_X = 960 - LOGO_W / 2, LOGO_Y = 92, LK = LOGO_W / 1000; // screen px per mark unit
+const PIX = LOGO_W / 1600;                                                       // screen px per pixel of the stacked file
+const FINAL = { cx: LOGO_X + B.PC[0] * LK, cy: LOGO_Y + B.PC[1] * LK, s: LK };
+const BAND_Y = 912;
+
+// ---------- camera: where the planet is on screen. s = screen px per mark unit ----------
+// one level per number: the planet's top edge and radius (it rises and curves more as the camera steps back)
+const LEVELS = [{ top: 872, r: 4600 }, { top: 846, r: 2700 }, { top: 818, r: 1700 }, { top: 790, r: 1150 }, { top: 762, r: 820 }];
+function countCam(t) {
+  let lv = 0; T.hits.forEach((h) => { lv += tween(t, h, h + 1.1, ease.arriveLong); });
+  const i = Math.min(3, Math.floor(lv)), k = lv - i, a = LEVELS[i], b = LEVELS[Math.min(4, i + 1)];
+  let r = Math.exp(lerp(Math.log(a.r), Math.log(b.r), k)), top = lerp(a.top, b.top, k);
+  // the engine build: the camera eases in a little, then holds its breath
+  const push = 1 + 0.07 * tween(t, T.ignite, T.lift, ease.inOutSoft);
+  r *= push; top = 540 + (top - 540) * push;
+  return { cx: 960, cy: top + r, s: r / B.PR };
+}
+function cam(t) {
+  const a = countCam(Math.min(t, T.lift));
+  const p = tween(t, T.lift + 0.2, T.park, (x) => ease.arriveLong(x)); // the rocket lifts first, then the camera pulls back fast and settles long
+  if (p <= 0) return a;
+  const s = Math.exp(lerp(Math.log(a.s), Math.log(FINAL.s), p));
+  // move the planet centre so that it travels on a straight line in screen space while the scale changes in log space
+  const q = (Math.log(a.s) - Math.log(s)) / (Math.log(a.s) - Math.log(FINAL.s));
+  return { cx: lerp(a.cx, FINAL.cx, q), cy: lerp(a.cy, FINAL.cy, q), s };
+}
+const toScreen = (c, u, v) => [c.cx + (u - B.PC[0]) * c.s, c.cy + (v - B.PC[1]) * c.s];
+
+// ---------- the rocket's flight, in mark units ----------
+// up off the pad, over to the right, down behind the planet, out at the ring's thin end, then along the ring
+const PAD = [B.PC[0], B.PC[1] - B.PR];
+const ASCENT = F.curve([PAD[0], PAD[1] - 8], [PAD[0], PAD[1] - 260], [800, -160], [760, 140], 40)
+  .concat(F.curve([760, 140], [730, 420], [330, 470], [156, 266], 40).slice(1));
+const ascLen = ASCENT.slice(1).reduce((s, p, i) => s + Math.hypot(p[0] - ASCENT[i][0], p[1] - ASCENT[i][1]), 0);
+const TOTAL = ascLen + B.RING_LEN;
+// distance flown: slow off the pad, fast round the back, a long settle into the logo
+const flown = (t) => { const p = tween(t, T.lift, T.park, ease.linear); return TOTAL * p * p * (3 - 2 * p); };
+const behind = (d) => d < ascLen - 40 && (() => { const [x, y] = F.pointAt(ASCENT, d / ascLen); return Math.hypot(x - B.PC[0], y - B.PC[1]) < B.PR + 30 && y > 120; })();
+
+// rocket scale on screen (px per mark unit of the rocket picture): readable on the pad, the logo's own size at the end
+const rocketK = (t) => lerp(0.8, LK, tween(t, T.lift + 0.2, T.park, ease.arriveLong));
+
+function drawRocketFlight(ctx, t, c, layer) {
+  if (t < T.lift) return;
+  const d = flown(t);
+  if (d >= ascLen) return; // on the ring: mark() draws it
+  const isBehind = behind(d);
+  if ((layer === 'back') !== isBehind) return;
+  const p = d / ascLen, [u, v] = F.pointAt(ASCENT, p), [u2, v2] = F.pointAt(ASCENT, Math.min(1, p + 0.01)), [u0, v0] = F.pointAt(ASCENT, Math.max(0, p - 0.01));
+  const [x, y] = toScreen(c, u, v), ang = Math.atan2((v2 - v0), (u2 - u0));
+  flame(ctx, x - Math.cos(ang) * 4, y - Math.sin(ang) * 4, ang, rocketK(t), flameLen(t) * rocketK(t), t);
+  B.rocket(ctx, x, y, ang, rocketK(t));
+}
+// the climb leaves a thin cream vapour line that thins out behind the rocket
+function vapour(ctx, t, c) {
+  if (t < T.lift + 0.05) return;
+  const d = Math.min(flown(t), ascLen), p = d / ascLen; if (p <= 0.01) return;
+  const pts = ASCENT.map(([u, v]) => toScreen(c, u, v));
+  const gone = tween(t, T.lift + 0.5, T.park + 0.3, ease.inOutSoft);
+  F.drawOn(ctx, pts, p, { width: 3, color: C.cream, alpha: 0.55 * (1 - gone), from: Math.min(p, gone * 1.1) });
+}
+
+// ---------- night ----------
+const STARS = (() => { const r = F.rng(7); return Array.from({ length: 90 }, () => ({ x: r.range(-0.6, 0.6), y: r.range(-0.9, 0.2), s: r.range(1, 2.4), a: r.range(0.18, 0.55), tw: r.range(0, 6) })); })();
+function stars(ctx, t, c, alpha = 1) {
+  // far away: they move at a third of the camera's scale change
+  const k = Math.pow(c.s / LEVELS[0].r * B.PR, 0.33);
+  ctx.save(); ctx.fillStyle = C.cream;
+  for (const s of STARS) {
+    const x = 960 + s.x * 2200 * k, y = 540 + s.y * 1400 * k;
+    if (x < -10 || x > W + 10 || y < -10 || y > H + 10) continue;
+    ctx.globalAlpha = alpha * s.a * (0.8 + 0.2 * Math.sin(t * 1.1 + s.tw));
+    ctx.beginPath(); ctx.arc(x, y, s.s, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.restore();
+}
+// the engine: a flat flame from the rocket's tail. ang = the way the nose points; len in px.
+function flame(ctx, x, y, ang, k, len, t) {
+  if (len <= 1) return;
+  const fl = len * (1 + 0.12 * Math.sin(t * 61) + 0.07 * Math.sin(t * 37 + 1));
+  const w = 34 * k;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang + Math.PI); // +x now points out of the tail
+  const drop = (L, wd, col) => { ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(0, -wd / 2); ctx.bezierCurveTo(L * 0.35, -wd * 0.62, L * 0.8, -wd * 0.12, L, 0); ctx.bezierCurveTo(L * 0.8, wd * 0.12, L * 0.35, wd * 0.62, 0, wd / 2); ctx.closePath(); ctx.fill(); };
+  drop(fl, w, C.red); drop(fl * 0.62, w * 0.5, C.cream);
+  ctx.restore();
+}
+// flame length through the count: none, a pilot light on ignition, growing through the build, long at liftoff
+const flameLen = (t) => 26 * tween(t, T.ignite, T.ignite + 0.4, ease.arrive) + 50 * tween(t, T.ignite + 0.4, T.lift, ease.inOutSoft) + 90 * tween(t, T.lift - 0.05, T.lift + 0.35, ease.arrive) - 166 * tween(t, T.lift + 0.5, T.lift + 1.1, ease.inOutSoft);
+
+function numerals(ctx, t) {
+  T.counts.forEach((c0, i) => {
+    const out = i < 4 ? T.counts[i + 1] - 0.18 : T.we - 0.1;
+    const pin = tween(t, c0 - (i === 0 ? 1.2 : 0.12), c0 + 0.38, ease.expoOut), pout = tween(t, out, out + 0.28, ease.leave);
+    if (pin <= 0 || pout >= 1) return;
+    const c = countCam(Math.min(t, T.lift)), base = c.cy - B.PR * c.s - 300 * 0.8 - 40; // just above the rocket's nose
+    const y = base + 40 * (1 - pin) - 60 * pout, sc = 1 + 0.14 * (1 - pin) + 0.08 * pout;
+    // each number arrives out of a blur and leaves into one
+    F.layer(ctx, { blur: 26 * (1 - pin) + 22 * pout, alpha: pin * (1 - pout) }, (g) => {
+      g.save(); g.translate(960, y - 140); g.scale(sc, sc); g.translate(-960, -(y - 140));
+      text(g, NUM[i], 960, y, { size: NUMFONT.size, family: NUMFONT.family, weight: NUMFONT.weight, color: C.cream, align: 'center', track: 0 });
+      g.restore();
+    });
+  });
+}
+function hud(ctx, t) {
+  const a = tween(t, 0, 0.3) * (1 - tween(t, T.we, T.we + 0.5, ease.leave));
+  if (a <= 0) return;
+  kicker(ctx, 'Planet Normal', M, 112, { color: C.cream, alpha: a });
+  kicker(ctx, 'T-minus', W - M - 5 * 44 - 22, 112, { color: C.cream, alpha: a, align: 'right' });
+  for (let i = 0; i < 5; i++) {
+    const on = tween(t, T.counts[i] - 0.05, T.counts[i] + 0.1);
+    ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = F.rgba(F.mixColor('#4a5596', C.red, on));
+    ctx.fillRect(W - M - (5 - i) * 44 + 8, 101, 36, 6); ctx.restore();
+  }
+}
+
+// draw the logo state of the night world: the vector mark (while the rocket flies the ring), then the exact reverse file
+function nightLogo(ctx, t, c) {
+  const d = flown(t);
+  const ring = clamp((d - ascLen) / B.RING_LEN);
+  const swap = tween(t, T.park - 0.02, T.park + 0.08);
+  if (swap < 1) B.mark(ctx, c.cx, c.cy, c.s, { planetColor: C.cream, bg: C.navy, ring, rocketOn: ring > 0, planet: 1 });
+  if (swap > 0) markPart(ctx, 'stackedRev', swap);
+}
+// the stacked logo file in parts: the mark (rows 0..960 of the file), "Planet" and "Normal" (each rises into place)
+function markPart(ctx, im, alpha = 1) {
+  const pic = F.picture(im);
+  ctx.save(); ctx.globalAlpha *= alpha; ctx.drawImage(pic, 0, 0, 1600, 960, LOGO_X, LOGO_Y, 1600 * PIX, 960 * PIX); ctx.restore();
+}
+const WORDS = [[1000, 1330, T.word], [1330, 1644, T.word + 0.1]];
+function words(ctx, t, im) {
+  const pic = F.picture(im);
+  for (const [y0, y1, t0] of WORDS) {
+    const p = tween(t, t0, t0 + 0.6, ease.expoOut); if (p <= 0) continue;
+    const top = LOGO_Y + y0 * PIX, h = (y1 - y0) * PIX;
+    // each line rises a little out of a blur
+    F.layer(ctx, { blur: 18 * (1 - p), alpha: p }, (g) => g.drawImage(pic, 0, y0, 1600, y1 - y0, LOGO_X, top + 34 * (1 - p), 1600 * PIX, h));
+  }
+}
+
+// the night: ink at the top, brand navy at the horizon, and a soft light rising off the planet's edge
+function sky(ctx, t, c) {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, C.ink); g.addColorStop(0.62, C.navy); g.addColorStop(1, '#1c2b80');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  const [px, py] = toScreen(c, PAD[0], PAD[1]);
+  // a pulse of light on every hit
+  const pulse = Math.max(0, ...[...T.hits, T.ignite].map((h) => tween(t, h - 0.03, h + 0.05) * (1 - tween(t, h + 0.05, h + 0.9, ease.arrive))));
+  const lift = t < T.lift ? 1 : 1 - tween(t, T.lift, T.park, ease.inOutSoft);
+  F.haze(ctx, px, py + 60, 900, C.cream, (0.07 + 0.06 * pulse) * lift);
+  // the engine lights the ground
+  const eng = tween(t, T.ignite, T.lift, ease.inOutSoft) * (1 - tween(t, T.lift + 0.2, T.lift + 0.9));
+  F.haze(ctx, px, py, 320, C.red, 0.35 * eng); F.haze(ctx, px, py, 140, C.cream, 0.25 * eng);
+}
+// the planet is a sphere while it is a horizon: lit from the upper left, a soft shade towards its edge.
+// The shading fades to flat during the flight, because the planet becomes the (flat) logo.
+function shade(ctx, c, a) {
+  if (a <= 0.01) return;
+  const r = B.PR * c.s, g = ctx.createRadialGradient(c.cx - r * 0.35, c.cy - r * 0.45, r * 0.1, c.cx, c.cy, r);
+  g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(0.75, 'rgba(21,34,107,0)'); g.addColorStop(1, `rgba(21,34,107,${0.16 * a})`);
+  ctx.save(); ctx.beginPath(); ctx.arc(c.cx, c.cy, r, 0, Math.PI * 2); ctx.clip(); ctx.fillStyle = g; ctx.fillRect(c.cx - r, c.cy - r, 2 * r, 2 * r); ctx.restore();
+  // a thin atmosphere just outside the edge
+  ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.strokeStyle = `rgba(120,140,230,${0.18 * a})`;
+  for (let i = 1; i <= 4; i++) { ctx.lineWidth = 6 * i; ctx.globalAlpha = 0.35 / i; ctx.beginPath(); ctx.arc(c.cx, c.cy, r + 3 * i, 0, Math.PI * 2); ctx.stroke(); }
+  ctx.restore();
+}
+// the night world: everything before the swap
+function night(ctx, t) {
+  const c = cam(t);
+  sky(ctx, t, c);
+  stars(ctx, t, c, 1);
+  hud(ctx, t);
+  numerals(ctx, t);
+  drawRocketFlight(ctx, t, c, 'back');
+  // the planet: during the count it is a horizon; the rocket stands on its top
+  if (t < T.lift) {
+    ctx.fillStyle = C.cream; ctx.beginPath(); ctx.arc(c.cx, c.cy, B.PR * c.s, 0, Math.PI * 2); ctx.fill();
+    shade(ctx, c, 1);
+    const shake = 2.2 * tween(t, T.ignite + 0.6, T.lift) * Math.sin(t * 97);
+    const [px, py] = toScreen(c, PAD[0], PAD[1]);
+    const k = rocketK(t), tail = py - 8;
+    flame(ctx, px + shake, tail + 6 * k, -Math.PI / 2, k, flameLen(t) * k, t);
+    B.rocket(ctx, px + shake, tail, -Math.PI / 2, k);
+  } else {
+    nightLogo(ctx, t, c);
+    shade(ctx, c, 1 - tween(t, T.lift, T.park - 0.4, ease.inOutSoft));
+    vapour(ctx, t, c);
+    drawRocketFlight(ctx, t, c, 'front');
+  }
+  F.dither(ctx, 2, Math.round(t * 60));
+}
+
+// ---------- day: the logo in full colour on paper ----------
+const STRAP_WORDS = B.STRAP.split(' ');
+function day(ctx, t) {
+  ctx.fillStyle = C.cream; ctx.fillRect(0, 0, W, H);
+  // nothing stands still: a slow push from the swap to the end
+  const push = 1 + 0.025 * tween(t, T.swap, T.end, ease.inOutSoft);
+  ctx.save(); ctx.translate(960, 440); ctx.scale(push, push); ctx.translate(-960, -440);
+  markPart(ctx, 'stacked'); words(ctx, t, 'stacked');
+  // the strapline arrives word by word, each fading up from a pale tint to brand red
+  ctx.save(); ctx.font = F.font(44, 600, 'Newsreader Display');
+  const sp = ctx.measureText(' ').width, ws = STRAP_WORDS.map((w) => ctx.measureText(w).width), total = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1);
+  ctx.restore();
+  let x = 960 - total / 2;
+  STRAP_WORDS.forEach((w, i) => {
+    const p = tween(t, T.strap + i * 0.085, T.strap + i * 0.085 + 0.45, ease.arrive);
+    if (p > 0) text(ctx, w, x, 736 + 10 * (1 - p), { size: 44, serif: true, weight: 600, color: F.rgba(F.mixColor('#e9b8b6', C.red, p)), alpha: Math.min(1, p * 2) });
+    x += ws[i] + sp;
+  });
+  ctx.restore();
+  // the brand's navy wave band rises on the bar and carries the sponsor
+  const bp = tween(t, T.band, T.band + 0.9, ease.arriveLong);
+  if (bp > 0) {
+    B.band(ctx, lerp(H + 40, BAND_Y, bp), { amp: 18, phase: 0.8 + 0.35 * (t - T.band) });
+    const sa = tween(t, T.sponsor, T.sponsor + 0.6, ease.expoOut);
+    B.sponsor(ctx, 960, 994 + 18 * (1 - sa), { size: 30, logoH: 60, align: 'center', alpha: sa });
+  }
+}
+
+// the turn, about 1.2 s: the planet glows until the whole frame is a cream wash; on the brightest frame night is
+// swapped for paper, and the full-colour logo comes back sharp out of the wash
+function scene(ctx, t) {
+  if (t < T.swap) {
+    const g = tween(t, T.park + 0.05, T.swap, ease.leave);
+    F.layer(ctx, { blur: 34 * g * g }, (c) => night(c, t));
+    if (g > 0) {
+      const c = cam(t);
+      F.haze(ctx, c.cx, c.cy, B.PR * c.s * (1.4 + 4 * g), C.cream, 0.9 * g);
+      ctx.fillStyle = F.rgba(C.cream, g ** 2.2); ctx.fillRect(0, 0, W, H);
+    }
+  } else {
+    const r = 1 - tween(t, T.swap, T.swap + 0.7, ease.arrive);
+    const sc = 1 + 0.05 * r;
+    F.layer(ctx, { blur: 30 * r }, (c) => { c.save(); c.translate(960, 470); c.scale(sc, sc); c.translate(-960, -470); day(c, t); c.restore(); });
+    if (r > 0) { ctx.fillStyle = F.rgba(C.cream, r ** 1.6); ctx.fillRect(0, 0, W, H); }
+  }
+}
+
+const film = F.defineFilm({
+  title: 'Planet Normal intro', duration: T.end, fps: 60, width: W, height: H, seed: 5,
+  images: B.IMAGES, fonts: B.FONTS,
+  chapters: [['Five', 0, T.counts[1]], ['Four', T.counts[1], T.counts[2]], ['Three', T.counts[2], T.counts[3]], ['Two', T.counts[3], T.counts[4]], ['One', T.counts[4], T.ignite], ['Engine', T.ignite, T.lift], ['Liftoff', T.lift, T.park], ['Glow', T.park, T.swap], ['Name', T.swap, T.band], ['Hold', T.band, T.end]],
+  music: { path: 'music/intro.wav', gain: 1 },
+  sound: { gain: 1 },
+  cues: [],
+  peaks: [...T.hits.map((h) => ({ from: h, to: h + 0.9, samples: 8 })), ...T.counts.map((c) => ({ from: c - 0.2, to: c + 0.4, samples: 8 })), { from: T.lift, to: T.park, samples: 24 }, { from: T.swap - 0.4, to: T.swap + 0.7, samples: 10 }],
+  scenes: [{ id: 'intro', from: 0, to: T.end, draw: scene }],
+});
+export default film;

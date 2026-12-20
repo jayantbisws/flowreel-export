@@ -1,0 +1,273 @@
+{
+ "file": "/home/jb/Desktop/CodeClaude/planet-normal/podcast-source/2026_1217_1228.WAV",
+ "start": 2520,
+ "len": 120,
+ "model": "Xenova/whisper-base",
+ "segs": [
+  {
+   "from": 2520,
+   "to": 2523.6,
+   "text": "Maybe the BBC will survive or maybe it won't."
+  },
+  {
+   "from": 2523.6,
+   "to": 2526.2,
+   "text": "But we know what is going to survive Alison."
+  },
+  {
+   "from": 2526.2,
+   "to": 2527.2,
+   "text": "Planet normal."
+  },
+  {
+   "from": 2531.2,
+   "to": 2532.2,
+   "text": "Right."
+  },
+  {
+   "from": 2532.2,
+   "to": 2533,
+   "text": "Right."
+  },
+  {
+   "from": 2533,
+   "to": 2534,
+   "text": "Sorry, I just shut you up."
+  },
+  {
+   "from": 2534,
+   "to": 2536.2,
+   "text": "We're out of length."
+  },
+  {
+   "from": 2536.2,
+   "to": 2537.2,
+   "text": "Sorry, I just shut you up."
+  },
+  {
+   "from": 2537.2,
+   "to": 2538.2,
+   "text": "But we're OK."
+  },
+  {
+   "from": 2538.2,
+   "to": 2539.2,
+   "text": "No, we didn't shut you up."
+  },
+  {
+   "from": 2539.2,
+   "to": 2539.7,
+   "text": "Right."
+  },
+  {
+   "from": 2539.7,
+   "to": 2540.8,
+   "text": "No, just check the sound."
+  },
+  {
+   "from": 2540.8,
+   "to": 2543.2,
+   "text": "Are we picking up any of this outside sound?"
+  },
+  {
+   "from": 2543.2,
+   "to": 2544.2,
+   "text": "No, we're not."
+  },
+  {
+   "from": 2544.2,
+   "to": 2544.7,
+   "text": "OK."
+  },
+  {
+   "from": 2544.7,
+   "to": 2547,
+   "text": "Do you want to, Alison's going to come round and be with me?"
+  },
+  {
+   "from": 2547,
+   "to": 2551,
+   "text": "Can we give her the other chair?"
+  },
+  {
+   "from": 2551,
+   "to": 2554,
+   "text": "And Sharon is going to go where Alison is?"
+  },
+  {
+   "from": 2554,
+   "to": 2557,
+   "text": "Yeah, happy Dolly?"
+  },
+  {
+   "from": 2557,
+   "to": 2562,
+   "text": "Do you want Sharon's mic to stay where it is?"
+  },
+  {
+   "from": 2562,
+   "to": 2564,
+   "text": "I'd introduce this new bike for Allison."
+  },
+  {
+   "from": 2564,
+   "to": 2567,
+   "text": "Yeah, and what we're going to do is, we bring, hang on, let's do the pulls. you want Sharon's mic to stay where it is and I introduce this new bike for Allison."
+  },
+  {
+   "from": 2567,
+   "to": 2575,
+   "text": "Yeah, and what we're going to do is, we're going to bring, let's do the new one."
+  },
+  {
+   "from": 2575,
+   "to": 2576,
+   "text": "It's a new one."
+  },
+  {
+   "from": 2576,
+   "to": 2577,
+   "text": "It's a new one."
+  },
+  {
+   "from": 2577,
+   "to": 2578,
+   "text": "Yeah, it's a new one."
+  },
+  {
+   "from": 2578,
+   "to": 2579,
+   "text": "It's a new one."
+  },
+  {
+   "from": 2579,
+   "to": 2580,
+   "text": "It's a new one."
+  },
+  {
+   "from": 2580,
+   "to": 2581,
+   "text": "It's a new one."
+  },
+  {
+   "from": 2581,
+   "to": 2582,
+   "text": "It's a new one."
+  },
+  {
+   "from": 2582,
+   "to": 2583,
+   "text": "It's a new one."
+  },
+  {
+   "from": 2583,
+   "to": 2584,
+   "text": "It's a new one."
+  },
+  {
+   "from": 2584,
+   "to": 2586,
+   "text": "It's a new one. It's a new one. It's a new one. It's a new one. It's a lot of stuff we're talking about. I know, I know."
+  },
+  {
+   "from": 2586,
+   "to": 2587,
+   "text": "I don't even know."
+  },
+  {
+   "from": 2587,
+   "to": 2589,
+   "text": "Do you agree that thing with the BBC?"
+  },
+  {
+   "from": 2589,
+   "to": 2590,
+   "text": "The BBC we grew up with."
+  },
+  {
+   "from": 2590,
+   "to": 2591,
+   "text": "It's not the same thing."
+  },
+  {
+   "from": 2591,
+   "to": 2593,
+   "text": "I've been working with the BBC for 30 years."
+  },
+  {
+   "from": 2593,
+   "to": 2594,
+   "text": "It's in the sports department."
+  },
+  {
+   "from": 2594,
+   "to": 2595,
+   "text": "It's not what it was."
+  },
+  {
+   "from": 2595,
+   "to": 2596,
+   "text": "No. It's just awful."
+  },
+  {
+   "from": 2596,
+   "to": 2597,
+   "text": "I mean, it really is."
+  },
+  {
+   "from": 2597,
+   "to": 2598,
+   "text": "It's just awful."
+  },
+  {
+   "from": 2598,
+   "to": 2600,
+   "text": "They've lost so many good people."
+  },
+  {
+   "from": 2600,
+   "to": 2601,
+   "text": "But, if you only come around."
+  },
+  {
+   "from": 2601,
+   "to": 2603,
+   "text": "You got to be quite near me."
+  },
+  {
+   "from": 2603,
+   "to": 2604,
+   "text": "It's okay."
+  },
+  {
+   "from": 2604,
+   "to": 2606.48,
+   "text": "Sorry, Sharon"
+  },
+  {
+   "from": 2616.08,
+   "to": 2619.52,
+   "text": "What's gonna happen we've only got one camera on us all right? Okay?"
+  },
+  {
+   "from": 2620.4,
+   "to": 2630.76,
+   "text": "Another one's arriving so usually in this will have a wide and then we'll have a single on you as well so we won't have to sit so closely together"
+  },
+  {
+   "from": 2630.76,
+   "to": 2636.1,
+   "text": "I'm contained by this chair"
+  },
+  {
+   "from": 2636.1,
+   "to": 2638.8,
+   "text": "just one second I just want to"
+  },
+  {
+   "from": 2638.8,
+   "to": 2641.8,
+   "text": "just a quick"
+  }
+ ]
+}

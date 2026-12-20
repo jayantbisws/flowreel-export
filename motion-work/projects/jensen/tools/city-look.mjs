@@ -1,0 +1,9 @@
+import { looker } from '../film/time-machine/worlds/look.mjs'; import { CITY, LAYOUT } from '../film/time-machine/worlds/city.js';
+const S = '/tmp/claude-1000/s/761618492738/scratchpad/', L = await looker(CITY, Number(process.argv[2] || 0.5), async (G) => { const N = 121 * 141, cells = G.storage(N * 16), boxes = G.storage(N * 8 * 32), s = await G.shader(LAYOUT, 'main', 'layout'); return { binds: { 2: cells, 3: boxes }, run: (e, ub) => s(e, ub, { 1: cells, 2: boxes }, 16, 18) }; }), spp = Number(process.argv[3] || 32), n = (v) => { const l = Math.hypot(...v); return v.map((a) => a / l); };
+const grade = { 40: [1.15, 0.3, 1.1, 0.05], 41: [0.0, 0.012, 0.016, 0.35], 42: [0.02, 0.008, -0.012, 0.10] }, only = process.argv[4] || '1234';
+const sun = [...n([0.085, 0.27, 0.95]), 12];
+if (only.includes('1')) await L({ guide: 1, 0: sun, 1: [-150, 175, -330, 1.25], 2: [10, 20, 60, 380], 3: [-150, 175, -330, 0], 4: [10, 20, 60, 13], 5: [2000, 0, 60, 0.28], 6: [0, 0, 0, 1], 7: [0, 0.0013, -60, 1], ...grade }, S + 'c1.png', { t: 3, spp });
+if (only.includes('2')) await L({ guide: 1, 0: sun, 1: [4.6, 2.6, -9.0, 0.95], 2: [2.0, 1.5, 12, 9], 3: [4.6, 2.6, -9.0, 0.02], 4: [2.0, 1.5, 12, 13], 5: [2000, 0, 60, 0.28], 6: [0.8, 1, 1, 1], 7: [0, 0.0013, 0, 1], ...grade }, S + 'c2.png', { t: 3, spp });
+if (only.includes('3')) await L({ guide: 1, 0: sun, 1: [-70, 120, -230, 1.2], 2: [10, 10, 40, 260], 3: [-70, 120, -230, 0], 4: [10, 10, 40, 13], 5: [150, 0, 60, 0.28], 6: [0, 0, 0, 1], 7: [1, 0.0013, -60, 1], ...grade }, S + 'c3.png', { t: 3, spp });
+if (only.includes('4')) await L({ guide: 1, 0: sun, 1: [7.2, 1.3, 6.5, 1.1], 2: [2.0, 0.8, 0, 8], 3: [7.2, 1.3, 6.5, 0.015], 4: [2.0, 0.8, 0, 13], 5: [2000, 0, 60, 0.28], 6: [0, 0, 1, 1], 7: [0, 0.0013, 0, 1], ...grade }, S + 'c4.png', { t: 3, spp });
+process.exit(0);

@@ -1,0 +1,102 @@
+{
+ "note": "Lines from the episode recording 2026_1217_1228.WAV (times in seconds of that file). Order: 5 Liam, 4 Allison, 3 guest, 2 Liam, 1 Allison.",
+ "count": "music/count5.wav",
+ "theme": "/mnt/utm/PLANET NORMAL INTRO BASIC.mp3",
+ "bed": [
+  30,
+  46
+ ],
+ "bedGain": 8,
+ "voiceLufs": -18,
+ "gapIn": 0.15,
+ "gapOut": 0.2,
+ "cuts": [
+  {
+   "at": 2.0,
+   "who": "Liam Halligan",
+   "src": "../../podcast-source/2026_1217_1228.WAV",
+   "from": 447.95,
+   "to": 450.4,
+   "post": 0.05,
+   "text": "Now Andy Burnham's got a 10-year plan.",
+   "trim": -0.3
+  },
+  {
+   "at": 4.0,
+   "who": "Liam Halligan",
+   "src": "../../podcast-source/2026_1217_1228.WAV",
+   "from": 1022.72,
+   "to": 1025.42,
+   "pre": 0.02,
+   "post": 0.04,
+   "text": "He made Zelensky look like a Moss Bros customer."
+  },
+  {
+   "at": 5.9,
+   "who": "Sharron Davies",
+   "src": "../../podcast-source/2026_1217_1228.WAV",
+   "from": 3412.14,
+   "to": 3415.08,
+   "post": 0.04,
+   "text": "They just threw women's sport under the woke bus.",
+   "role": "Baroness Davies of Devonport"
+  },
+  {
+   "at": 7.85,
+   "who": "Allison Pearson",
+   "src": "../../podcast-source/2026_1217_1228.WAV",
+   "from": 907.93,
+   "to": 912.28,
+   "post": 0.04,
+   "text": "I would say that to call it shallow would be insulting to puddles.",
+   "trim": -1
+  },
+  {
+   "at": 8.6,
+   "who": "Liam Halligan",
+   "src": "../../podcast-source/2026_1217_1228.WAV",
+   "from": 1174.72,
+   "to": 1178.26,
+   "post": 0.03,
+   "text": "I was gonna say you can't say that. But you can, because we're independent."
+  }
+ ],
+ "tail": {
+  "from": 21.966,
+  "fadeAt": 30,
+  "end": 40
+ },
+ "chain": "highpass=f=80,dynaudnorm=f=100:g=5:p=0.9:m=8,acompressor=threshold=-24dB:ratio=3:attack=5:release=150",
+ "countGain": [
+  {
+   "at": 0.15,
+   "len": 0.95,
+   "db": -3
+  },
+  {
+   "at": 2.1,
+   "len": 0.95,
+   "db": 2.5
+  },
+  {
+   "at": 4.1,
+   "len": 0.95,
+   "db": 11.5
+  },
+  {
+   "at": 6.0,
+   "len": 0.95,
+   "db": 10.5
+  },
+  {
+   "at": 7.95,
+   "len": 0.6,
+   "db": 1
+  },
+  {
+   "at": 10.21,
+   "len": 1.0,
+   "db": 3
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+  "format": "flowreel-brief/1",
+  "made": "2026-12-17T20:00:22.141Z",
+  "ready": true,
+  "raw": [
+    "I want you to make a film for claude duet using /flowreel \nUse all motion principles, and produce a ~40 sec film, no VO, Music (downloaded you know my preference) \n\nHeavy motion work, impeccable Ui and design work,",
+    "(earlier film, standing music taste) again I have a preference for high paced classical music",
+    "(earlier film) Violins, Dramatic pianos, Violins, Violas, Chello",
+    "(earlier film) Music to be downloaded, I would again want pianos, violins, and a good tension map.",
+    "(earlier film) Make sure all the UI you make looks realistic, and scaled properly, I don't want small details missed, for example, scaled up text inside a window, ot thich cursor or whatever",
+    "(mid-brief) Use everything you learnt from the elevenlabs videos, lighting, texture, motion, every single thinggggg.",
+    "(mid-brief) I imagine it as a lot of things are happening. There's a lot of mess, a lot of tasks, a lot of notifications, toggles, and so yeah, that's how I imagine it. And then Claude comes in, it organizes it, stuff like that. That's how I imagine it. The rest of it, I'll leave it up to you."
+  ],
+  "facts": {
+    "name": "Claude Duet",
+    "url": "https://claude.com/product/claude-duet",
+    "does": "A proactive AI agent for work: it comes to you first, sends a morning brief, picks up tasks before you ask, keeps working on its own cloud computer while you are away, and tells you when something needs a decision.",
+    "colours": {
+      "orange": "#D97757",
+      "ink": "#141413",
+      "paper": "#FAFAF8",
+      "bubble": "#EDEDEB",
+      "link blue": "#2E5AA8",
+      "hero lavender": "#CBC9DC",
+      "deck violet": "#6A4C9C",
+      "deck rose": "#C4677F"
+    },
+    "fonts": [
+      "Claude site and wordmark: Anthropic serif (wordmark drawn as path)",
+      "App UI: Anthropic Sans",
+      "Film type: Helvetica -60 (standing rule)"
+    ],
+    "words": [
+      "Make room for your best work",
+      "Claude Duet comes to you first and picks up tasks before you ask",
+      "Work has a new rhythm",
+      "Start each day a step ahead",
+      "Keep work moving while you're away",
+      "Know what needs you, and when",
+      "Turn ideas into a first draft",
+      "Stay in charge of what goes out",
+      "Approve before important actions",
+      "Let Claude handle the clicking",
+      "Morning brief",
+      "Tasks",
+      "Chat",
+      "Make",
+      "Needs input",
+      "Ready for review",
+      "Working",
+      "Channels"
+    ],
+    "numbers": [
+      "Included with Pro, Max, Ultra and Team plans",
+      "More than 150 countries",
+      "15,000+ tools (connectors)",
+      "Runs on Claude Opus 5.5 by default",
+      "iOS, Android, Mac, web (claude.ai/duet)"
+    ],
+    "not_claimed": [
+      "Not available in the EEA, UK or Switzerland yet",
+      "Does not act on everything without asking: it checks before sensitive messages and payments, except scheduled tasks",
+      "No named Approve/Reject buttons on the site: the in-app buttons seen are Start and Hide",
+      "No time-saving numbers or productivity percentages"
+    ]
+  },
+  "answers": {
+    "length": {
+      "value": "40",
+      "says": "40",
+      "source": "user",
+      "note": "wrote: ~40 sec film"
+    },
+    "voice": {
+      "value": "none",
+      "says": "No voice",
+      "source": "user"
+    },
+    "music": {
+      "value": "find",
+      "says": "Find one",
+      "source": "user",
+      "note": "downloaded; fast classical, violins, violas, cello, dramatic piano, good tension map"
+    },
+    "type": {
+      "value": "site",
+      "says": "The website's typeface",
+      "source": "user",
+      "note": "the user chose the website's typeface for this film over the standing Helvetica rule; still never italic"
+    },
+    "pace": {
+      "value": "driving",
+      "says": "Driving",
+      "source": "user",
+      "note": "heavy motion"
+    },
+    "style": {
+      "value": "none",
+      "says": "Flowreel's own",
+      "source": "user"
+    },
+    "goal": {
+      "value": "brand",
+      "says": "Leave a feeling",
+      "source": "user"
+    },
+    "audience": {
+      "value": "founders and creatives",
+      "says": "founders and creatives",
+      "source": "user",
+      "note": "typed in their own words"
+    },
+    "place": {
+      "value": [
+        "reels"
+      ],
+      "says": "Reels, TikTok, Shorts",
+      "source": "user"
+    },
+    "after": {
+      "value": "try",
+      "says": "Try or download it",
+      "source": "user"
+    },
+    "idea": {
+      "value": "Work has a new rhythm: a duet. You lead, Claude plays the other part. Two lines, one piece.",
+      "says": "Work has a new rhythm: a duet. You lead, Claude plays the other part. Two lines, one piece.",
+      "source": "user"
+    },
+    "proof": {
+      "value": "demo",
+      "says": "Invented example content",
+      "source": "user"
+    },
+    "words": {
+      "value": "write",
+      "says": "Write them for me",
+      "source": "user"
+    },
+    "carrier": {
+      "value": "Two lines: an ink line (you) and an orange line (Claude) play like two instruments, apart, then braided into the Duet icon",
+      "says": "Two lines: an ink line (you) and an orange line (Claude) play like two instruments, apart, then braided into the Duet icon",
+      "source": "user"
+    },
+    "shape": {
+      "value": "stops",
+      "says": "The wrong way stops",
+      "source": "user"
+    },
+    "opening": {
+      "value": "statement",
+      "says": "A short statement",
+      "source": "user"
+    },
+    "ending": {
+      "value": "button",
+      "says": "Logo, line and button",
+      "source": "user"
+    },
+    "world": {
+      "value": "dark",
+      "says": "Dark, one bright moment",
+      "source": "user"
+    },
+    "palette": {
+      "value": "site",
+      "says": "The website's colours",
+      "source": "user"
+    },
+    "surface": {
+      "value": [
+        "cloud",
+        "glass",
+        "flat"
+      ],
+      "says": "Soft clouded colour, Glass, Flat colour shapes",
+      "source": "user"
+    },
+    "camera": {
+      "value": "ride",
+      "says": "Rides along",
+      "source": "user"
+    },
+    "peak": {
+      "value": "The handoff: your ink line frays at the old tempo, Claude's orange line joins, the two lock into one rhythm, and the world flips dark to light",
+      "says": "The handoff: your ink line frays at the old tempo, Claude's orange line joins, the two lock into one rhythm, and the world flips dark to light",
+      "source": "user"
+    },
+    "typemove": {
+      "value": "calm",
+      "says": "Quietly",
+      "source": "user"
+    },
+    "references": {
+      "value": "yes",
+      "says": "Yes, I will send links",
+      "source": "user",
+      "note": "wrote mid-brief: use everything you learnt from the ElevenLabs videos"
+    },
+    "take": {
+      "value": [
+        "transitions",
+        "light",
+        "rhythm",
+        "sound"
+      ],
+      "says": "How scenes change, Light and texture, Rhythm and speed, Sound",
+      "source": "user",
+      "note": "wrote: lighting, texture, motion, every single thing"
+    },
+    "avoid": {
+      "value": [
+        "hype",
+        "neon",
+        "stock"
+      ],
+      "says": "Big promises, Neon and heavy glow, Stock photos",
+      "source": "user"
+    },
+    "private": {
+      "value": [
+        "people"
+      ],
+      "says": "Real people",
+      "source": "user",
+      "note": "also ticked 'nothing special': read as no real people, nothing else"
+    },
+    "language": {
+      "value": "English",
+      "says": "English",
+      "source": "user"
+    },
+    "mood": {
+      "value": "build",
+      "says": "Tension, then release",
+      "source": "user"
+    },
+    "effects": {
+      "value": "rich",
+      "says": "Every move has a sound",
+      "source": "user"
+    },
+    "logo": {
+      "value": "site",
+      "says": "From the website",
+      "source": "user"
+    },
+    "screens": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "photos": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "frame": {
+      "value": "1080x1920",
+      "says": "Tall 9:16",
+      "source": "delegated"
+    },
+    "fps": {
+      "value": "30",
+      "says": "30",
+      "source": "delegated"
+    },
+    "review": {
+      "value": "all",
+      "says": "At every step",
+      "source": "delegated"
+    }
+  },
+  "materials": [
+    {
+      "kind": "logo",
+      "path": "site/duet-wordmark.svg",
+      "rights": "Anthropic's own logo, from claude.com"
+    },
+    {
+      "kind": "screen",
+      "path": "site/phone-0.png",
+      "rights": "Anthropic product image from claude.com, reference for redrawing"
+    },
+    {
+      "kind": "screen",
+      "path": "site/r1a-hero-plate.png",
+      "rights": "Anthropic product image from claude.com, reference for redrawing"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.instagram.com/p/DejowyNsdMh/",
+      "take": "price film: one carrier for 16 s through four scenes, problem turns into the brand before 43%, dark-to-light flip on the brightest frame, calm base with short bursts, words one at a time pale to dark",
+      "avoid": "tiny footnotes and labels, landing the same number three times, a frozen 3.5 s end card"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dejo3WCs3rn/",
+      "take": "one-minute film: two hidden cuts, no overshoot, pops from 60%, empty-reshape-refill, colour cools, everything hangs from a line with running dots, two of everything, green bloom as chapter mark, glass rim light, chromatic fringe on fast dark shapes, blurred cloud orb planets, hairline orbits, whooshes peaking just after the move",
+      "avoid": "tiny labels, a long calm stretch with hardly any change"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dejo2d9MgDk/",
+      "take": "third ElevenLabs reel analysed earlier (energy and sound measured)",
+      "avoid": ""
+    }
+  ],
+  "accepted": [
+    "long-driving"
+  ],
+  "agreed": "2026-12-17T20:10:02.099Z"
+}

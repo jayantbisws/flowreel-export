@@ -1,0 +1,10 @@
+{
+  "idea": "The rocket flies its lap, draws the planet's ring, and Planet Normal lands: the same short sting every week.",
+  "mode": "light", "bpm": 133.35, "peaks": [0.4, 3.55], "hold": 1.6,
+  "scenes": [
+    { "name": "Light", "from": 0, "to": 1.0, "says": [], "sees": "Paper. A cream planet glows red on the first hit, then turns navy.", "camera": "Locked, a slow settle.", "becomes": { "object": "the planet", "into": "the runway for the rocket", "move": "a lap starts from behind it" } },
+    { "name": "Ring", "from": 1.0, "to": 2.05, "says": [], "sees": "The rocket swoops round the planet; its trail becomes the ring.", "camera": "Locked.", "becomes": { "object": "the finished ring", "into": "the logo mark", "move": "the camera pulls back as the rocket parks" } },
+    { "name": "Name", "from": 2.05, "to": 3.45, "says": [], "sees": "'Planet' then 'Normal' rise out of their clip boxes under the mark.", "camera": "Pulls back, then lifts slightly.", "becomes": { "object": "the space under the name", "into": "the strapline line", "move": "rise" } },
+    { "name": "Strapline + sponsor", "from": 3.45, "to": 6.7, "says": ["News and Views from beyond the bubble", "Sponsored by The Critic"], "sees": "Strapline rises on the phrase, the sponsor rises on the next hit. Logo holds, a 2.5% push.", "camera": "Very slow push." }
+  ]
+}

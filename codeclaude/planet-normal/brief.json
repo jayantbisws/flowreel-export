@@ -1,0 +1,276 @@
+{
+  "format": "flowreel-brief/1",
+  "made": "2026-12-17T14:32:47.081Z",
+  "ready": false,
+  "raw": [
+    "Intro (5–8s): A fixed, reusable sting: the theme tune plus an animated Planet Normal logo. The same every week, with no episode clips.\n* Outro (8–12s): The same tune resolving to an end card with the Substack and YouTube details, leaving space for the subscribe button.\n* Branding: Built from the new brand pack, with a tune that matches the launch video's tone. Clean and minimal.\n* Delivery: Separate intro and outro files plus the project file, 16:9, with music stems.",
+    "Keep the critic logo as well.",
+    "Yes, build on it (the existing outro animation PlanetNormal_Outro_16x9 / planet-normal-outro-raea).",
+    "*Planet Normal branding* Colours - Red #D11F2E, Navy #15226B, Cream #F7F1E6, Dark ink #0D1433. Headline font - Newsreader Display ExtraBold (strapline in SemiBold). Other text - Instrument Sans SemiBold / Regular. Strapline - News and Views from beyond the bubble. All logos + The Critic logo (PNG). Substack - https://www.planetnormal.co.uk",
+    "The final render as always happens in my mac",
+    "Transcribe the audio. ... the audio has a countdown and ready for liftoff or something like that. So the countdown will be an intro, and the only music part will be an outro. ... right now it looks very boring. I want you to look through entire flow reels skill and build me a well designed intro and outro.",
+    "terrible again, use brand guidelines, and /flowreel and build it from scratch - nothing based off of what we have produced so far"
+  ],
+  "facts": {
+    "name": "Planet Normal",
+    "url": "https://www.planetnormal.co.uk",
+    "does": "A weekly news and views podcast with Allison Pearson and Liam Halligan, sponsored by The Critic; these are its reusable intro and outro stings.",
+    "colours": {
+      "Planet Red": "#D11F2E",
+      "Normal Navy": "#15226B",
+      "Paper Cream": "#F7F1E6",
+      "Night Ink": "#0D1433"
+    },
+    "fonts": {
+      "headline": "Newsreader Display ExtraBold",
+      "strapline": "Newsreader Display SemiBold",
+      "other": "Instrument Sans SemiBold / Regular"
+    },
+    "words": [
+      "News and Views from beyond the bubble",
+      "Subscribe at PlanetNormal.co.uk",
+      "Sponsored by The Critic"
+    ],
+    "lines": [
+      "News and Views from beyond the bubble",
+      "Sponsored by The Critic",
+      "planetnormal.co.uk"
+    ],
+    "not_claimed": [
+      "no episode clips",
+      "no hosts' photos in the stings"
+    ],
+    "two_films": "Intro 5–8 s and outro 8–12 s, made as two separate films from one project",
+    "youtube": "@PlanetNormal (placeholder until the client confirms)",
+    "voice": "The theme opens with a spoken countdown: Five, Four, Three, Two, One, We have liftoff (1.9 to 17.5 s of the file); music only after 17.5 s",
+    "look": "Flat brand colour only, as in the brand guidelines: no glow, haze or grain. Rebuilt from scratch in planet-normal/v3."
+  },
+  "answers": {
+    "style": {
+      "value": "none",
+      "says": "Flowreel's own",
+      "source": "user",
+      "note": "build on the existing one-shot logo animation"
+    },
+    "goal": {
+      "value": "brand",
+      "says": "Leave a feeling",
+      "source": "user",
+      "note": "a fixed sting, the same every week"
+    },
+    "place": {
+      "value": [
+        "YouTube and Substack episodes"
+      ],
+      "says": "YouTube and Substack episodes",
+      "source": "user"
+    },
+    "after": {
+      "value": "Subscribe on Substack and YouTube",
+      "says": "Subscribe on Substack and YouTube",
+      "source": "user"
+    },
+    "words": {
+      "value": "few",
+      "says": "Almost no words",
+      "source": "user"
+    },
+    "language": {
+      "value": "English",
+      "says": "English",
+      "source": "user"
+    },
+    "carrier": {
+      "value": "The rocket that draws the planet's ring, as in the existing outro",
+      "says": "The rocket that draws the planet's ring, as in the existing outro",
+      "source": "delegated"
+    },
+    "ending": {
+      "value": "button",
+      "says": "Logo, line and button",
+      "source": "user",
+      "note": "outro: end card with Substack and YouTube, space for the subscribe button"
+    },
+    "world": {
+      "value": "light",
+      "says": "Light, like paper",
+      "source": "user",
+      "note": "cream paper, as the existing outro"
+    },
+    "palette": {
+      "value": "guide",
+      "says": "My brand guide",
+      "source": "user"
+    },
+    "type": {
+      "value": "own",
+      "says": "I will send a font file",
+      "source": "user",
+      "note": "Newsreader Display + Instrument Sans, both free"
+    },
+    "music": {
+      "value": "mine",
+      "says": "I have a track",
+      "source": "user"
+    },
+    "voice": {
+      "value": "none",
+      "says": "No voice",
+      "source": "user"
+    },
+    "logo": {
+      "value": "file",
+      "says": "I will send it",
+      "source": "user"
+    },
+    "screens": {
+      "value": "none",
+      "says": "Not shown",
+      "source": "user"
+    },
+    "photos": {
+      "value": "none",
+      "says": "No photos",
+      "source": "user"
+    },
+    "proof": {
+      "value": "none",
+      "says": "No facts or numbers",
+      "source": "user"
+    },
+    "frame": {
+      "value": "1920x1080",
+      "says": "Wide 16:9",
+      "source": "user"
+    },
+    "length": {
+      "value": "11-19",
+      "says": "11-19",
+      "source": "user",
+      "note": "intro = the full spoken countdown (18.9 s), outro = music only (11.6 s)"
+    },
+    "avoid": {
+      "value": [
+        "busy"
+      ],
+      "says": "Constant movement",
+      "source": "user",
+      "note": "clean and minimal"
+    },
+    "pace": {
+      "value": "calm",
+      "says": "Calm",
+      "source": "user"
+    },
+    "fps": {
+      "value": "60",
+      "says": "60",
+      "source": "user"
+    },
+    "review": {
+      "value": "board",
+      "says": "At the storyboard",
+      "source": "user",
+      "note": "storyboard first, then render on the Mac"
+    },
+    "audience": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "idea": {
+      "value": "Every week the rocket draws its ring around the planet and Planet Normal lands; at the end it shows where to follow.",
+      "says": "Every week the rocket draws its ring around the planet and Planet Normal lands; at the end it shows where to follow.",
+      "source": "delegated"
+    },
+    "shape": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "opening": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "surface": {
+      "value": [
+        "decide"
+      ],
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "camera": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "peak": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "typemove": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "references": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "private": {
+      "value": [
+        "decide"
+      ],
+      "says": "You decide",
+      "source": "delegated"
+    },
+    "mood": {
+      "value": "decide",
+      "says": "You decide",
+      "source": "delegated",
+      "note": "the client's own tune"
+    },
+    "effects": {
+      "value": "key",
+      "says": "Only the big moments",
+      "source": "delegated",
+      "note": "the tune carries it; a few soft accents at most"
+    }
+  },
+  "materials": [
+    {
+      "kind": "music",
+      "path": "/mnt/utm/PLANET NORMAL INTRO BASIC.mp3",
+      "rights": "supplied by the client as the show's theme"
+    },
+    {
+      "kind": "logo",
+      "path": "assets/logos/PN_Logo_Stacked_Full-Colour.png"
+    },
+    {
+      "kind": "font",
+      "path": "assets/fonts/Newsreader-Display-ExtraBold.ttf",
+      "rights": "SIL Open Font Licence"
+    },
+    {
+      "kind": "font",
+      "path": "assets/fonts/InstrumentSans-SemiBold.ttf",
+      "rights": "SIL Open Font Licence"
+    },
+    {
+      "kind": "colours",
+      "path": "/mnt/utm/PN_Brand-Guidelines.pdf"
+    },
+    {
+      "kind": "footage",
+      "path": "/mnt/utm/PlanetNormal_Outro_16x9.mp4",
+      "rights": "our own earlier outro, the base to build on"
+    }
+  ],
+  "references": [],
+  "accepted": [],
+  "agreed": "2026-12-17T15:24:49.582Z"
+}

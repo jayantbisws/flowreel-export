@@ -1,0 +1,23 @@
+// The two demo posts in light mode: paper, Rosaville plum and its tints. Glass objects are recoloured by brightness.
+import { writeFileSync } from 'node:fs'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url'; import { join } from 'node:path';
+const here = fileURLToPath(new URL('.', import.meta.url)), { createCanvas, loadImage, GlobalFonts } = createRequire(join(here, '../../../flowreel/package.json'))('@napi-rs/canvas');
+for (const w of [400, 500, 600]) GlobalFonts.registerFromPath(join(here, `../reel/rosaville/fonts/montserrat-latin-${w}-normal.woff2`), `Mont ${w}`);
+const W = 1080, H = 1350, M = 112, INK = '#14081e', PLUM = '#961e68', hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const RAMP = [[0, '#3d0a2a'], [0.16, '#6b1449'], [0.36, '#961e68'], [0.56, '#c77dab'], [0.74, '#ecd0e0'], [0.9, '#ffffff'], [1, '#ffffff']].map(([o, h]) => [o, hex(h)]);
+const text = (c, s, x, y, size, { w = 500, color = INK, align = 'left' } = {}) => { c.font = `${size}px "Mont ${w}"`; c.letterSpacing = `${(-0.058 * size * (w === 400 ? 0.45 : 1)).toFixed(1)}px`; c.fillStyle = color; c.textAlign = align; c.fillText(s, x, y); return c.measureText(s).width; };
+const rr = (c, x, y, w, h, r) => { c.beginPath(); c.roundRect(x, y, w, h, r); };
+function logo(c, x, y, center) { c.font = '50px "Mont 600"'; c.letterSpacing = '-2.9px'; const X = center ? x - (c.measureText('pocado').width + 62) / 2 : x; c.fillStyle = PLUM; c.beginPath(); c.moveTo(X, y - 20); c.lineTo(X + 46, y - 20); c.lineTo(X + 46, y); c.arc(X + 23, y, 23, 0, Math.PI); c.closePath(); c.fill(); c.beginPath(); c.arc(X + 23, y - 28, 12.5, Math.PI, 0); c.fill(); text(c, 'pocado', X + 60, y + 15, 50, { w: 600, color: PLUM }); }
+async function object(name, gamma) {
+  const im = await loadImage(join(here, `../posts/objects/${name}.png`)), k = createCanvas(im.width, im.height), o = k.getContext('2d'); o.drawImage(im, 0, 0); const D = o.getImageData(0, 0, im.width, im.height), d = D.data; let x0 = 1e9, x1 = 0, y0 = 1e9, y1 = 0;
+  for (let i = 0; i < d.length; i += 4) { if (d[i + 3] > 20) { const x = (i / 4) % im.width, y = Math.floor(i / 4 / im.width); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    const v = Math.min(1, (Math.max(d[i], d[i + 1], d[i + 2]) * 0.6 + (d[i] + d[i + 1] + d[i + 2]) / 3 * 0.4) / 255) ** gamma; let j = 1; while (j < RAMP.length - 1 && RAMP[j][0] < v) j++; const [a, A] = RAMP[j - 1], [b, B] = RAMP[j], f = Math.max(0, Math.min(1, (v - a) / (b - a))); for (let m = 0; m < 3; m++) d[i + m] = A[m] + (B[m] - A[m]) * f; }
+  o.putImageData(D, 0, 0); const t = createCanvas(x1 - x0 + 4, y1 - y0 + 4); t.getContext('2d').drawImage(k, 2 - x0, 2 - y0); return t;
+}
+async function post(file, stops, draw, [name, cx, cy, h, rot = 0]) {
+  const cv = createCanvas(W, H), c = cv.getContext('2d'), g = c.createLinearGradient(0, 0, 0, H); stops.forEach(([o, v]) => g.addColorStop(o, v)); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const l = c.createRadialGradient(cx, cy, 0, cx, cy, 620); l.addColorStop(0, 'rgba(255,255,255,0.85)'); l.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = l; c.fillRect(0, 0, W, H);
+  draw(c); const o = await object(name, 0.82), w = o.width * h / o.height; c.save(); c.translate(cx, cy); c.rotate(rot); c.imageSmoothingQuality = 'high'; c.shadowColor = 'rgba(125,24,87,0.35)'; c.shadowBlur = 70; c.shadowOffsetY = 34; c.drawImage(o, -w / 2, -h / 2, w, h); c.restore();
+  const out = createCanvas(720, 900), q = out.getContext('2d'); q.imageSmoothingQuality = 'high'; q.drawImage(cv, 0, 0, 720, 900); writeFileSync(join(here, `rosaville3/assets/${file}.jpg`), out.toBuffer('image/jpeg', 94));
+}
+await post('question', [[0, '#fffafb'], [0.45, '#f6ebf1'], [0.75, '#ead2df'], [1, '#d9a7c6']], (c) => { logo(c, W / 2, 186, true); text(c, 'Where does your', W / 2, 358, 97, { align: 'center' }); text(c, 'money actually go?', W / 2, 455, 97, { align: 'center', color: PLUM }); ['Write down every purchase for seven days.', 'Then look again.'].forEach((s, i) => text(c, s, W / 2, 532 + i * 44, 37, { w: 400, align: 'center', color: '#4d4456' })); }, ['lens', 560, 1010, 700, 0.04]);
+await post('thousand', [[0, '#f6ebf1'], [0.4, '#f1dfe9'], [0.72, '#d9a7c6'], [1, '#c77dab']], (c) => { logo(c, M, 160); rr(c, W - M - 218, 120, 218, 64, 32); c.fillStyle = INK; c.fill(); text(c, 'Get the app', W - M - 109, 162, 29, { w: 600, color: '#fff', align: 'center' }); text(c, 'How do you save', M - 4, 338, 106); text(c, 'your first $1,000?', M - 4, 444, 106, { color: PLUM }); text(c, 'Three steps, twenty seconds.', M, 508, 37, { w: 400, color: '#4d4456' }); }, ['pig', 540, 985, 760]);

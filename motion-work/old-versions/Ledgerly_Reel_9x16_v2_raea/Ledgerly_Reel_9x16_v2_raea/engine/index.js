@@ -1,0 +1,5 @@
+// flowreel: everything a film file needs, from one import.
+export * from './core.js';
+export * from './draw.js';
+export { setCanvasFactory, setRenderScale, renderScale, scratch } from './env.js';
+export * from './optics.js';

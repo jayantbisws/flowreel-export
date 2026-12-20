@@ -1,0 +1,9 @@
+// One sheet: twelve frames of the light version in film order, and the plum ramp.
+import { createRequire } from 'node:module'; import { readdirSync, writeFileSync } from 'node:fs';
+const { createCanvas, loadImage, GlobalFonts } = createRequire('/home/jb/motion-work/flowreel/package.json')('@napi-rs/canvas'); GlobalFonts.registerFromPath('/home/jb/motion-work/projects/rosaville/reel2/rosaville2/fonts/NimbusSans-Bold.otf', 'HB');
+const D = '/home/jb/motion-work/cook/stills/light/c/', files = readdirSync(D).sort(), fw = 450, fh = 800, g = 28, m = 70, cols = 6, W = m * 2 + cols * fw + (cols - 1) * g, top = 170, sw = top + 2 * fh + g + 64, H = sw + 170 + m, cv = createCanvas(W, H), c = cv.getContext('2d'), rr = (x, y, w, h, r) => { c.beginPath(); c.roundRect(x, y, w, h, r); };
+c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, H); c.imageSmoothingQuality = 'high'; const t = (s, x, y, z, col = '#14081e', k = -0.045) => { c.font = `${z}px HB`; c.letterSpacing = `${z * k}px`; c.fillStyle = col; c.fillText(s, x, y); };
+t('Rosaville launch film, light mode', m - 3, 118, 68);
+for (const [i, f] of files.entries()) { const x = m + (i % cols) * (fw + g), y = top + Math.floor(i / cols) * (fh + g), im = await loadImage(D + f); c.save(); rr(x, y, fw, fh, 18); c.clip(); c.drawImage(im, x, y, fw, fh); c.restore(); rr(x + 0.5, y + 0.5, fw - 1, fh - 1, 18); c.strokeStyle = 'rgba(20,8,30,0.12)'; c.lineWidth = 1.5; c.stroke(); }
+const R = ['#fffafb', '#f6ebf1', '#f1dfe9', '#ead2df', '#d9a7c6', '#c77dab', '#ae4d89', '#961e68', '#7d1857', '#4d0f37', '#14081e'], w = (W - 2 * m - 10 * 12) / 11; R.forEach((h, i) => { const x = m + i * (w + 12); rr(x, sw, w, 120, 14); c.fillStyle = h; c.fill(); c.strokeStyle = 'rgba(20,8,30,0.12)'; c.stroke(); t(h.toUpperCase(), x + 2, sw + 160, 30, '#4d4456', -0.02); });
+writeFileSync('/home/jb/motion-work/cook/out/board/Rosaville_Light_Mode.png', cv.toBuffer('image/png'));

@@ -1,0 +1,133 @@
+{
+ "file": "/home/jb/Desktop/CodeClaude/planet-normal/podcast-source/2026_1217_1350.WAV",
+ "start": 600,
+ "len": 120,
+ "model": "Xenova/whisper-base",
+ "segs": [
+  {
+   "from": 600,
+   "to": 605.28,
+   "text": "face who doesn't want that. It'll make you feel sane and your weekly planet normal"
+  },
+  {
+   "from": 605.28,
+   "to": 611.4,
+   "text": "podcast. Your support does mean a great deal to us. It makes a difference to our ability"
+  },
+  {
+   "from": 611.4,
+   "to": 617.32,
+   "text": "to keep flying. You can see we need to buy some more fishing line because the planet normal"
+  },
+  {
+   "from": 617.32,
+   "to": 622.88,
+   "text": "rocket has come down but there you have it. Your support really makes us feel less alone."
+  },
+  {
+   "from": 622.88,
+   "to": 629,
+   "text": "We hope that our podcast in some small way helps you to feel less alone."
+  },
+  {
+   "from": 629,
+   "to": 632,
+   "text": "A huge amount of hard work has inevitably gone into this launch."
+  },
+  {
+   "from": 632,
+   "to": 635,
+   "text": "So thanks to our fantastic producer, Cass Ho,"
+  },
+  {
+   "from": 635,
+   "to": 638,
+   "text": "who's doing her best to explain things to Alison Lim,"
+  },
+  {
+   "from": 638,
+   "to": 641,
+   "text": "of course, requires no explanation because he knows everything."
+  },
+  {
+   "from": 641,
+   "to": 643,
+   "text": "This is just abuse."
+  },
+  {
+   "from": 643,
+   "to": 649.2,
+   "text": "And to Natalie Elliott and Jake Pugh who are making sure"
+  },
+  {
+   "from": 649.2,
+   "to": 653.56,
+   "text": "Planet Normal reaches as many of you as is possible. Right, we got to get to the end of"
+  },
+  {
+   "from": 653.56,
+   "to": 657.68,
+   "text": "this episode because my arms getting really tired holding the rocket up. That's it from"
+  },
+  {
+   "from": 657.68,
+   "to": 662.76,
+   "text": "Planet Normal. Our newly relaunched podcast, we remain your Lord Copilot's of course"
+  },
+  {
+   "from": 662.76,
+   "to": 668.7,
+   "text": "you do and always orthogonal to the Orthodoxy. thanks particularly to our friends at the critic magazine for"
+  },
+  {
+   "from": 668.7,
+   "to": 673,
+   "text": "sponsoring planet normal we're very grateful to them and as ever until next"
+  },
+  {
+   "from": 673,
+   "to": 678.24,
+   "text": "week it's goodbye from me and it's goodbye from him"
+  },
+  {
+   "from": 680.24,
+   "to": 684,
+   "text": "I told you we shouldn't have it"
+  },
+  {
+   "from": 684,
+   "to": 685.68,
+   "text": "It needs a refit."
+  },
+  {
+   "from": 685.68,
+   "to": 689.16,
+   "text": "Can't get the stuff."
+  },
+  {
+   "from": 689.16,
+   "to": 690.16,
+   "text": "Look at this."
+  },
+  {
+   "from": 690.16,
+   "to": 691.16,
+   "text": "I love that."
+  },
+  {
+   "from": 691.16,
+   "to": 693.96,
+   "text": "The rocket fell down on cue."
+  },
+  {
+   "from": 693.96,
+   "to": 694.96,
+   "text": "They'll say we staged it."
+  },
+  {
+   "from": 694.96,
+   "to": 695.96,
+   "text": "They'll say we staged it."
+  }
+ ]
+}

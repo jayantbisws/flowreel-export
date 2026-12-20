@@ -1,0 +1,89 @@
+{
+  "format": "flowreel-questions/1",
+  "about": "Every preference that shapes the film. 'open' means: write the options yourself from the raw input and the product's site. 'when' limits a question to certain earlier answers. 'needs_site' lists options that are left out when there is no website. 'strict' values are read by the film checks, so free text must be translated into them.",
+  "rounds": [
+    { "name": "Purpose", "questions": [
+      { "id": "goal", "header": "Goal", "question": "What should this film achieve?", "why": "Decides what the last three seconds ask for.", "options": [
+        ["launch", "Announce something new", "People learn that it exists and what it is"], ["explain", "Show what it does", "One job is seen happening from start to end"], ["brand", "Leave a feeling", "People remember the name and the mood more than the facts"], ["action", "Get sign-ups or sales", "Everything leads to one button"] ] },
+      { "id": "audience", "header": "Audience", "question": "Who should feel that this film is about them?", "why": "The first scene shows their day, not the product.", "open": "Two to four groups named in the input or on the site, each with the moment they would recognise." },
+      { "id": "place", "header": "Where", "question": "Where will it play?", "why": "Sets the frame, the safe margins and whether it must work without sound.", "multi": true, "options": [
+        ["reels", "Reels, TikTok, Shorts", "Full phone screen, buttons cover the bottom and the right side"], ["feed", "LinkedIn, X or Instagram feed", "Small, and often without sound"], ["site", "Website", "Often loops without sound"], ["event", "Event or presentation", "Large screen, seen from far away"] ] },
+      { "id": "after", "needs_site": ["visit"], "header": "Afterwards", "question": "What should a viewer do when it ends?", "why": "Becomes the one line and the button on the last screen.", "options": [
+        ["visit", "Visit the website", "The address is on the last screen"], ["try", "Try or download it", "One button with a clear verb"], ["contact", "Get in touch", "Book a call or write to you"], ["remember", "Just remember the name", "Logo and one line, no button"] ] }
+    ] },
+    { "name": "Message", "questions": [
+      { "id": "idea", "header": "One idea", "question": "Which single thing must a viewer understand?", "why": "A film that says one thing is remembered. A list of features is not.", "open": "Three different sentences in the form: the viewer sees X become Y and understands Z. Put the strongest first." },
+      { "id": "proof", "needs_site": ["site"], "header": "Facts", "question": "Which facts and numbers may the film show?", "why": "Claims on screen must be true and yours to make.", "options": [
+        ["site", "Only what the website says", "Nothing new is claimed"], ["mine", "Numbers I will give you", "You confirm they are correct"], ["demo", "Invented example content", "A believable demo screen, and I tell you which parts are invented"], ["none", "No facts or numbers", "Only pictures and simple sentences"] ] },
+      { "id": "words", "header": "Words", "question": "How should the words on screen be made?", "why": "Six words at a time is the most people read while things move.", "options": [
+        ["write", "Write them for me", "You see every line before it is animated"], ["exact", "Use my exact words", "I only cut them into short lines"], ["few", "Almost no words", "The picture tells it, with the name at the end"] ] },
+      { "id": "language", "header": "Language", "question": "Which language is on screen?", "why": "Changes line lengths and the typeface.", "open": "The language the user writes in or the site uses first, then at least one other that fits the audience." }
+    ] },
+    { "name": "Story", "questions": [
+      { "id": "carrier", "header": "Main object", "question": "Which object should the viewer follow through the whole film?", "why": "It changes shape at every scene change and becomes the logo, so nothing feels like a cut.", "open": "Three objects from the product's own world that could end as its logo, plus 'You decide'." },
+      { "id": "shape", "header": "Story shape", "question": "How should the story run?", "why": "Gives the film a turn in the middle.", "options": [
+        ["many-one", "Many, then the one", "Lots of effort, one success, the reason for it"], ["stops", "The wrong way stops", "A habit speeds up until it breaks, and the product is the quiet after"], ["apart", "Taken apart, put back", "The thing opens into its parts and the parts build the next one"], ["decide", "You decide", "I show you three concepts"] ] },
+      { "id": "opening", "header": "First second", "question": "What should be on screen in the first second?", "why": "It is also the thumbnail, and decides whether people stay.", "options": [
+        ["statement", "A short statement", "Three to five words and the main object"], ["question", "A question", "One your audience asks itself"], ["motion", "The object already moving", "Little or no text"], ["decide", "You decide", "Picked together with the concept"] ] },
+      { "id": "ending", "header": "Last second", "question": "What stays on the last screen?", "why": "It is held almost still for over a second.", "options": [
+        ["logo", "Logo only", "The calmest ending"], ["line", "Logo and one line", "The promise in a few words"], ["button", "Logo, line and button", "Also says what to do next"], ["decide", "You decide", "Follows from the goal"] ] }
+    ] },
+    { "name": "Look", "questions": [
+      { "id": "world", "header": "World", "question": "Which world should it live in?", "why": "Light, shadows and how type is coloured all follow from this.", "strict": true, "options": [
+        ["dark", "Dark, one bright moment", "Deep stage with soft light, and one colourful world in the middle"], ["light", "Light, like paper", "Lots of air, black type, colour only where something happens"], ["colour", "Full brand colour", "Deep colour surfaces with white type throughout"], ["decide", "You decide", "Whatever suits your site best"] ] },
+      { "id": "palette", "needs_site": ["site"], "header": "Colours", "question": "Which colours should it use?", "why": "Two or three colours with a job each look more expensive than many.", "options": [
+        ["site", "The website's colours", "I read them from the live page"], ["guide", "My brand guide", "You send the file or the colour codes"], ["new", "Something new", "I propose a small palette with the concepts"], ["decide", "You decide", "Based on the site, tuned for video"] ] },
+      { "id": "surface", "header": "Materials", "question": "Which materials do you like?", "why": "Two materials used well beat five.", "multi": true, "options": [
+        ["glass", "Glass", "Blurs and bends what is behind it, best on dark"], ["flat", "Flat colour shapes", "Blocks, quarter circles, thin lines"], ["cloud", "Soft clouded colour", "Drifting gradients, planets, light that moves"], ["paper", "Clean cards on paper", "White cards, hairlines, soft shadows"] ] },
+      { "id": "type", "needs_site": ["site"], "header": "Typeface", "question": "Which typeface should it speak in?", "why": "Type carries half the film.", "options": [
+        ["site", "The website's typeface", "If its licence allows, otherwise the closest free one"], ["neutral", "Neutral and bold", "In the style of Helvetica"], ["own", "I will send a font file", "You have the right to use it in video"], ["decide", "You decide", "I show it in the concepts"] ] }
+    ] },
+    { "name": "Motion", "questions": [
+      { "id": "pace", "header": "Pace", "question": "How should it feel to watch?", "why": "The finished video is measured against this.", "strict": true, "options": [
+        ["calm", "Calm", "Much stillness, a few large moves, long soft stops"], ["balanced", "Balanced", "Something always drifts, with two to four strong moments"], ["driving", "Driving", "Fast and on the beat, with short rests so it does not tire"] ] },
+      { "id": "camera", "header": "Camera", "question": "How should the camera behave?", "why": "It is what makes scenes feel like one take.", "options": [
+        ["ride", "Rides along", "Follows the main object from scene to scene"], ["still", "Stays calm", "The objects change, the frame hardly moves"], ["whip", "Dives and whips", "Fast jumps into the next scene"], ["decide", "You decide", "Follows from pace and story"] ] },
+      { "id": "peak", "header": "Big moment", "question": "Which moment should hit hardest?", "why": "Music, sound and speed are all aimed at it.", "open": "Two or three moments of the chosen story, plus 'You decide'. If the story is still open, use what every story has: the problem at its worst, the turn, the product doing its job, the logo landing." },
+      { "id": "typemove", "header": "Words move", "question": "How should words arrive?", "why": "One way per meaning, never at random.", "options": [
+        ["calm", "Quietly", "They rise or darken in place"], ["weight", "With weight", "They drop and land on the beat"], ["typed", "Typed", "Letter by letter, as in the product"], ["decide", "You decide", "Chosen by what each line means"] ] }
+    ] },
+    { "name": "Taste", "questions": [
+      { "id": "references", "header": "Examples", "question": "Do you have films you love that I should learn from?", "why": "I study how they move, light and sound. I never copy a scene.", "options": [
+        ["yes", "Yes, I will send links", "Say what you love in each"], ["own", "My earlier films", "Continue that style"], ["none", "No, surprise me", "I work from your other answers"] ] },
+      { "id": "take", "header": "What to take", "question": "What do you love most in those films?", "why": "The same film can be loved for its rhythm or for its light.", "multi": true, "when": { "references": ["yes", "own"] }, "options": [
+        ["transitions", "How scenes change", "One thing turning into the next"], ["light", "Light and texture", "Colour, depth, grain"], ["rhythm", "Rhythm and speed", "When it rests and when it hits"], ["sound", "Sound", "Effects, music, silence"] ] },
+      { "id": "avoid", "header": "Never", "question": "What do you never want to see?", "why": "Knowing this early saves a round.", "multi": true, "options": [
+        ["stock", "Stock photos", "Generic people and offices"], ["neon", "Neon and heavy glow", "Purple and blue light everywhere"], ["hype", "Big promises", "Words like revolutionary or ten times"], ["busy", "Constant movement", "No rest for the eye"] ] },
+      { "id": "private", "header": "Keep out", "question": "What must not appear, for legal or private reasons?", "why": "Real names and faces need permission.", "multi": true, "options": [
+        ["people", "Real people", "Faces, names, quotes"], ["customers", "Customer names or logos", "Also in demo screens"], ["prices", "Prices", "They change, the film stays"], ["nothing", "Nothing special", "No extra limits"] ] }
+    ] },
+    { "name": "Sound", "questions": [
+      { "id": "music", "header": "Music", "question": "Where should the music come from?", "why": "Scene changes are placed on its bars, so it is chosen before anything is drawn.", "options": [
+        ["mine", "I have a track", "You send the file and have the licence"], ["find", "Find one", "I suggest free tracks and write down the licence"], ["made", "Simple tone bed", "Made by the engine, no licence needed"], ["none", "No music", "Only sound effects"] ] },
+      { "id": "mood", "header": "Music mood", "question": "How should the music feel?", "why": "Decides where the silence goes.", "when": { "music": ["mine", "find", "made", "decide"] }, "options": [
+        ["warm", "Warm and calm", "A pad, hardly any beat"], ["build", "Tension, then release", "Grows into the big moment"], ["groove", "Light groove", "A beat that carries the cuts"], ["decide", "You decide", "Follows from pace"] ] },
+      { "id": "effects", "header": "Effects", "question": "How much sound design do you want?", "why": "Small sounds make drawn things feel real.", "options": [
+        ["rich", "Every move has a sound", "Whooshes, clicks, soft bells, quieter than the music"], ["key", "Only the big moments", "Three to six sounds"], ["none", "None", "Music only"] ] },
+      { "id": "voice", "header": "Voice", "question": "Will there be a spoken voice?", "why": "The film leaves time and quiet for it. The voice itself is added after the render.", "options": [
+        ["none", "No voice", "Words on screen carry it"], ["later", "I add my own later", "I leave pauses and write down their times"] ] }
+    ] },
+    { "name": "Material", "questions": [
+      { "id": "logo", "needs_site": ["site"], "header": "Logo", "question": "Where do I get the logo?", "why": "It is redrawn as a clean shape, because it is built from moving parts.", "options": [
+        ["site", "From the website", "I redraw it and show you"], ["file", "I will send it", "SVG or PDF is best"], ["word", "There is no logo", "The name in the chosen typeface"] ] },
+      { "id": "screens", "header": "Product", "question": "How should the product itself be shown?", "why": "Raw screenshots look blurry and crowded in video.", "options": [
+        ["redraw", "Redraw the real interface", "Simplified, with the true layout and words"], ["imagined", "One simple imagined screen", "It does a single job, clearly"], ["shots", "My screenshots", "You send them in high resolution"], ["none", "Not shown", "Only its effect"] ] },
+      { "id": "photos", "header": "Photos", "question": "Should it contain photos or posts?", "why": "Every picture needs a licence or a permission.", "options": [
+        ["none", "No photos", "Everything is drawn"], ["mine", "Mine", "You send them and have the rights"], ["made", "Designed examples", "Posts for an invented brand"] ] }
+    ] },
+    { "name": "Delivery", "questions": [
+      { "id": "length", "header": "Length", "question": "How long should it be?", "why": "Shorter is watched to the end more often.", "strict": true, "options": [
+        ["10-15", "10 to 15 seconds", "One idea, three or four scenes"], ["15-25", "15 to 25 seconds", "The best range for one story"], ["25-35", "25 to 35 seconds", "Room for a second thought"], ["45-60", "45 to 60 seconds", "Needs more drawing and several chapters"] ] },
+      { "id": "frame", "header": "Format", "question": "Which shape is the main version?", "why": "The layout is built for one shape. Others are made afterwards, not cropped.", "strict": true, "options": [
+        ["1080x1920", "Tall 9:16", "Reels and Stories. Everything here is tuned for it"], ["1080x1350", "Feed 4:5", "Taller than square in the feed"], ["1080x1080", "Square 1:1", "Works anywhere"], ["1920x1080", "Wide 16:9", "Website, YouTube, events"] ] },
+      { "id": "fps", "header": "Smoothness", "question": "How many frames a second?", "why": "60 looks smoother and takes about twice as long to render.", "strict": true, "options": [
+        ["30", "30", "The film look, with motion blur"], ["60", "60", "Very smooth, good for fast motion"] ] },
+      { "id": "review", "header": "Reviews", "question": "When do you want to look and decide?", "why": "Early looks are cheap, late changes are not.", "options": [
+        ["all", "At every step", "Concepts, moving storyboard, finished film"], ["board", "At the storyboard", "I choose the concept"], ["end", "Only at the end", "Fastest, with the most risk"] ] }
+    ] }
+  ]
+}

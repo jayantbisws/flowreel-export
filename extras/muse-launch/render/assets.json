@@ -1,0 +1,16 @@
+{
+  "about": "Files the film needs that are NOT kept in this repository. fetch-assets.mjs downloads each one from its original source and checks its SHA-256. 'dest' is relative to the project folder.",
+  "assets": [
+    {
+      "name": "music",
+      "title": "Piano And Strings, by AtlasAudio",
+      "page": "https://pixabay.com/music/modern-classical-piano-and-strings-625724/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/10/23/audio_638a664a8e.mp3?filename=atlasaudio-piano-and-strings-625724.mp3",
+      "filename": "atlasaudio-piano-and-strings-625724.mp3",
+      "sha256": "4417c593967622309e092366a7bf2c1ea0c8005af2e85ac79df2f407da6d7fe2",
+      "dest": "downloads/music/piano_and_strings_atlas.mp3",
+      "licence": "Pixabay Content License (https://pixabay.com/service/license-summary/). Free to use inside the film, also commercially, no credit required. It may not be shared as a standalone file, so it is not in this repository: it is downloaded from Pixabay on the computer that renders the film."
+    }
+  ],
+  "then": "films/muse/audio/build-audio.mjs"
+}

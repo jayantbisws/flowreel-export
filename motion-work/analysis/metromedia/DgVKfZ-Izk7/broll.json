@@ -1,0 +1,8051 @@
+{
+ "file": "DgVKfZ-Izk7.mp4",
+ "width": 1916,
+ "height": 1078,
+ "fps": 25,
+ "seconds": 84.96,
+ "summary": {
+  "shots": 113,
+  "medianShot": 0.64,
+  "blackAndWhite": 11,
+  "letterbox": 16,
+  "pillarbox": 10,
+  "soft": 11,
+  "heldStill": 2,
+  "moveOnStill": 0,
+  "live": 98,
+  "grainy": 0,
+  "vignette": 47,
+  "flat": 38,
+  "noise": {
+   "median": 0.07,
+   "p90": 0.26
+  },
+  "sharpLines": {
+   "median": 1078
+  },
+  "blackPoint": 3,
+  "whitePoint": 167,
+  "sat": 0.15,
+  "warm": 4.7,
+  "shadowTint": 2.1,
+  "highlightTint": 4.5,
+  "vignetteMedian": 26
+ },
+ "shots": [
+  {
+   "n": 1,
+   "from": 0,
+   "to": 1.12,
+   "length": 1.12,
+   "frames": 28,
+   "energy": 16.99,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 1,
+    "p5": 8,
+    "mid": 114,
+    "p95": 248,
+    "white": 250,
+    "crushed": 4.2,
+    "clipped": 1.8,
+    "sat": 0.63,
+    "chroma": 84.3,
+    "mono": false,
+    "warm": -64,
+    "cast": [
+     47,
+     128,
+     114
+    ],
+    "tone": [
+     [
+      -15.4,
+      4.3
+     ],
+     [
+      -88.5,
+      64.5
+     ],
+     [
+      0.4,
+      5.8
+     ]
+    ],
+    "sigma": 0.25,
+    "sigmaC": 0.09,
+    "sharpLines": 1078,
+    "detail": 3.22,
+    "dof": 2.1,
+    "vignette": 45,
+    "flat": 24
+   },
+   "tags": [
+    "vivid",
+    "cool",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 2,
+   "from": 1.12,
+   "to": 1.2,
+   "length": 0.08,
+   "frames": 2,
+   "energy": 0.18,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 182,
+    "p5": 185,
+    "mid": 248,
+    "p95": 250,
+    "white": 251,
+    "crushed": 0,
+    "clipped": 43.6,
+    "sat": 0.02,
+    "chroma": 3.3,
+    "mono": true,
+    "warm": 3,
+    "cast": [
+     235,
+     235,
+     232
+    ],
+    "tone": [
+     null,
+     null,
+     [
+      3,
+      1
+     ]
+    ],
+    "sigma": 0.08,
+    "sigmaC": 0.03,
+    "sharpLines": 270,
+    "detail": 0,
+    "dof": 0,
+    "vignette": 67,
+    "flat": 51
+   },
+   "tags": [
+    "black and white",
+    "soft, about 270 lines",
+    "lifted blacks",
+    "clipped whites",
+    "vignette",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 3,
+   "from": 1.2,
+   "to": 3.76,
+   "length": 2.56,
+   "frames": 64,
+   "energy": 4.77,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 19,
+    "p95": 93,
+    "white": 244,
+    "crushed": 37.9,
+    "clipped": 0.4,
+    "sat": 0.08,
+    "chroma": 9.1,
+    "mono": false,
+    "warm": -1.3,
+    "cast": [
+     29,
+     23,
+     23
+    ],
+    "tone": [
+     [
+      3.2,
+      -3.4
+     ],
+     [
+      17.1,
+      -6.9
+     ],
+     null
+    ],
+    "sigma": 0.04,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 1.48,
+    "dof": 4.4,
+    "vignette": 23,
+    "flat": 35
+   },
+   "tags": [
+    "washed out",
+    "crushed blacks",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 4,
+   "from": 3.76,
+   "to": 4.56,
+   "length": 0.8,
+   "frames": 20,
+   "energy": 8.47,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0.9709,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 13,
+    "mid": 191,
+    "p95": 191,
+    "white": 191,
+    "crushed": 3.2,
+    "clipped": 0.2,
+    "sat": 0.03,
+    "chroma": 4.6,
+    "mono": true,
+    "warm": 1.7,
+    "cast": [
+     171,
+     168,
+     170
+    ],
+    "tone": [
+     [
+      2.2,
+      -2.4
+     ],
+     [
+      7,
+      -1
+     ],
+     [
+      1,
+      -2.5
+     ]
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 1078,
+    "detail": 6.01,
+    "dof": 6.8,
+    "vignette": -105,
+    "flat": 81
+   },
+   "tags": [
+    "black and white",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 5,
+   "from": 4.56,
+   "to": 6.96,
+   "length": 2.4,
+   "frames": 60,
+   "energy": 13.2,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1.03,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 1,
+    "mid": 191,
+    "p95": 191,
+    "white": 191,
+    "crushed": 8.6,
+    "clipped": 0.1,
+    "sat": 0.03,
+    "chroma": 5.1,
+    "mono": true,
+    "warm": 0,
+    "cast": [
+     145,
+     143,
+     145
+    ],
+    "tone": [
+     [
+      0.8,
+      -2.3
+     ],
+     [
+      0.7,
+      0.6
+     ],
+     [
+      0.8,
+      -2.5
+     ]
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 1078,
+    "detail": 3.22,
+    "dof": 5.9,
+    "vignette": 0,
+    "flat": 61
+   },
+   "tags": [
+    "black and white",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 6,
+   "from": 6.96,
+   "to": 8,
+   "length": 1.04,
+   "frames": 26,
+   "energy": 1.78,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 233,
+     "bottom": 0,
+     "left": 131,
+     "right": 46,
+     "colour": "black"
+    },
+    "picture": [
+     1739,
+     845
+    ],
+    "aspect": 2.06,
+    "black": 1,
+    "p5": 1,
+    "mid": 6,
+    "p95": 81,
+    "white": 149,
+    "crushed": 47.4,
+    "clipped": 0.3,
+    "sat": 0.08,
+    "chroma": 11.5,
+    "mono": false,
+    "warm": 8.3,
+    "cast": [
+     25,
+     19,
+     17
+    ],
+    "tone": [
+     [
+      5.8,
+      -2.4
+     ],
+     [
+      55,
+      3.2
+     ],
+     null
+    ],
+    "sigma": 0.12,
+    "sigmaC": 0.07,
+    "sharpLines": 852,
+    "detail": 3.64,
+    "dof": 5.1,
+    "vignette": 58,
+    "flat": 38
+   },
+   "tags": [
+    "washed out",
+    "letterbox 2.06:1",
+    "crushed blacks",
+    "vignette",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 7,
+   "from": 8,
+   "to": 10.64,
+   "length": 2.64,
+   "frames": 66,
+   "energy": 7.27,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 3,
+    "p5": 6,
+    "mid": 41,
+    "p95": 181,
+    "white": 237,
+    "crushed": 3.6,
+    "clipped": 0,
+    "sat": 0.12,
+    "chroma": 11.9,
+    "mono": false,
+    "warm": 3,
+    "cast": [
+     63,
+     60,
+     60
+    ],
+    "tone": [
+     [
+      1.7,
+      -4.1
+     ],
+     [
+      6.2,
+      6.5
+     ],
+     [
+      9.6,
+      6.6
+     ]
+    ],
+    "sigma": 0.09,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 7.42,
+    "dof": 17.3,
+    "vignette": -22,
+    "flat": 11
+   },
+   "tags": [
+    "washed out",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 8,
+   "from": 10.64,
+   "to": 10.72,
+   "length": 0.08,
+   "frames": 2,
+   "energy": 7.34,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 39,
+    "p5": 41,
+    "mid": 66,
+    "p95": 139,
+    "white": 149,
+    "crushed": 0,
+    "clipped": 0,
+    "sat": 0.81,
+    "chroma": 144,
+    "mono": false,
+    "warm": 101,
+    "cast": [
+     157,
+     52,
+     56
+    ],
+    "tone": [
+     [
+      155.9,
+      -84.8
+     ],
+     [
+      35.4,
+      -18.6
+     ],
+     null
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.01,
+    "sharpLines": 539,
+    "detail": 0.98,
+    "dof": 3.3,
+    "vignette": 3,
+    "flat": 14
+   },
+   "tags": [
+    "vivid",
+    "about 539 lines",
+    "lifted blacks",
+    "warm",
+    "live motion"
+   ]
+  },
+  {
+   "n": 9,
+   "from": 10.72,
+   "to": 11.32,
+   "length": 0.6,
+   "frames": 15,
+   "energy": 3.39,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 258,
+     "bottom": 260,
+     "left": 411,
+     "right": 371,
+     "colour": "black"
+    },
+    "picture": [
+     1134,
+     560
+    ],
+    "aspect": 2.21,
+    "black": 0,
+    "p5": 0,
+    "mid": 27,
+    "p95": 180,
+    "white": 201,
+    "crushed": 16.4,
+    "clipped": 0,
+    "sat": 0.44,
+    "chroma": 44.4,
+    "mono": false,
+    "warm": 40.7,
+    "cast": [
+     75,
+     36,
+     36
+    ],
+    "tone": [
+     [
+      43.4,
+      -23.9
+     ],
+     [
+      2.5,
+      5.4
+     ],
+     [
+      20.3,
+      12.7
+     ]
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.01,
+    "sharpLines": 560,
+    "detail": 2.45,
+    "dof": 4.3,
+    "vignette": 38,
+    "flat": 17
+   },
+   "tags": [
+    "letterbox 2.21:1",
+    "about 560 lines",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 10,
+   "from": 11.32,
+   "to": 11.76,
+   "length": 0.44,
+   "frames": 11,
+   "energy": 10.72,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1.008,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 2,
+    "mid": 73,
+    "p95": 169,
+    "white": 210,
+    "crushed": 15.6,
+    "clipped": 0.1,
+    "sat": 0.26,
+    "chroma": 32.5,
+    "mono": false,
+    "warm": 27.3,
+    "cast": [
+     82,
+     62,
+     54
+    ],
+    "tone": [
+     [
+      15.5,
+      -5.4
+     ],
+     [
+      40.9,
+      -7.4
+     ],
+     [
+      11,
+      -1.2
+     ]
+    ],
+    "sigma": 0.23,
+    "sigmaC": 0.08,
+    "sharpLines": 1078,
+    "detail": 5.05,
+    "dof": 13.6,
+    "vignette": 39,
+    "flat": 15
+   },
+   "tags": [
+    "warm",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 11,
+   "from": 11.76,
+   "to": 12.24,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 10.51,
+   "rigid": 0.45,
+   "pan": [
+    -299,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "camera move with motion inside",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 3,
+    "p5": 5,
+    "mid": 159,
+    "p95": 221,
+    "white": 230,
+    "crushed": 5.6,
+    "clipped": 0.2,
+    "sat": 0.13,
+    "chroma": 21.4,
+    "mono": false,
+    "warm": 7.7,
+    "cast": [
+     130,
+     131,
+     122
+    ],
+    "tone": [
+     [
+      0,
+      -0.7
+     ],
+     [
+      12.2,
+      5.5
+     ],
+     [
+      8.7,
+      9.1
+     ]
+    ],
+    "sigma": 0.14,
+    "sigmaC": 0.05,
+    "sharpLines": 1078,
+    "detail": 1.45,
+    "dof": 3.5,
+    "vignette": 38,
+    "flat": 9
+   },
+   "tags": [
+    "washed out",
+    "vignette",
+    "camera move with motion inside"
+   ]
+  },
+  {
+   "n": 12,
+   "from": 12.24,
+   "to": 12.56,
+   "length": 0.32,
+   "frames": 8,
+   "energy": 22.4,
+   "rigid": 0.29,
+   "pan": [
+    -898,
+    -299
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 1,
+    "mid": 125,
+    "p95": 195,
+    "white": 205,
+    "crushed": 7,
+    "clipped": 0.2,
+    "sat": 0.14,
+    "chroma": 16.8,
+    "mono": false,
+    "warm": -4,
+    "cast": [
+     97,
+     106,
+     101
+    ],
+    "tone": [
+     [
+      -6.7,
+      2.5
+     ],
+     [
+      -6.4,
+      9.6
+     ],
+     [
+      10.8,
+      6.9
+     ]
+    ],
+    "sigma": 0.17,
+    "sigmaC": 0.07,
+    "sharpLines": 1078,
+    "detail": 2.92,
+    "dof": 6.4,
+    "vignette": 37,
+    "flat": 6
+   },
+   "tags": [
+    "washed out",
+    "teal and orange",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 13,
+   "from": 12.56,
+   "to": 12.88,
+   "length": 0.32,
+   "frames": 8,
+   "energy": 24.44,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 14,
+    "p95": 150,
+    "white": 192,
+    "crushed": 33,
+    "clipped": 0.2,
+    "sat": 0.07,
+    "chroma": 11,
+    "mono": false,
+    "warm": -7.3,
+    "cast": [
+     33,
+     40,
+     40
+    ],
+    "tone": [
+     [
+      -6.3,
+      1.8
+     ],
+     [
+      -13.3,
+      13.4
+     ],
+     [
+      4.5,
+      8.9
+     ]
+    ],
+    "sigma": 0.13,
+    "sigmaC": 0.06,
+    "sharpLines": 1078,
+    "detail": 3.12,
+    "dof": 10.4,
+    "vignette": 1,
+    "flat": 24
+   },
+   "tags": [
+    "washed out",
+    "crushed blacks",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 14,
+   "from": 12.88,
+   "to": 13,
+   "length": 0.12,
+   "frames": 3,
+   "energy": 4.49,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 3,
+    "p5": 7,
+    "mid": 56,
+    "p95": 107,
+    "white": 115,
+    "crushed": 3.4,
+    "clipped": 0,
+    "sat": 0.21,
+    "chroma": 19.1,
+    "mono": false,
+    "warm": -15,
+    "cast": [
+     45,
+     62,
+     60
+    ],
+    "tone": [
+     [
+      -12.9,
+      7.2
+     ],
+     [
+      -17.5,
+      12.9
+     ],
+     null
+    ],
+    "sigma": 0.14,
+    "sigmaC": 0.06,
+    "sharpLines": 1078,
+    "detail": 1.25,
+    "dof": 3.9,
+    "vignette": 17,
+    "flat": 12
+   },
+   "tags": [
+    "cool",
+    "green shadows",
+    "live motion"
+   ]
+  },
+  {
+   "n": 15,
+   "from": 13,
+   "to": 14.4,
+   "length": 1.4,
+   "frames": 35,
+   "energy": 3.19,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 59,
+    "mid": 166,
+    "p95": 167,
+    "white": 167,
+    "crushed": 4.1,
+    "clipped": 0.2,
+    "sat": 0.02,
+    "chroma": 3.7,
+    "mono": true,
+    "warm": -1.3,
+    "cast": [
+     148,
+     146,
+     148
+    ],
+    "tone": [
+     [
+      -0.7,
+      -1.4
+     ],
+     [
+      -0.7,
+      -2.3
+     ],
+     null
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 1078,
+    "detail": 4.35,
+    "dof": 13.1,
+    "vignette": -70,
+    "flat": 92
+   },
+   "tags": [
+    "black and white",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 16,
+   "from": 14.4,
+   "to": 15.72,
+   "length": 1.32,
+   "frames": 33,
+   "energy": 12.63,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 6,
+    "p95": 102,
+    "white": 139,
+    "crushed": 48.1,
+    "clipped": 0.2,
+    "sat": 0.04,
+    "chroma": 6.5,
+    "mono": false,
+    "warm": 4.7,
+    "cast": [
+     24,
+     20,
+     19
+    ],
+    "tone": [
+     [
+      3.9,
+      -1.8
+     ],
+     [
+      13,
+      0.9
+     ],
+     null
+    ],
+    "sigma": 0.29,
+    "sigmaC": 0.12,
+    "sharpLines": 1078,
+    "detail": 4.15,
+    "dof": 8.8,
+    "vignette": 12,
+    "flat": 42
+   },
+   "tags": [
+    "washed out",
+    "crushed blacks",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 17,
+   "from": 15.72,
+   "to": 15.88,
+   "length": 0.16,
+   "frames": 4,
+   "energy": 9.05,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 130,
+    "p95": 150,
+    "white": 152,
+    "crushed": 10.6,
+    "clipped": 0.1,
+    "sat": 0.08,
+    "chroma": 9.6,
+    "mono": false,
+    "warm": 10,
+    "cast": [
+     97,
+     93,
+     87
+    ],
+    "tone": [
+     [
+      8.8,
+      -1
+     ],
+     [
+      9.6,
+      2.6
+     ],
+     null
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0,
+    "sharpLines": 539,
+    "detail": 0.91,
+    "dof": 3,
+    "vignette": 53,
+    "flat": 9
+   },
+   "tags": [
+    "washed out",
+    "about 539 lines",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 18,
+   "from": 15.88,
+   "to": 16,
+   "length": 0.12,
+   "frames": 3,
+   "energy": 8.13,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 127,
+    "p95": 144,
+    "white": 147,
+    "crushed": 9.7,
+    "clipped": 0.1,
+    "sat": 0.08,
+    "chroma": 10.4,
+    "mono": false,
+    "warm": 10,
+    "cast": [
+     104,
+     101,
+     94
+    ],
+    "tone": [
+     [
+      8.4,
+      -1
+     ],
+     [
+      10.8,
+      2.6
+     ],
+     null
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 1.53,
+    "dof": 5.1,
+    "vignette": 33,
+    "flat": 9
+   },
+   "tags": [
+    "washed out",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 19,
+   "from": 16,
+   "to": 16.2,
+   "length": 0.2,
+   "frames": 5,
+   "energy": 1.84,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 234,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     844
+    ],
+    "aspect": 2.27,
+    "black": 0,
+    "p5": 0,
+    "mid": 2,
+    "p95": 159,
+    "white": 159,
+    "crushed": 53.6,
+    "clipped": 0.1,
+    "sat": 0.04,
+    "chroma": 5.9,
+    "mono": false,
+    "warm": 4,
+    "cast": [
+     54,
+     51,
+     50
+    ],
+    "tone": [
+     [
+      1.2,
+      -1.7
+     ],
+     [
+      9.3,
+      0.9
+     ],
+     null
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.01,
+    "sharpLines": 844,
+    "detail": 1.03,
+    "dof": 3.4,
+    "vignette": -34,
+    "flat": 51
+   },
+   "tags": [
+    "washed out",
+    "letterbox 2.27:1",
+    "crushed blacks",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 20,
+   "from": 16.2,
+   "to": 17.24,
+   "length": 1.04,
+   "frames": 26,
+   "energy": 5.95,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 436,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1480,
+     1078
+    ],
+    "aspect": 1.47,
+    "black": 0,
+    "p5": 0,
+    "mid": 42,
+    "p95": 139,
+    "white": 146,
+    "crushed": 20.3,
+    "clipped": 0.1,
+    "sat": 0.06,
+    "chroma": 7.9,
+    "mono": false,
+    "warm": 4.3,
+    "cast": [
+     32,
+     28,
+     26
+    ],
+    "tone": [
+     [
+      5.2,
+      -1.3
+     ],
+     [
+      12.2,
+      1
+     ],
+     null
+    ],
+    "sigma": 0.24,
+    "sigmaC": 0.07,
+    "sharpLines": 1078,
+    "detail": 3.72,
+    "dof": 12.4,
+    "vignette": -5,
+    "flat": 17
+   },
+   "tags": [
+    "washed out",
+    "pillarbox 1.47:1",
+    "crushed blacks",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 21,
+   "from": 17.24,
+   "to": 17.88,
+   "length": 0.64,
+   "frames": 16,
+   "energy": 4.82,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0.9709,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 172,
+     "bottom": 240,
+     "left": 303,
+     "right": 296,
+     "colour": "black"
+    },
+    "picture": [
+     1317,
+     666
+    ],
+    "aspect": 2.01,
+    "black": 0,
+    "p5": 1,
+    "mid": 75,
+    "p95": 107,
+    "white": 183,
+    "crushed": 14.9,
+    "clipped": 0.2,
+    "sat": 0.23,
+    "chroma": 26.2,
+    "mono": false,
+    "warm": 19.3,
+    "cast": [
+     83,
+     65,
+     63
+    ],
+    "tone": [
+     [
+      -2.8,
+      -5.7
+     ],
+     [
+      34.8,
+      -10.1
+     ],
+     null
+    ],
+    "sigma": 0.25,
+    "sigmaC": 0.11,
+    "sharpLines": 666,
+    "detail": 2.06,
+    "dof": 3.7,
+    "vignette": 44,
+    "flat": 10
+   },
+   "tags": [
+    "letterbox 2.01:1",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 22,
+   "from": 17.88,
+   "to": 18.48,
+   "length": 0.6,
+   "frames": 15,
+   "energy": 1.11,
+   "rigid": 0.08,
+   "pan": [
+    0,
+    -299
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 103,
+    "p5": 181,
+    "mid": 182,
+    "p95": 182,
+    "white": 183,
+    "crushed": 0,
+    "clipped": 0.1,
+    "sat": 0.02,
+    "chroma": 4.2,
+    "mono": true,
+    "warm": -1,
+    "cast": [
+     181,
+     179,
+     182
+    ],
+    "tone": [
+     null,
+     [
+      6.5,
+      1.4
+     ],
+     [
+      -1.8,
+      -2.9
+     ]
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 539,
+    "detail": 0.79,
+    "dof": 2.6,
+    "vignette": -45,
+    "flat": 96
+   },
+   "tags": [
+    "black and white",
+    "about 539 lines",
+    "lifted blacks",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 23,
+   "from": 18.48,
+   "to": 18.56,
+   "length": 0.08,
+   "frames": 2,
+   "energy": 8.14,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1.03,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 3,
+    "p5": 5,
+    "mid": 41,
+    "p95": 179,
+    "white": 180,
+    "crushed": 12.3,
+    "clipped": 0,
+    "sat": 0.41,
+    "chroma": 45.6,
+    "mono": false,
+    "warm": 46,
+    "cast": [
+     104,
+     72,
+     58
+    ],
+    "tone": [
+     [
+      54,
+      -12.3
+     ],
+     [
+      32.5,
+      -2.8
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0.01,
+    "sharpLines": 539,
+    "detail": 0.84,
+    "dof": 2.8,
+    "vignette": 48,
+    "flat": 25
+   },
+   "tags": [
+    "about 539 lines",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 24,
+   "from": 18.56,
+   "to": 19.2,
+   "length": 0.64,
+   "frames": 16,
+   "energy": 23.1,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 17,
+    "p5": 35,
+    "mid": 170,
+    "p95": 179,
+    "white": 179,
+    "crushed": 0,
+    "clipped": 0,
+    "sat": 0.3,
+    "chroma": 46.9,
+    "mono": false,
+    "warm": 43,
+    "cast": [
+     173,
+     144,
+     126
+    ],
+    "tone": [
+     [
+      91.1,
+      -18.4
+     ],
+     [
+      42.3,
+      -4.2
+     ],
+     [
+      13.2,
+      0.5
+     ]
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0.01,
+    "sharpLines": 539,
+    "detail": 0.99,
+    "dof": 3.3,
+    "vignette": 37,
+    "flat": 33
+   },
+   "tags": [
+    "about 539 lines",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 25,
+   "from": 19.2,
+   "to": 19.96,
+   "length": 0.76,
+   "frames": 19,
+   "energy": 2.48,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 5,
+    "p5": 11,
+    "mid": 39,
+    "p95": 174,
+    "white": 240,
+    "crushed": 1,
+    "clipped": 0.1,
+    "sat": 0.23,
+    "chroma": 26.2,
+    "mono": false,
+    "warm": 15.3,
+    "cast": [
+     65,
+     56,
+     49
+    ],
+    "tone": [
+     [
+      8.3,
+      -0.6
+     ],
+     [
+      42.3,
+      -3.5
+     ],
+     [
+      20.4,
+      2.1
+     ]
+    ],
+    "sigma": 0.06,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 2.38,
+    "dof": 4.6,
+    "vignette": 34,
+    "flat": 11
+   },
+   "tags": [
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 26,
+   "from": 19.96,
+   "to": 20.88,
+   "length": 0.92,
+   "frames": 23,
+   "energy": 1.16,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 7,
+    "p5": 10,
+    "mid": 22,
+    "p95": 79,
+    "white": 146,
+    "crushed": 0,
+    "clipped": 0.1,
+    "sat": 0.54,
+    "chroma": 40.3,
+    "mono": false,
+    "warm": -28.3,
+    "cast": [
+     22,
+     26,
+     50
+    ],
+    "tone": [
+     [
+      -34.3,
+      -10
+     ],
+     [
+      76.3,
+      -16.1
+     ],
+     null
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 3.75,
+    "dof": 12.5,
+    "vignette": 74,
+    "flat": 24
+   },
+   "tags": [
+    "vivid",
+    "cool",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 27,
+   "from": 20.88,
+   "to": 21.12,
+   "length": 0.24,
+   "frames": 6,
+   "energy": 5.74,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0.9843,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 148,
+     "bottom": 144,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     786
+    ],
+    "aspect": 2.44,
+    "black": 39,
+    "p5": 42,
+    "mid": 67,
+    "p95": 158,
+    "white": 181,
+    "crushed": 0,
+    "clipped": 0,
+    "sat": 0.84,
+    "chroma": 105.2,
+    "mono": false,
+    "warm": 105.3,
+    "cast": [
+     132,
+     76,
+     27
+    ],
+    "tone": [
+     [
+      94.5,
+      -9.9
+     ],
+     [
+      118.8,
+      3.3
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0.01,
+    "sharpLines": 393,
+    "detail": 0.82,
+    "dof": 1.3,
+    "vignette": 109,
+    "flat": 20
+   },
+   "tags": [
+    "vivid",
+    "letterbox 2.44:1",
+    "about 393 lines",
+    "lifted blacks",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 28,
+   "from": 21.12,
+   "to": 22.12,
+   "length": 1,
+   "frames": 25,
+   "energy": 1.7,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 300,
+     "bottom": 303,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     475
+    ],
+    "aspect": 4.03,
+    "black": 47,
+    "p5": 50,
+    "mid": 103,
+    "p95": 187,
+    "white": 244,
+    "crushed": 0,
+    "clipped": 0,
+    "sat": 0.77,
+    "chroma": 113.8,
+    "mono": false,
+    "warm": 113,
+    "cast": [
+     153,
+     96,
+     42
+    ],
+    "tone": [
+     [
+      102.6,
+      -9.7
+     ],
+     [
+      124,
+      3
+     ],
+     [
+      13.9,
+      -1.6
+     ]
+    ],
+    "sigma": 0.11,
+    "sigmaC": 0.06,
+    "sharpLines": 475,
+    "detail": 2.74,
+    "dof": 3.8,
+    "vignette": 162,
+    "flat": 8
+   },
+   "tags": [
+    "vivid",
+    "letterbox 4.03:1",
+    "about 475 lines",
+    "lifted blacks",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 29,
+   "from": 22.12,
+   "to": 23.32,
+   "length": 1.2,
+   "frames": 30,
+   "energy": 1.5,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 238,
+     "bottom": 230,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     610
+    ],
+    "aspect": 3.14,
+    "black": 0,
+    "p5": 0,
+    "mid": 253,
+    "p95": 253,
+    "white": 253,
+    "crushed": 15.2,
+    "clipped": 82.4,
+    "sat": 0.01,
+    "chroma": 1.6,
+    "mono": true,
+    "warm": 0,
+    "cast": [
+     212,
+     212,
+     212
+    ],
+    "tone": [
+     [
+      -1.1,
+      -1.1
+     ],
+     null,
+     [
+      0.2,
+      0.2
+     ]
+    ],
+    "sigma": 0.75,
+    "sigmaC": 1.12,
+    "sharpLines": 610,
+    "detail": 3.74,
+    "dof": 12.5,
+    "vignette": -1,
+    "flat": 82
+   },
+   "tags": [
+    "black and white",
+    "letterbox 3.14:1",
+    "clipped whites",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 30,
+   "from": 23.32,
+   "to": 24.64,
+   "length": 1.32,
+   "frames": 33,
+   "energy": 12.43,
+   "rigid": 0,
+   "pan": [
+    299,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 11,
+    "mid": 115,
+    "p95": 168,
+    "white": 190,
+    "crushed": 2.1,
+    "clipped": 0.2,
+    "sat": 0.1,
+    "chroma": 12.5,
+    "mono": false,
+    "warm": 4.7,
+    "cast": [
+     103,
+     100,
+     98
+    ],
+    "tone": [
+     [
+      0.2,
+      -2.1
+     ],
+     [
+      6.7,
+      0.4
+     ],
+     null
+    ],
+    "sigma": 0.2,
+    "sigmaC": 0.1,
+    "sharpLines": 1078,
+    "detail": 4.55,
+    "dof": 2.1,
+    "vignette": -1,
+    "flat": 6
+   },
+   "tags": [
+    "washed out",
+    "live motion"
+   ]
+  },
+  {
+   "n": 31,
+   "from": 24.64,
+   "to": 25.28,
+   "length": 0.64,
+   "frames": 16,
+   "energy": 1.6,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 3,
+    "p5": 4,
+    "mid": 33,
+    "p95": 97,
+    "white": 149,
+    "crushed": 16.1,
+    "clipped": 0.1,
+    "sat": 0.16,
+    "chroma": 14.3,
+    "mono": false,
+    "warm": 10,
+    "cast": [
+     42,
+     37,
+     32
+    ],
+    "tone": [
+     [
+      9.2,
+      -1
+     ],
+     [
+      19,
+      4.6
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 4.25,
+    "dof": 14.2,
+    "vignette": 14,
+    "flat": 20
+   },
+   "tags": [
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 32,
+   "from": 25.28,
+   "to": 26.4,
+   "length": 1.12,
+   "frames": 28,
+   "energy": 6.06,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 56,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1860,
+     1078
+    ],
+    "aspect": 1.73,
+    "black": 1,
+    "p5": 1,
+    "mid": 5,
+    "p95": 177,
+    "white": 184,
+    "crushed": 52.5,
+    "clipped": 0.2,
+    "sat": 0.03,
+    "chroma": 6,
+    "mono": false,
+    "warm": -1,
+    "cast": [
+     31,
+     29,
+     32
+    ],
+    "tone": [
+     [
+      -1.6,
+      -2.5
+     ],
+     [
+      -0.4,
+      0.5
+     ],
+     [
+      1.7,
+      0.1
+     ]
+    ],
+    "sigma": 0.25,
+    "sigmaC": 0.17,
+    "sharpLines": 1078,
+    "detail": 4.78,
+    "dof": 2.1,
+    "vignette": 55,
+    "flat": 44
+   },
+   "tags": [
+    "washed out",
+    "thin border",
+    "crushed blacks",
+    "vignette",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 33,
+   "from": 26.4,
+   "to": 27.04,
+   "length": 0.64,
+   "frames": 16,
+   "energy": 4.52,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 2,
+    "p5": 4,
+    "mid": 33,
+    "p95": 179,
+    "white": 184,
+    "crushed": 10.2,
+    "clipped": 0.1,
+    "sat": 0.07,
+    "chroma": 8.9,
+    "mono": false,
+    "warm": -4.3,
+    "cast": [
+     57,
+     57,
+     62
+    ],
+    "tone": [
+     [
+      -4.9,
+      -3
+     ],
+     [
+      -4.1,
+      -1.3
+     ],
+     [
+      1.3,
+      -2.4
+     ]
+    ],
+    "sigma": 0.04,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 2.76,
+    "dof": 5.2,
+    "vignette": 2,
+    "flat": 4
+   },
+   "tags": [
+    "washed out",
+    "live motion"
+   ]
+  },
+  {
+   "n": 34,
+   "from": 27.04,
+   "to": 27.52,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 1.21,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 6,
+    "p5": 9,
+    "mid": 97,
+    "p95": 184,
+    "white": 184,
+    "crushed": 0.3,
+    "clipped": 0.2,
+    "sat": 0.06,
+    "chroma": 8.8,
+    "mono": false,
+    "warm": 5,
+    "cast": [
+     100,
+     94,
+     95
+    ],
+    "tone": [
+     [
+      2.1,
+      -4.7
+     ],
+     [
+      8.1,
+      -4.4
+     ],
+     [
+      1.5,
+      -2.6
+     ]
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 4.82,
+    "dof": 15.4,
+    "vignette": -16,
+    "flat": 15
+   },
+   "tags": [
+    "washed out",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 35,
+   "from": 27.52,
+   "to": 28.16,
+   "length": 0.64,
+   "frames": 16,
+   "energy": 0.7,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 67,
+     "bottom": 0,
+     "left": 53,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1863,
+     1011
+    ],
+    "aspect": 1.84,
+    "black": 0,
+    "p5": 0,
+    "mid": 2,
+    "p95": 71,
+    "white": 133,
+    "crushed": 78.3,
+    "clipped": 0.1,
+    "sat": 0.04,
+    "chroma": 7.2,
+    "mono": false,
+    "warm": 4,
+    "cast": [
+     15,
+     9,
+     11
+    ],
+    "tone": [
+     [
+      2.2,
+      -2.7
+     ],
+     [
+      38.3,
+      -12.5
+     ],
+     null
+    ],
+    "sigma": 0.2,
+    "sigmaC": 0.11,
+    "sharpLines": 510,
+    "detail": 1.22,
+    "dof": 4.1,
+    "vignette": 26,
+    "flat": 55
+   },
+   "tags": [
+    "washed out",
+    "thin border",
+    "about 510 lines",
+    "crushed blacks",
+    "vignette",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 36,
+   "from": 28.16,
+   "to": 28.72,
+   "length": 0.56,
+   "frames": 14,
+   "energy": 1.86,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 6,
+    "p5": 12,
+    "mid": 40,
+    "p95": 163,
+    "white": 169,
+    "crushed": 0.8,
+    "clipped": 0.2,
+    "sat": 0.48,
+    "chroma": 50,
+    "mono": false,
+    "warm": -46.7,
+    "cast": [
+     62,
+     69,
+     108
+    ],
+    "tone": [
+     [
+      -68.4,
+      -22.8
+     ],
+     [
+      -5.2,
+      -4.2
+     ],
+     null
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 5.47,
+    "dof": 4.2,
+    "vignette": -32,
+    "flat": 12
+   },
+   "tags": [
+    "cool",
+    "live motion"
+   ]
+  },
+  {
+   "n": 37,
+   "from": 28.72,
+   "to": 29,
+   "length": 0.28,
+   "frames": 7,
+   "energy": 4.83,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 1,
+    "p5": 19,
+    "mid": 94,
+    "p95": 169,
+    "white": 172,
+    "crushed": 2,
+    "clipped": 0,
+    "sat": 0.19,
+    "chroma": 20.3,
+    "mono": false,
+    "warm": 9,
+    "cast": [
+     100,
+     94,
+     91
+    ],
+    "tone": [
+     [
+      14.2,
+      -5
+     ],
+     [
+      6.6,
+      -0.1
+     ],
+     null
+    ],
+    "sigma": 0.05,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 3.61,
+    "dof": 3.8,
+    "vignette": -44,
+    "flat": 7
+   },
+   "tags": [
+    "live motion"
+   ]
+  },
+  {
+   "n": 38,
+   "from": 29,
+   "to": 29.52,
+   "length": 0.52,
+   "frames": 13,
+   "energy": 8.96,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0.9843,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 9,
+    "p5": 30,
+    "mid": 184,
+    "p95": 184,
+    "white": 184,
+    "crushed": 0.8,
+    "clipped": 0.1,
+    "sat": 0.1,
+    "chroma": 11,
+    "mono": false,
+    "warm": 5,
+    "cast": [
+     147,
+     143,
+     143
+    ],
+    "tone": [
+     [
+      13.9,
+      -5.2
+     ],
+     [
+      7.6,
+      -0.2
+     ],
+     [
+      0.4,
+      -2.8
+     ]
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 1078,
+    "detail": 3.85,
+    "dof": 1.9,
+    "vignette": -98,
+    "flat": 55
+   },
+   "tags": [
+    "washed out",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 39,
+   "from": 29.52,
+   "to": 30.16,
+   "length": 0.64,
+   "frames": 16,
+   "energy": 2.6,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 1,
+    "p5": 2,
+    "mid": 27,
+    "p95": 141,
+    "white": 181,
+    "crushed": 20.2,
+    "clipped": 0.1,
+    "sat": 0.26,
+    "chroma": 25.5,
+    "mono": false,
+    "warm": 20.3,
+    "cast": [
+     59,
+     45,
+     39
+    ],
+    "tone": [
+     [
+      20.3,
+      -4.5
+     ],
+     [
+      21.5,
+      -3.8
+     ],
+     null
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 2.88,
+    "dof": 3.9,
+    "vignette": 31,
+    "flat": 19
+   },
+   "tags": [
+    "crushed blacks",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 40,
+   "from": 30.16,
+   "to": 30.72,
+   "length": 0.56,
+   "frames": 14,
+   "energy": 1.16,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 6,
+    "p5": 12,
+    "mid": 78,
+    "p95": 151,
+    "white": 160,
+    "crushed": 0.6,
+    "clipped": 0.2,
+    "sat": 0.08,
+    "chroma": 8.6,
+    "mono": false,
+    "warm": -2,
+    "cast": [
+     81,
+     79,
+     83
+    ],
+    "tone": [
+     [
+      -7,
+      -1
+     ],
+     [
+      1.9,
+      -3
+     ],
+     null
+    ],
+    "sigma": 0.24,
+    "sigmaC": 0.09,
+    "sharpLines": 1078,
+    "detail": 2.61,
+    "dof": 2.6,
+    "vignette": 134,
+    "flat": 4
+   },
+   "tags": [
+    "washed out",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 41,
+   "from": 30.72,
+   "to": 30.84,
+   "length": 0.12,
+   "frames": 3,
+   "energy": 1.31,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 265,
+     "bottom": 0,
+     "left": 141,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1775,
+     813
+    ],
+    "aspect": 2.18,
+    "black": 0,
+    "p5": 0,
+    "mid": 18,
+    "p95": 120,
+    "white": 146,
+    "crushed": 33.6,
+    "clipped": 0,
+    "sat": 0.11,
+    "chroma": 15,
+    "mono": false,
+    "warm": 14,
+    "cast": [
+     38,
+     33,
+     24
+    ],
+    "tone": [
+     [
+      12.3,
+      1.7
+     ],
+     [
+      21.8,
+      5.7
+     ],
+     null
+    ],
+    "sigma": 0.27,
+    "sigmaC": 0.16,
+    "sharpLines": 813,
+    "detail": 2,
+    "dof": 3,
+    "vignette": 3,
+    "flat": 26
+   },
+   "tags": [
+    "washed out",
+    "letterbox 2.18:1",
+    "crushed blacks",
+    "warm",
+    "live motion"
+   ]
+  },
+  {
+   "n": 42,
+   "from": 30.84,
+   "to": 32,
+   "length": 1.16,
+   "frames": 29,
+   "energy": 6.03,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 1,
+    "p5": 4,
+    "mid": 65,
+    "p95": 147,
+    "white": 154,
+    "crushed": 7,
+    "clipped": 0.1,
+    "sat": 0.15,
+    "chroma": 17.6,
+    "mono": false,
+    "warm": 17.7,
+    "cast": [
+     87,
+     82,
+     69
+    ],
+    "tone": [
+     [
+      15.3,
+      2.4
+     ],
+     [
+      20.7,
+      5.4
+     ],
+     [
+      9.2,
+      2.3
+     ]
+    ],
+    "sigma": 0.26,
+    "sigmaC": 0.13,
+    "sharpLines": 1078,
+    "detail": 3.23,
+    "dof": 2.5,
+    "vignette": 24,
+    "flat": 11
+   },
+   "tags": [
+    "warm",
+    "live motion"
+   ]
+  },
+  {
+   "n": 43,
+   "from": 32,
+   "to": 32.48,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 1.86,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 20,
+    "mid": 110,
+    "p95": 207,
+    "white": 207,
+    "crushed": 1.9,
+    "clipped": 0.2,
+    "sat": 0.22,
+    "chroma": 22.9,
+    "mono": false,
+    "warm": 22.7,
+    "cast": [
+     121,
+     116,
+     99
+    ],
+    "tone": [
+     [
+      23.3,
+      5.2
+     ],
+     [
+      32.1,
+      9.1
+     ],
+     [
+      7.7,
+      1.7
+     ]
+    ],
+    "sigma": 0.04,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 3.47,
+    "dof": 11.6,
+    "vignette": 32,
+    "flat": 8
+   },
+   "tags": [
+    "warm",
+    "green shadows",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 44,
+   "from": 32.48,
+   "to": 33.92,
+   "length": 1.44,
+   "frames": 36,
+   "energy": 7.32,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 9,
+    "p5": 11,
+    "mid": 21,
+    "p95": 120,
+    "white": 167,
+    "crushed": 0,
+    "clipped": 0.1,
+    "sat": 0.6,
+    "chroma": 64.5,
+    "mono": false,
+    "warm": 47.7,
+    "cast": [
+     76,
+     20,
+     11
+    ],
+    "tone": [
+     [
+      60.4,
+      -23.3
+     ],
+     [
+      100.8,
+      -14.9
+     ],
+     null
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 1.35,
+    "dof": 3,
+    "vignette": 114,
+    "flat": 21
+   },
+   "tags": [
+    "vivid",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 45,
+   "from": 33.92,
+   "to": 34.44,
+   "length": 0.52,
+   "frames": 13,
+   "energy": 0.06,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0,
+   "repeats": 0,
+   "motion": "held still",
+   "m": {
+    "bars": {
+     "top": 360,
+     "bottom": 360,
+     "left": 639,
+     "right": 639,
+     "colour": "black"
+    },
+    "picture": [
+     638,
+     358
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 0,
+    "p95": 0,
+    "white": 33,
+    "crushed": 98.9,
+    "clipped": 0.4,
+    "sat": 0,
+    "chroma": 0,
+    "mono": true,
+    "warm": 0,
+    "cast": [
+     2,
+     2,
+     2
+    ],
+    "tone": [
+     [
+      0,
+      0
+     ],
+     null,
+     null
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 90,
+    "detail": 0.2,
+    "dof": 0.7,
+    "vignette": 53,
+    "flat": 99
+   },
+   "tags": [
+    "black and white",
+    "thin border",
+    "soft, about 90 lines",
+    "crushed blacks",
+    "vignette",
+    "flat background",
+    "held still"
+   ]
+  },
+  {
+   "n": 46,
+   "from": 34.44,
+   "to": 35,
+   "length": 0.56,
+   "frames": 14,
+   "energy": 13.14,
+   "rigid": 0.15,
+   "pan": [
+    -299,
+    -599
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 12,
+    "p5": 18,
+    "mid": 89,
+    "p95": 150,
+    "white": 176,
+    "crushed": 0,
+    "clipped": 0.1,
+    "sat": 0.33,
+    "chroma": 34.9,
+    "mono": false,
+    "warm": 30,
+    "cast": [
+     93,
+     83,
+     63
+    ],
+    "tone": [
+     [
+      15,
+      2.5
+     ],
+     [
+      39.1,
+      6.9
+     ],
+     null
+    ],
+    "sigma": 0.1,
+    "sigmaC": 0.05,
+    "sharpLines": 1078,
+    "detail": 2.11,
+    "dof": 4.6,
+    "vignette": 60,
+    "flat": 8
+   },
+   "tags": [
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 47,
+   "from": 35,
+   "to": 35.36,
+   "length": 0.36,
+   "frames": 9,
+   "energy": 1.87,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 27,
+    "p5": 40,
+    "mid": 92,
+    "p95": 140,
+    "white": 149,
+    "crushed": 0,
+    "clipped": 0.2,
+    "sat": 0.15,
+    "chroma": 13.4,
+    "mono": false,
+    "warm": 5.7,
+    "cast": [
+     95,
+     92,
+     90
+    ],
+    "tone": [
+     [
+      1.8,
+      0.3
+     ],
+     [
+      7,
+      -0.8
+     ],
+     null
+    ],
+    "sigma": 0.21,
+    "sigmaC": 0.12,
+    "sharpLines": 1078,
+    "detail": 6.19,
+    "dof": 1.4,
+    "vignette": 29,
+    "flat": 8
+   },
+   "tags": [
+    "lifted blacks",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 48,
+   "from": 35.36,
+   "to": 35.88,
+   "length": 0.52,
+   "frames": 13,
+   "energy": 4.91,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 7,
+    "p5": 24,
+    "mid": 86,
+    "p95": 147,
+    "white": 155,
+    "crushed": 0.7,
+    "clipped": 0.1,
+    "sat": 0.17,
+    "chroma": 15.1,
+    "mono": false,
+    "warm": -7,
+    "cast": [
+     87,
+     87,
+     94
+    ],
+    "tone": [
+     [
+      -10.1,
+      -5.8
+     ],
+     [
+      -4.8,
+      -1.4
+     ],
+     null
+    ],
+    "sigma": 0.32,
+    "sigmaC": 0.19,
+    "sharpLines": 1078,
+    "detail": 7.93,
+    "dof": 1.5,
+    "vignette": 18,
+    "flat": 5
+   },
+   "tags": [
+    "live motion"
+   ]
+  },
+  {
+   "n": 49,
+   "from": 35.88,
+   "to": 36.32,
+   "length": 0.44,
+   "frames": 11,
+   "energy": 2.23,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 8,
+    "p5": 30,
+    "mid": 88,
+    "p95": 126,
+    "white": 136,
+    "crushed": 0.8,
+    "clipped": 0.2,
+    "sat": 0.11,
+    "chroma": 10.3,
+    "mono": false,
+    "warm": 1,
+    "cast": [
+     85,
+     83,
+     84
+    ],
+    "tone": [
+     [
+      -8.4,
+      -3
+     ],
+     [
+      5.2,
+      -0.6
+     ],
+     null
+    ],
+    "sigma": 0.23,
+    "sigmaC": 0.12,
+    "sharpLines": 1078,
+    "detail": 6.94,
+    "dof": 2.8,
+    "vignette": 6,
+    "flat": 8
+   },
+   "tags": [
+    "washed out",
+    "live motion"
+   ]
+  },
+  {
+   "n": 50,
+   "from": 36.32,
+   "to": 37,
+   "length": 0.68,
+   "frames": 17,
+   "energy": 5.93,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1.016,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 5,
+    "mid": 21,
+    "p95": 113,
+    "white": 124,
+    "crushed": 6,
+    "clipped": 0.1,
+    "sat": 0.2,
+    "chroma": 27.5,
+    "mono": false,
+    "warm": 13.3,
+    "cast": [
+     42,
+     37,
+     29
+    ],
+    "tone": [
+     [
+      -6.7,
+      -1.5
+     ],
+     [
+      92.8,
+      16.5
+     ],
+     null
+    ],
+    "sigma": 0.14,
+    "sigmaC": 0.14,
+    "sharpLines": 1078,
+    "detail": 3.06,
+    "dof": 2.5,
+    "vignette": 83,
+    "flat": 20
+   },
+   "tags": [
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 51,
+   "from": 37,
+   "to": 37.6,
+   "length": 0.6,
+   "frames": 15,
+   "energy": 2.08,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0.9921,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 35,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     1043
+    ],
+    "aspect": 1.84,
+    "black": 1,
+    "p5": 3,
+    "mid": 19,
+    "p95": 81,
+    "white": 187,
+    "crushed": 23.9,
+    "clipped": 0.3,
+    "sat": 0.2,
+    "chroma": 19.4,
+    "mono": false,
+    "warm": -19,
+    "cast": [
+     18,
+     27,
+     37
+    ],
+    "tone": [
+     [
+      -19.9,
+      -1.2
+     ],
+     [
+      -6.9,
+      2
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0,
+    "sharpLines": 1043,
+    "detail": 5.67,
+    "dof": 8.7,
+    "vignette": 122,
+    "flat": 24
+   },
+   "tags": [
+    "thin border",
+    "crushed blacks",
+    "cool",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 52,
+   "from": 37.6,
+   "to": 37.88,
+   "length": 0.28,
+   "frames": 7,
+   "energy": 1.61,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 113,
+     "bottom": 155,
+     "left": 358,
+     "right": 372,
+     "colour": "black"
+    },
+    "picture": [
+     1186,
+     810
+    ],
+    "aspect": 1.56,
+    "black": 0,
+    "p5": 0,
+    "mid": 4,
+    "p95": 112,
+    "white": 158,
+    "crushed": 69.8,
+    "clipped": 0.1,
+    "sat": 0.01,
+    "chroma": 3.9,
+    "mono": true,
+    "warm": -3,
+    "cast": [
+     15,
+     15,
+     18
+    ],
+    "tone": [
+     [
+      -2.9,
+      -1.7
+     ],
+     [
+      -3.8,
+      2.1
+     ],
+     null
+    ],
+    "sigma": 0.34,
+    "sigmaC": 0.19,
+    "sharpLines": 810,
+    "detail": 3.02,
+    "dof": 10.1,
+    "vignette": 113,
+    "flat": 53
+   },
+   "tags": [
+    "black and white",
+    "pillarbox 1.56:1",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 53,
+   "from": 37.88,
+   "to": 38.6,
+   "length": 0.72,
+   "frames": 18,
+   "energy": 6.9,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 6,
+    "mid": 44,
+    "p95": 195,
+    "white": 195,
+    "crushed": 3.9,
+    "clipped": 0.1,
+    "sat": 0.53,
+    "chroma": 67.2,
+    "mono": false,
+    "warm": 68,
+    "cast": [
+     121,
+     59,
+     51
+    ],
+    "tone": [
+     [
+      70,
+      -32.4
+     ],
+     [
+      104.2,
+      -28.8
+     ],
+     [
+      19.6,
+      4.8
+     ]
+    ],
+    "sigma": 0.04,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 3.5,
+    "dof": 9.3,
+    "vignette": 29,
+    "flat": 11
+   },
+   "tags": [
+    "vivid",
+    "warm",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 54,
+   "from": 38.6,
+   "to": 39,
+   "length": 0.4,
+   "frames": 10,
+   "energy": 0.02,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0,
+   "repeats": 0,
+   "motion": "held still",
+   "m": {
+    "bars": {
+     "top": 360,
+     "bottom": 360,
+     "left": 639,
+     "right": 639,
+     "colour": "black"
+    },
+    "picture": [
+     638,
+     358
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 0,
+    "p95": 0,
+    "white": 0,
+    "crushed": 99.3,
+    "clipped": 0.2,
+    "sat": 0,
+    "chroma": 0.1,
+    "mono": true,
+    "warm": 0,
+    "cast": [
+     1,
+     1,
+     1
+    ],
+    "tone": [
+     [
+      0,
+      0
+     ],
+     null,
+     null
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 358,
+    "detail": 2.11,
+    "dof": 7,
+    "vignette": 38,
+    "flat": 99
+   },
+   "tags": [
+    "black and white",
+    "thin border",
+    "soft, about 358 lines",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "held still"
+   ]
+  },
+  {
+   "n": 55,
+   "from": 39,
+   "to": 40.4,
+   "length": 1.4,
+   "frames": 35,
+   "energy": 2.41,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 392,
+     "right": 366,
+     "colour": "black"
+    },
+    "picture": [
+     1158,
+     1078
+    ],
+    "aspect": 1.41,
+    "black": 8,
+    "p5": 9,
+    "mid": 12,
+    "p95": 37,
+    "white": 132,
+    "crushed": 0,
+    "clipped": 0.1,
+    "sat": 0.71,
+    "chroma": 75.5,
+    "mono": false,
+    "warm": 67.3,
+    "cast": [
+     84,
+     5,
+     9
+    ],
+    "tone": [
+     [
+      71.9,
+      -39.6
+     ],
+     null,
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 9.38,
+    "dof": 31.3,
+    "vignette": 13,
+    "flat": 52
+   },
+   "tags": [
+    "vivid",
+    "pillarbox 1.41:1",
+    "warm",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 56,
+   "from": 40.4,
+   "to": 41.16,
+   "length": 0.76,
+   "frames": 19,
+   "energy": 0.87,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 123,
+     "bottom": 0,
+     "left": 639,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1277,
+     955
+    ],
+    "aspect": 1.34,
+    "black": 1,
+    "p5": 2,
+    "mid": 10,
+    "p95": 80,
+    "white": 163,
+    "crushed": 30,
+    "clipped": 0.2,
+    "sat": 0.03,
+    "chroma": 6.7,
+    "mono": false,
+    "warm": -1,
+    "cast": [
+     25,
+     23,
+     26
+    ],
+    "tone": [
+     [
+      -2.2,
+      -2
+     ],
+     [
+      20.1,
+      -3
+     ],
+     null
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0.01,
+    "sharpLines": 955,
+    "detail": 1.64,
+    "dof": 5.5,
+    "vignette": 32,
+    "flat": 24
+   },
+   "tags": [
+    "washed out",
+    "pillarbox 1.34:1",
+    "crushed blacks",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 57,
+   "from": 41.16,
+   "to": 41.64,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 2.22,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 4,
+    "mid": 20,
+    "p95": 211,
+    "white": 225,
+    "crushed": 11.3,
+    "clipped": 0.2,
+    "sat": 0.08,
+    "chroma": 14.3,
+    "mono": false,
+    "warm": 4,
+    "cast": [
+     84,
+     76,
+     80
+    ],
+    "tone": [
+     [
+      -1.3,
+      -5.5
+     ],
+     [
+      20.4,
+      -13.6
+     ],
+     [
+      1.2,
+      -0.1
+     ]
+    ],
+    "sigma": 0.06,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 3.72,
+    "dof": 12.4,
+    "vignette": -1,
+    "flat": 19
+   },
+   "tags": [
+    "washed out",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 58,
+   "from": 41.64,
+   "to": 42.12,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 7.28,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 4,
+    "mid": 80,
+    "p95": 209,
+    "white": 225,
+    "crushed": 8.5,
+    "clipped": 0.1,
+    "sat": 0.13,
+    "chroma": 20.4,
+    "mono": false,
+    "warm": 12.7,
+    "cast": [
+     99,
+     83,
+     87
+    ],
+    "tone": [
+     [
+      3.5,
+      -7.6
+     ],
+     [
+      31.1,
+      -16.9
+     ],
+     [
+      2.1,
+      -1.8
+     ]
+    ],
+    "sigma": 0.07,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 2.53,
+    "dof": 8.4,
+    "vignette": 0,
+    "flat": 18
+   },
+   "tags": [
+    "washed out",
+    "warm",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 59,
+   "from": 42.12,
+   "to": 43.2,
+   "length": 1.08,
+   "frames": 27,
+   "energy": 0.6,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 639,
+     "colour": "black"
+    },
+    "picture": [
+     1277,
+     1078
+    ],
+    "aspect": 1.18,
+    "black": 2,
+    "p5": 2,
+    "mid": 18,
+    "p95": 100,
+    "white": 140,
+    "crushed": 17.7,
+    "clipped": 0.2,
+    "sat": 0.17,
+    "chroma": 18.5,
+    "mono": false,
+    "warm": 14.7,
+    "cast": [
+     44,
+     36,
+     29
+    ],
+    "tone": [
+     [
+      4.3,
+      -1.5
+     ],
+     [
+      49.7,
+      0
+     ],
+     null
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 2.96,
+    "dof": 9.9,
+    "vignette": -22,
+    "flat": 18
+   },
+   "tags": [
+    "pillarbox 1.18:1",
+    "warm",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 60,
+   "from": 43.2,
+   "to": 44.08,
+   "length": 0.88,
+   "frames": 22,
+   "energy": 3.31,
+   "rigid": 0,
+   "pan": [
+    299,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 9,
+    "p5": 12,
+    "mid": 102,
+    "p95": 162,
+    "white": 167,
+    "crushed": 0.3,
+    "clipped": 0.2,
+    "sat": 0.59,
+    "chroma": 109.5,
+    "mono": false,
+    "warm": 29,
+    "cast": [
+     142,
+     85,
+     113
+    ],
+    "tone": [
+     [
+      -17,
+      -79.7
+     ],
+     [
+      49,
+      -27.3
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 3.7,
+    "dof": 12.3,
+    "vignette": -47,
+    "flat": 8
+   },
+   "tags": [
+    "vivid",
+    "warm",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 61,
+   "from": 44.08,
+   "to": 46.08,
+   "length": 2,
+   "frames": 50,
+   "energy": 2.94,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 104,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     974
+    ],
+    "aspect": 1.97,
+    "black": 0,
+    "p5": 0,
+    "mid": 8,
+    "p95": 121,
+    "white": 240,
+    "crushed": 45.4,
+    "clipped": 0.9,
+    "sat": 0.14,
+    "chroma": 16.3,
+    "mono": false,
+    "warm": 11,
+    "cast": [
+     33,
+     26,
+     22
+    ],
+    "tone": [
+     [
+      8.1,
+      -2.1
+     ],
+     [
+      43,
+      3.5
+     ],
+     [
+      1.4,
+      -4.2
+     ]
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.01,
+    "sharpLines": 974,
+    "detail": 6.18,
+    "dof": 19,
+    "vignette": 41,
+    "flat": 37
+   },
+   "tags": [
+    "washed out",
+    "letterbox 1.97:1",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 62,
+   "from": 46.08,
+   "to": 46.8,
+   "length": 0.72,
+   "frames": 18,
+   "energy": 1.17,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 153,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     925
+    ],
+    "aspect": 2.07,
+    "black": 1,
+    "p5": 1,
+    "mid": 69,
+    "p95": 175,
+    "white": 182,
+    "crushed": 12.4,
+    "clipped": 0.2,
+    "sat": 0.21,
+    "chroma": 26.1,
+    "mono": false,
+    "warm": 12.7,
+    "cast": [
+     109,
+     90,
+     96
+    ],
+    "tone": [
+     [
+      19.7,
+      -3.1
+     ],
+     [
+      4.9,
+      -23.1
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0,
+    "sharpLines": 925,
+    "detail": 3.47,
+    "dof": 11.6,
+    "vignette": 148,
+    "flat": 40
+   },
+   "tags": [
+    "letterbox 2.07:1",
+    "warm",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 63,
+   "from": 46.8,
+   "to": 47.52,
+   "length": 0.72,
+   "frames": 18,
+   "energy": 5.58,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 1,
+    "p5": 2,
+    "mid": 37,
+    "p95": 144,
+    "white": 160,
+    "crushed": 19.7,
+    "clipped": 0.1,
+    "sat": 0.13,
+    "chroma": 12.1,
+    "mono": false,
+    "warm": 9,
+    "cast": [
+     55,
+     47,
+     46
+    ],
+    "tone": [
+     [
+      8.5,
+      -4.6
+     ],
+     [
+      7.9,
+      -0.5
+     ],
+     null
+    ],
+    "sigma": 0.15,
+    "sigmaC": 0.08,
+    "sharpLines": 1078,
+    "detail": 3.23,
+    "dof": 5.9,
+    "vignette": -18,
+    "flat": 16
+   },
+   "tags": [
+    "washed out",
+    "live motion"
+   ]
+  },
+  {
+   "n": 64,
+   "from": 47.52,
+   "to": 48.4,
+   "length": 0.88,
+   "frames": 22,
+   "energy": 1.42,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 123,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     955
+    ],
+    "aspect": 2,
+    "black": 0,
+    "p5": 0,
+    "mid": 14,
+    "p95": 176,
+    "white": 180,
+    "crushed": 31.7,
+    "clipped": 0.3,
+    "sat": 0.14,
+    "chroma": 18.6,
+    "mono": false,
+    "warm": 9,
+    "cast": [
+     70,
+     56,
+     61
+    ],
+    "tone": [
+     [
+      11.8,
+      -3.1
+     ],
+     [
+      2.9,
+      -22
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0,
+    "sharpLines": 955,
+    "detail": 4.9,
+    "dof": 16.3,
+    "vignette": 166,
+    "flat": 23
+   },
+   "tags": [
+    "washed out",
+    "letterbox 2:1",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 65,
+   "from": 48.4,
+   "to": 48.88,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 2.44,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 51,
+    "p95": 155,
+    "white": 155,
+    "crushed": 12.6,
+    "clipped": 0.1,
+    "sat": 0.18,
+    "chroma": 24.6,
+    "mono": false,
+    "warm": 6.7,
+    "cast": [
+     87,
+     69,
+     80
+    ],
+    "tone": [
+     [
+      13.8,
+      -3.4
+     ],
+     [
+      -3.9,
+      -29.5
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0,
+    "sharpLines": 1078,
+    "detail": 2.71,
+    "dof": 9,
+    "vignette": -4,
+    "flat": 33
+   },
+   "tags": [
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 66,
+   "from": 48.88,
+   "to": 49.64,
+   "length": 0.76,
+   "frames": 19,
+   "energy": 3.12,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 3,
+    "p5": 4,
+    "mid": 18,
+    "p95": 96,
+    "white": 151,
+    "crushed": 26.6,
+    "clipped": 0.2,
+    "sat": 0.49,
+    "chroma": 68.2,
+    "mono": false,
+    "warm": 67.3,
+    "cast": [
+     77,
+     26,
+     9
+    ],
+    "tone": [
+     [
+      39.4,
+      -12.1
+     ],
+     [
+      168.1,
+      -32.9
+     ],
+     null
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 5.09,
+    "dof": 17,
+    "vignette": 8,
+    "flat": 35
+   },
+   "tags": [
+    "crushed blacks",
+    "warm",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 67,
+   "from": 49.64,
+   "to": 50.08,
+   "length": 0.44,
+   "frames": 11,
+   "energy": 0.06,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0,
+   "repeats": 0,
+   "motion": "held still",
+   "m": {
+    "bars": {
+     "top": 360,
+     "bottom": 360,
+     "left": 639,
+     "right": 639,
+     "colour": "black"
+    },
+    "picture": [
+     638,
+     358
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 0,
+    "p95": 0,
+    "white": 114,
+    "crushed": 98.7,
+    "clipped": 0.4,
+    "sat": 0,
+    "chroma": 0.1,
+    "mono": true,
+    "warm": 0,
+    "cast": [
+     2,
+     2,
+     2
+    ],
+    "tone": [
+     [
+      0,
+      0
+     ],
+     null,
+     null
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 358,
+    "detail": 4.12,
+    "dof": 13.7,
+    "vignette": 59,
+    "flat": 99
+   },
+   "tags": [
+    "black and white",
+    "thin border",
+    "soft, about 358 lines",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "held still"
+   ]
+  },
+  {
+   "n": 68,
+   "from": 50.08,
+   "to": 50.52,
+   "length": 0.44,
+   "frames": 11,
+   "energy": 5.65,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1.03,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 13,
+    "p5": 20,
+    "mid": 52,
+    "p95": 72,
+    "white": 82,
+    "crushed": 0,
+    "clipped": 0.1,
+    "sat": 0.9,
+    "chroma": 90.3,
+    "mono": false,
+    "warm": 89.7,
+    "cast": [
+     97,
+     41,
+     7
+    ],
+    "tone": [
+     [
+      88,
+      -11.2
+     ],
+     [
+      119.9,
+      -8.9
+     ],
+     null
+    ],
+    "sigma": 0.27,
+    "sigmaC": 0.13,
+    "sharpLines": 1078,
+    "detail": 2.73,
+    "dof": 3.9,
+    "vignette": 26,
+    "flat": 12
+   },
+   "tags": [
+    "vivid",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 69,
+   "from": 50.52,
+   "to": 51.28,
+   "length": 0.76,
+   "frames": 19,
+   "energy": 15.5,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 23,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     1055
+    ],
+    "aspect": 1.78,
+    "black": 9,
+    "p5": 11,
+    "mid": 28,
+    "p95": 121,
+    "white": 160,
+    "crushed": 0.1,
+    "clipped": 0.2,
+    "sat": 0.07,
+    "chroma": 9.6,
+    "mono": false,
+    "warm": 9.3,
+    "cast": [
+     50,
+     42,
+     41
+    ],
+    "tone": [
+     [
+      6.1,
+      -3.3
+     ],
+     [
+      19.4,
+      -5.1
+     ],
+     null
+    ],
+    "sigma": 0.21,
+    "sigmaC": 0.06,
+    "sharpLines": 1078,
+    "detail": 6.65,
+    "dof": 7.8,
+    "vignette": 9,
+    "flat": 11
+   },
+   "tags": [
+    "washed out",
+    "thin border",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 70,
+   "from": 51.28,
+   "to": 52.36,
+   "length": 1.08,
+   "frames": 27,
+   "energy": 3.46,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 64,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     1014
+    ],
+    "aspect": 1.89,
+    "black": 4,
+    "p5": 6,
+    "mid": 32,
+    "p95": 205,
+    "white": 220,
+    "crushed": 4.1,
+    "clipped": 0.1,
+    "sat": 0.41,
+    "chroma": 50,
+    "mono": false,
+    "warm": 50.7,
+    "cast": [
+     83,
+     51,
+     33
+    ],
+    "tone": [
+     [
+      36,
+      -7.5
+     ],
+     [
+      115,
+      -9.4
+     ],
+     [
+      37.2,
+      -0.9
+     ]
+    ],
+    "sigma": 0.1,
+    "sigmaC": 0.08,
+    "sharpLines": 1014,
+    "detail": 5.97,
+    "dof": 2.7,
+    "vignette": 44,
+    "flat": 13
+   },
+   "tags": [
+    "thin border",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 71,
+   "from": 52.36,
+   "to": 52.84,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 5.88,
+   "rigid": 0,
+   "pan": [
+    -299,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.71,
+    "black": 1,
+    "p5": 2,
+    "mid": 20,
+    "p95": 122,
+    "white": 137,
+    "crushed": 16.4,
+    "clipped": 0.1,
+    "sat": 0.18,
+    "chroma": 17.8,
+    "mono": false,
+    "warm": 16,
+    "cast": [
+     47,
+     35,
+     33
+    ],
+    "tone": [
+     [
+      10.3,
+      -4.4
+     ],
+     [
+      32.5,
+      -7.7
+     ],
+     null
+    ],
+    "sigma": 0.07,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 2.61,
+    "dof": 8.7,
+    "vignette": 28,
+    "flat": 18
+   },
+   "tags": [
+    "warm",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 72,
+   "from": 52.84,
+   "to": 53.56,
+   "length": 0.72,
+   "frames": 18,
+   "energy": 10.1,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 226,
+     "right": 479,
+     "colour": "black"
+    },
+    "picture": [
+     1211,
+     1078
+    ],
+    "aspect": 1.12,
+    "black": 9,
+    "p5": 9,
+    "mid": 14,
+    "p95": 117,
+    "white": 178,
+    "crushed": 0,
+    "clipped": 0.3,
+    "sat": 0.28,
+    "chroma": 38,
+    "mono": false,
+    "warm": -32,
+    "cast": [
+     19,
+     44,
+     56
+    ],
+    "tone": [
+     [
+      -18.6,
+      0.7
+     ],
+     [
+      -95.4,
+      35.8
+     ],
+     [
+      -2.2,
+      -0.7
+     ]
+    ],
+    "sigma": 0.31,
+    "sigmaC": 0.3,
+    "sharpLines": 1078,
+    "detail": 4.28,
+    "dof": 14.3,
+    "vignette": 42,
+    "flat": 44
+   },
+   "tags": [
+    "pillarbox 1.12:1",
+    "cool",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 73,
+   "from": 53.56,
+   "to": 54,
+   "length": 0.44,
+   "frames": 11,
+   "energy": 3.35,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 360,
+     "bottom": 360,
+     "left": 639,
+     "right": 639,
+     "colour": "black"
+    },
+    "picture": [
+     638,
+     358
+    ],
+    "aspect": 1.78,
+    "black": 7,
+    "p5": 9,
+    "mid": 10,
+    "p95": 17,
+    "white": 247,
+    "crushed": 0.1,
+    "clipped": 0.8,
+    "sat": 0,
+    "chroma": 5.9,
+    "mono": true,
+    "warm": -8.7,
+    "cast": [
+     17,
+     17,
+     22
+    ],
+    "tone": [
+     [
+      -4.8,
+      -1.7
+     ],
+     null,
+     null
+    ],
+    "sigma": 0.05,
+    "sigmaC": 0.02,
+    "sharpLines": 358,
+    "detail": 6.77,
+    "dof": 22.6,
+    "vignette": 1,
+    "flat": 76
+   },
+   "tags": [
+    "black and white",
+    "thin border",
+    "soft, about 358 lines",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 74,
+   "from": 54,
+   "to": 54.12,
+   "length": 0.12,
+   "frames": 3,
+   "energy": 69.07,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 235,
+     "right": 469,
+     "colour": "black"
+    },
+    "picture": [
+     1212,
+     1078
+    ],
+    "aspect": 1.12,
+    "black": 10,
+    "p5": 10,
+    "mid": 19,
+    "p95": 111,
+    "white": 143,
+    "crushed": 0,
+    "clipped": 0.2,
+    "sat": 0.29,
+    "chroma": 39.9,
+    "mono": false,
+    "warm": -39,
+    "cast": [
+     17,
+     44,
+     56
+    ],
+    "tone": [
+     [
+      -24.2,
+      2.4
+     ],
+     [
+      -92.8,
+      24
+     ],
+     null
+    ],
+    "sigma": 0.2,
+    "sigmaC": 0.16,
+    "sharpLines": 1078,
+    "detail": 5.73,
+    "dof": 19.1,
+    "vignette": 7,
+    "flat": 34
+   },
+   "tags": [
+    "pillarbox 1.12:1",
+    "cool",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 75,
+   "from": 54.12,
+   "to": 54.8,
+   "length": 0.68,
+   "frames": 17,
+   "energy": 10.01,
+   "rigid": 0,
+   "pan": [
+    299,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 3,
+    "p5": 4,
+    "mid": 43,
+    "p95": 128,
+    "white": 158,
+    "crushed": 10.7,
+    "clipped": 0.1,
+    "sat": 0.17,
+    "chroma": 15.9,
+    "mono": false,
+    "warm": 3,
+    "cast": [
+     51,
+     50,
+     48
+    ],
+    "tone": [
+     [
+      0.8,
+      0.2
+     ],
+     [
+      10.8,
+      0.1
+     ],
+     null
+    ],
+    "sigma": 0.2,
+    "sigmaC": 0.08,
+    "sharpLines": 1078,
+    "detail": 2.85,
+    "dof": 6.8,
+    "vignette": -36,
+    "flat": 12
+   },
+   "tags": [
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 76,
+   "from": 54.8,
+   "to": 55.32,
+   "length": 0.52,
+   "frames": 13,
+   "energy": 4.98,
+   "rigid": 0.58,
+   "pan": [
+    -299,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "camera move with motion inside",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 386,
+     "right": 551,
+     "colour": "black"
+    },
+    "picture": [
+     979,
+     1078
+    ],
+    "aspect": 0.91,
+    "black": 4,
+    "p5": 4,
+    "mid": 17,
+    "p95": 138,
+    "white": 150,
+    "crushed": 31,
+    "clipped": 0.2,
+    "sat": 0.33,
+    "chroma": 31.4,
+    "mono": false,
+    "warm": 2.7,
+    "cast": [
+     49,
+     33,
+     46
+    ],
+    "tone": [
+     [
+      -11.3,
+      -13.1
+     ],
+     [
+      55.7,
+      -19.5
+     ],
+     null
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 3.28,
+    "dof": 10.9,
+    "vignette": 98,
+    "flat": 32
+   },
+   "tags": [
+    "pillarbox 0.91:1",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "camera move with motion inside"
+   ]
+  },
+  {
+   "n": 77,
+   "from": 55.32,
+   "to": 55.8,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 2.96,
+   "rigid": 0.18,
+   "pan": [
+    0,
+    299
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 6,
+    "mid": 135,
+    "p95": 145,
+    "white": 154,
+    "crushed": 3.9,
+    "clipped": 0.2,
+    "sat": 0.16,
+    "chroma": 20.9,
+    "mono": false,
+    "warm": 20.3,
+    "cast": [
+     122,
+     110,
+     101
+    ],
+    "tone": [
+     [
+      9.5,
+      -4
+     ],
+     [
+      22.7,
+      -0.9
+     ],
+     null
+    ],
+    "sigma": 0.19,
+    "sigmaC": 0.07,
+    "sharpLines": 1078,
+    "detail": 2.82,
+    "dof": 5.7,
+    "vignette": -7,
+    "flat": 24
+   },
+   "tags": [
+    "warm",
+    "live motion"
+   ]
+  },
+  {
+   "n": 78,
+   "from": 55.8,
+   "to": 56.28,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 1.96,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0.9921,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 80,
+     "bottom": 0,
+     "left": 639,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1277,
+     998
+    ],
+    "aspect": 1.27,
+    "black": 0,
+    "p5": 0,
+    "mid": 5,
+    "p95": 92,
+    "white": 139,
+    "crushed": 52,
+    "clipped": 0.1,
+    "sat": 0.17,
+    "chroma": 18.1,
+    "mono": false,
+    "warm": 6.7,
+    "cast": [
+     16,
+     21,
+     9
+    ],
+    "tone": [
+     [
+      3.7,
+      10
+     ],
+     [
+      46.4,
+      -9
+     ],
+     null
+    ],
+    "sigma": 0.1,
+    "sigmaC": 0.06,
+    "sharpLines": 503,
+    "detail": 0.96,
+    "dof": 3.2,
+    "vignette": -3,
+    "flat": 41
+   },
+   "tags": [
+    "pillarbox 1.27:1",
+    "about 503 lines",
+    "crushed blacks",
+    "green shadows",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 79,
+   "from": 56.28,
+   "to": 56.96,
+   "length": 0.68,
+   "frames": 17,
+   "energy": 1.98,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 3,
+    "p5": 14,
+    "mid": 79,
+    "p95": 162,
+    "white": 168,
+    "crushed": 2.2,
+    "clipped": 0.1,
+    "sat": 0.39,
+    "chroma": 44.1,
+    "mono": false,
+    "warm": 22,
+    "cast": [
+     93,
+     86,
+     71
+    ],
+    "tone": [
+     [
+      33.2,
+      -3.8
+     ],
+     [
+      14.9,
+      9.9
+     ],
+     null
+    ],
+    "sigma": 0.21,
+    "sigmaC": 0.08,
+    "sharpLines": 1078,
+    "detail": 4.91,
+    "dof": 3.8,
+    "vignette": -5,
+    "flat": 5
+   },
+   "tags": [
+    "warm",
+    "live motion"
+   ]
+  },
+  {
+   "n": 80,
+   "from": 56.96,
+   "to": 58.2,
+   "length": 1.24,
+   "frames": 31,
+   "energy": 19.54,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1.008,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 12,
+    "p5": 16,
+    "mid": 35,
+    "p95": 189,
+    "white": 196,
+    "crushed": 0,
+    "clipped": 0.2,
+    "sat": 0.06,
+    "chroma": 7.7,
+    "mono": false,
+    "warm": -2.7,
+    "cast": [
+     68,
+     69,
+     71
+    ],
+    "tone": [
+     [
+      -3.9,
+      -1.4
+     ],
+     [
+      0.4,
+      0.8
+     ],
+     [
+      3.5,
+      0.6
+     ]
+    ],
+    "sigma": 0.14,
+    "sigmaC": 0.07,
+    "sharpLines": 1078,
+    "detail": 5.84,
+    "dof": 2.4,
+    "vignette": 1,
+    "flat": 17
+   },
+   "tags": [
+    "washed out",
+    "live motion"
+   ]
+  },
+  {
+   "n": 81,
+   "from": 58.2,
+   "to": 59.2,
+   "length": 1,
+   "frames": 25,
+   "energy": 2.32,
+   "rigid": 0.04,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 5,
+    "mid": 55,
+    "p95": 152,
+    "white": 153,
+    "crushed": 5.1,
+    "clipped": 0.1,
+    "sat": 0.19,
+    "chroma": 24.3,
+    "mono": false,
+    "warm": 7.3,
+    "cast": [
+     93,
+     76,
+     86
+    ],
+    "tone": [
+     [
+      13.6,
+      -2.3
+     ],
+     [
+      -2.7,
+      -26
+     ],
+     null
+    ],
+    "sigma": 0.05,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 2.08,
+    "dof": 5.2,
+    "vignette": -28,
+    "flat": 33
+   },
+   "tags": [
+    "live motion"
+   ]
+  },
+  {
+   "n": 82,
+   "from": 59.2,
+   "to": 59.96,
+   "length": 0.76,
+   "frames": 19,
+   "energy": 5.32,
+   "rigid": 0.22,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 19,
+    "p5": 28,
+    "mid": 102,
+    "p95": 170,
+    "white": 173,
+    "crushed": 0,
+    "clipped": 0.1,
+    "sat": 0.13,
+    "chroma": 16.7,
+    "mono": false,
+    "warm": 15.7,
+    "cast": [
+     110,
+     102,
+     94
+    ],
+    "tone": [
+     [
+      6.1,
+      -3.9
+     ],
+     [
+      20.5,
+      1.1
+     ],
+     null
+    ],
+    "sigma": 0.04,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 2.6,
+    "dof": 4.9,
+    "vignette": -12,
+    "flat": 9
+   },
+   "tags": [
+    "washed out",
+    "warm",
+    "live motion"
+   ]
+  },
+  {
+   "n": 83,
+   "from": 59.96,
+   "to": 60.56,
+   "length": 0.6,
+   "frames": 15,
+   "energy": 2.09,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 6,
+    "p5": 14,
+    "mid": 103,
+    "p95": 133,
+    "white": 139,
+    "crushed": 0.7,
+    "clipped": 0.1,
+    "sat": 0.08,
+    "chroma": 9,
+    "mono": false,
+    "warm": -3,
+    "cast": [
+     98,
+     96,
+     101
+    ],
+    "tone": [
+     [
+      -3.1,
+      -4.5
+     ],
+     [
+      -3.2,
+      -3.1
+     ],
+     null
+    ],
+    "sigma": 0.29,
+    "sigmaC": 0.09,
+    "sharpLines": 1078,
+    "detail": 2.59,
+    "dof": 4.2,
+    "vignette": -13,
+    "flat": 24
+   },
+   "tags": [
+    "washed out",
+    "live motion"
+   ]
+  },
+  {
+   "n": 84,
+   "from": 60.56,
+   "to": 61.44,
+   "length": 0.88,
+   "frames": 22,
+   "energy": 1.86,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 38,
+    "p5": 48,
+    "mid": 104,
+    "p95": 131,
+    "white": 134,
+    "crushed": 0.4,
+    "clipped": 0.1,
+    "sat": 0.12,
+    "chroma": 11.4,
+    "mono": false,
+    "warm": -5.3,
+    "cast": [
+     100,
+     100,
+     105
+    ],
+    "tone": [
+     [
+      -16.3,
+      -4.8
+     ],
+     [
+      -3.7,
+      -1.6
+     ],
+     null
+    ],
+    "sigma": 0.26,
+    "sigmaC": 0.09,
+    "sharpLines": 1078,
+    "detail": 1.57,
+    "dof": 2.7,
+    "vignette": 61,
+    "flat": 10
+   },
+   "tags": [
+    "washed out",
+    "lifted blacks",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 85,
+   "from": 61.44,
+   "to": 62.32,
+   "length": 0.88,
+   "frames": 22,
+   "energy": 1,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 360,
+     "bottom": 355,
+     "left": 415,
+     "right": 428,
+     "colour": "black"
+    },
+    "picture": [
+     1073,
+     363
+    ],
+    "aspect": 2.96,
+    "black": 0,
+    "p5": 0,
+    "mid": 0,
+    "p95": 197,
+    "white": 250,
+    "crushed": 66.7,
+    "clipped": 1.1,
+    "sat": 0.03,
+    "chroma": 5.4,
+    "mono": false,
+    "warm": 0,
+    "cast": [
+     52,
+     51,
+     52
+    ],
+    "tone": [
+     [
+      -0.3,
+      -0.9
+     ],
+     [
+      3.3,
+      -0.1
+     ],
+     [
+      2.7,
+      -1.1
+     ]
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0.06,
+    "sharpLines": 365,
+    "detail": 7.65,
+    "dof": 3.2,
+    "vignette": 128,
+    "flat": 65
+   },
+   "tags": [
+    "washed out",
+    "letterbox 2.96:1",
+    "soft, about 365 lines",
+    "crushed blacks",
+    "vignette",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 86,
+   "from": 62.32,
+   "to": 63.24,
+   "length": 0.92,
+   "frames": 23,
+   "energy": 1.02,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 48,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     1030
+    ],
+    "aspect": 1.86,
+    "black": 0,
+    "p5": 1,
+    "mid": 3,
+    "p95": 62,
+    "white": 95,
+    "crushed": 63.8,
+    "clipped": 0.1,
+    "sat": 0.06,
+    "chroma": 8.4,
+    "mono": false,
+    "warm": 0.3,
+    "cast": [
+     13,
+     11,
+     12
+    ],
+    "tone": [
+     [
+      -1.5,
+      -2
+     ],
+     [
+      57.7,
+      9.8
+     ],
+     null
+    ],
+    "sigma": 0.26,
+    "sigmaC": 0.2,
+    "sharpLines": 1030,
+    "detail": 1.92,
+    "dof": 4.3,
+    "vignette": 60,
+    "flat": 53
+   },
+   "tags": [
+    "washed out",
+    "thin border",
+    "crushed blacks",
+    "vignette",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 87,
+   "from": 63.24,
+   "to": 64.48,
+   "length": 1.24,
+   "frames": 31,
+   "energy": 2.59,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 81,
+     "bottom": 0,
+     "left": 163,
+     "right": 175,
+     "colour": "black"
+    },
+    "picture": [
+     1578,
+     997
+    ],
+    "aspect": 1.58,
+    "black": 1,
+    "p5": 1,
+    "mid": 8,
+    "p95": 140,
+    "white": 151,
+    "crushed": 43,
+    "clipped": 0.2,
+    "sat": 0.15,
+    "chroma": 18.6,
+    "mono": false,
+    "warm": -2.3,
+    "cast": [
+     16,
+     33,
+     18
+    ],
+    "tone": [
+     [
+      -1,
+      11
+     ],
+     [
+      -13.7,
+      50.9
+     ],
+     null
+    ],
+    "sigma": 0.34,
+    "sigmaC": 0.24,
+    "sharpLines": 997,
+    "detail": 5.53,
+    "dof": 3.8,
+    "vignette": 121,
+    "flat": 34
+   },
+   "tags": [
+    "pillarbox 1.58:1",
+    "crushed blacks",
+    "green shadows",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 88,
+   "from": 64.48,
+   "to": 65.96,
+   "length": 1.48,
+   "frames": 37,
+   "energy": 1.7,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 7,
+    "mid": 30,
+    "p95": 121,
+    "white": 142,
+    "crushed": 2.1,
+    "clipped": 0.1,
+    "sat": 0.19,
+    "chroma": 23,
+    "mono": false,
+    "warm": 13.3,
+    "cast": [
+     48,
+     40,
+     34
+    ],
+    "tone": [
+     [
+      7.7,
+      -0.9
+     ],
+     [
+      42.7,
+      -3.6
+     ],
+     null
+    ],
+    "sigma": 0.1,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 1.86,
+    "dof": 5.5,
+    "vignette": 52,
+    "flat": 17
+   },
+   "tags": [
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 89,
+   "from": 65.96,
+   "to": 66.64,
+   "length": 0.68,
+   "frames": 17,
+   "energy": 2.8,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 1,
+    "p5": 4,
+    "mid": 71,
+    "p95": 138,
+    "white": 183,
+    "crushed": 9.3,
+    "clipped": 0.1,
+    "sat": 0.27,
+    "chroma": 25.9,
+    "mono": false,
+    "warm": 19,
+    "cast": [
+     74,
+     62,
+     55
+    ],
+    "tone": [
+     [
+      10.3,
+      -2.9
+     ],
+     [
+      27.8,
+      -1.3
+     ],
+     null
+    ],
+    "sigma": 0.26,
+    "sigmaC": 0.12,
+    "sharpLines": 1078,
+    "detail": 3.34,
+    "dof": 3,
+    "vignette": -17,
+    "flat": 10
+   },
+   "tags": [
+    "warm",
+    "live motion"
+   ]
+  },
+  {
+   "n": 90,
+   "from": 66.64,
+   "to": 67.52,
+   "length": 0.88,
+   "frames": 22,
+   "energy": 3.06,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 4,
+    "mid": 80,
+    "p95": 140,
+    "white": 144,
+    "crushed": 5.8,
+    "clipped": 0.1,
+    "sat": 0.16,
+    "chroma": 19.8,
+    "mono": false,
+    "warm": 12.3,
+    "cast": [
+     83,
+     75,
+     70
+    ],
+    "tone": [
+     [
+      -1.4,
+      -3.8
+     ],
+     [
+      24.1,
+      -0.1
+     ],
+     null
+    ],
+    "sigma": 0.17,
+    "sigmaC": 0.07,
+    "sharpLines": 1078,
+    "detail": 2.69,
+    "dof": 7.6,
+    "vignette": 33,
+    "flat": 9
+   },
+   "tags": [
+    "warm",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 91,
+   "from": 67.52,
+   "to": 68.48,
+   "length": 0.96,
+   "frames": 24,
+   "energy": 1.31,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 38,
+     "bottom": 0,
+     "left": 45,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1871,
+     1040
+    ],
+    "aspect": 1.8,
+    "black": 0,
+    "p5": 0,
+    "mid": 2,
+    "p95": 84,
+    "white": 149,
+    "crushed": 76.6,
+    "clipped": 0.2,
+    "sat": 0.04,
+    "chroma": 7.5,
+    "mono": false,
+    "warm": -3.3,
+    "cast": [
+     16,
+     11,
+     12
+    ],
+    "tone": [
+     [
+      2.2,
+      -2.8
+     ],
+     [
+      39.5,
+      -12.5
+     ],
+     null
+    ],
+    "sigma": 0.2,
+    "sigmaC": 0.1,
+    "sharpLines": 1036,
+    "detail": 5.2,
+    "dof": 17.3,
+    "vignette": 31,
+    "flat": 65
+   },
+   "tags": [
+    "washed out",
+    "thin border",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 92,
+   "from": 68.48,
+   "to": 69.08,
+   "length": 0.6,
+   "frames": 15,
+   "energy": 0.99,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 44,
+     "bottom": 0,
+     "left": 555,
+     "right": 423,
+     "colour": "black"
+    },
+    "picture": [
+     938,
+     1034
+    ],
+    "aspect": 0.91,
+    "black": 8,
+    "p5": 8,
+    "mid": 53,
+    "p95": 125,
+    "white": 143,
+    "crushed": 0,
+    "clipped": 0.3,
+    "sat": 0.22,
+    "chroma": 21.3,
+    "mono": false,
+    "warm": -10,
+    "cast": [
+     45,
+     50,
+     55
+    ],
+    "tone": [
+     [
+      -15.1,
+      1.5
+     ],
+     [
+      6.1,
+      -4
+     ],
+     null
+    ],
+    "sigma": 0.26,
+    "sigmaC": 0.09,
+    "sharpLines": 1034,
+    "detail": 2.89,
+    "dof": 9.6,
+    "vignette": 54,
+    "flat": 39
+   },
+   "tags": [
+    "pillarbox 0.91:1",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 93,
+   "from": 69.08,
+   "to": 69.24,
+   "length": 0.16,
+   "frames": 4,
+   "energy": 1.62,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 269,
+     "left": 0,
+     "right": 128,
+     "colour": "black"
+    },
+    "picture": [
+     1788,
+     809
+    ],
+    "aspect": 2.21,
+    "black": 5,
+    "p5": 6,
+    "mid": 17,
+    "p95": 131,
+    "white": 154,
+    "crushed": 3.5,
+    "clipped": 0.3,
+    "sat": 0.07,
+    "chroma": 20.4,
+    "mono": false,
+    "warm": -20,
+    "cast": [
+     25,
+     32,
+     45
+    ],
+    "tone": [
+     [
+      -17.4,
+      -1.8
+     ],
+     [
+      -35.9,
+      -7.9
+     ],
+     null
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 809,
+    "detail": 5.17,
+    "dof": 17.2,
+    "vignette": 36,
+    "flat": 35
+   },
+   "tags": [
+    "washed out",
+    "letterbox 2.21:1",
+    "cool",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 94,
+   "from": 69.24,
+   "to": 69.76,
+   "length": 0.52,
+   "frames": 13,
+   "energy": 1.23,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 270,
+     "left": 0,
+     "right": 575,
+     "colour": "black"
+    },
+    "picture": [
+     1341,
+     808
+    ],
+    "aspect": 1.7,
+    "black": 6,
+    "p5": 8,
+    "mid": 17,
+    "p95": 30,
+    "white": 159,
+    "crushed": 0.6,
+    "clipped": 0.1,
+    "sat": 0.02,
+    "chroma": 19.1,
+    "mono": false,
+    "warm": -17.3,
+    "cast": [
+     13,
+     20,
+     30
+    ],
+    "tone": [
+     [
+      -17.5,
+      -2.1
+     ],
+     [
+      -2.2,
+      7.2
+     ],
+     null
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 808,
+    "detail": 2.95,
+    "dof": 9.8,
+    "vignette": 12,
+    "flat": 47
+   },
+   "tags": [
+    "washed out",
+    "thin border",
+    "cool",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 95,
+   "from": 69.76,
+   "to": 70.88,
+   "length": 1.12,
+   "frames": 28,
+   "energy": 1.04,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 1,
+    "p5": 2,
+    "mid": 18,
+    "p95": 170,
+    "white": 172,
+    "crushed": 24.3,
+    "clipped": 0.2,
+    "sat": 0.13,
+    "chroma": 14.3,
+    "mono": false,
+    "warm": 5.3,
+    "cast": [
+     53,
+     47,
+     48
+    ],
+    "tone": [
+     [
+      6.6,
+      -1.7
+     ],
+     [
+      1.9,
+      -9.9
+     ],
+     null
+    ],
+    "sigma": 0.1,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 3.42,
+    "dof": 11.4,
+    "vignette": -56,
+    "flat": 28
+   },
+   "tags": [
+    "washed out",
+    "crushed blacks",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 96,
+   "from": 70.88,
+   "to": 72,
+   "length": 1.12,
+   "frames": 28,
+   "energy": 1.71,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 5,
+    "p5": 7,
+    "mid": 46,
+    "p95": 108,
+    "white": 152,
+    "crushed": 1.6,
+    "clipped": 0.1,
+    "sat": 0.53,
+    "chroma": 62.4,
+    "mono": false,
+    "warm": -59,
+    "cast": [
+     36,
+     47,
+     95
+    ],
+    "tone": [
+     [
+      -60.9,
+      -18.8
+     ],
+     [
+      -52.4,
+      -18.2
+     ],
+     null
+    ],
+    "sigma": 0.04,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 4.41,
+    "dof": 8.9,
+    "vignette": -3,
+    "flat": 26
+   },
+   "tags": [
+    "vivid",
+    "cool",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 97,
+   "from": 72,
+   "to": 72.36,
+   "length": 0.36,
+   "frames": 9,
+   "energy": 7.71,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 56,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     1022
+    ],
+    "aspect": 1.81,
+    "black": 2,
+    "p5": 3,
+    "mid": 9,
+    "p95": 194,
+    "white": 196,
+    "crushed": 41.8,
+    "clipped": 0.1,
+    "sat": 0.14,
+    "chroma": 19.9,
+    "mono": false,
+    "warm": 20.7,
+    "cast": [
+     65,
+     48,
+     47
+    ],
+    "tone": [
+     [
+      13.6,
+      -7.4
+     ],
+     [
+      38.9,
+      -12.7
+     ],
+     [
+      11.7,
+      -2.3
+     ]
+    ],
+    "sigma": 0.1,
+    "sigmaC": 0.1,
+    "sharpLines": 1059,
+    "detail": 5.37,
+    "dof": 3.2,
+    "vignette": 77,
+    "flat": 42
+   },
+   "tags": [
+    "washed out",
+    "thin border",
+    "crushed blacks",
+    "warm",
+    "vignette",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 98,
+   "from": 72.36,
+   "to": 72.8,
+   "length": 0.44,
+   "frames": 11,
+   "energy": 14.14,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 34,
+    "p5": 45,
+    "mid": 161,
+    "p95": 195,
+    "white": 196,
+    "crushed": 0,
+    "clipped": 0.2,
+    "sat": 0.27,
+    "chroma": 38.9,
+    "mono": false,
+    "warm": 38.3,
+    "cast": [
+     181,
+     158,
+     153
+    ],
+    "tone": [
+     [
+      99.7,
+      -34.1
+     ],
+     [
+      41.7,
+      -13.2
+     ],
+     [
+      7.9,
+      -1.4
+     ]
+    ],
+    "sigma": 0.02,
+    "sigmaC": 0.01,
+    "sharpLines": 539,
+    "detail": 1,
+    "dof": 3.3,
+    "vignette": 60,
+    "flat": 18
+   },
+   "tags": [
+    "about 539 lines",
+    "lifted blacks",
+    "warm",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 99,
+   "from": 72.8,
+   "to": 74.16,
+   "length": 1.36,
+   "frames": 34,
+   "energy": 0.23,
+   "rigid": 0.15,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 360,
+     "bottom": 360,
+     "left": 639,
+     "right": 639,
+     "colour": "black"
+    },
+    "picture": [
+     638,
+     358
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 0,
+    "p95": 181,
+    "white": 253,
+    "crushed": 91.8,
+    "clipped": 2.5,
+    "sat": 0.02,
+    "chroma": 3.3,
+    "mono": false,
+    "warm": 0,
+    "cast": [
+     14,
+     14,
+     14
+    ],
+    "tone": [
+     [
+      -0.3,
+      -0.5
+     ],
+     null,
+     [
+      6.7,
+      5.3
+     ]
+    ],
+    "sigma": 1.09,
+    "sigmaC": 1.85,
+    "sharpLines": 358,
+    "detail": 6.65,
+    "dof": 22.2,
+    "vignette": 51,
+    "flat": 91
+   },
+   "tags": [
+    "washed out",
+    "thin border",
+    "soft, about 358 lines",
+    "colour noise",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 100,
+   "from": 74.16,
+   "to": 74.68,
+   "length": 0.52,
+   "frames": 13,
+   "energy": 9.34,
+   "rigid": 0.17,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 0.9709,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 100,
+     "bottom": 108,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     870
+    ],
+    "aspect": 2.2,
+    "black": 0,
+    "p5": 0,
+    "mid": 253,
+    "p95": 253,
+    "white": 253,
+    "crushed": 16.4,
+    "clipped": 80,
+    "sat": 0.01,
+    "chroma": 1.7,
+    "mono": true,
+    "warm": 0,
+    "cast": [
+     207,
+     207,
+     207
+    ],
+    "tone": [
+     [
+      -0.1,
+      -0.6
+     ],
+     null,
+     [
+      0,
+      0.1
+     ]
+    ],
+    "sigma": 0.42,
+    "sigmaC": 0.51,
+    "sharpLines": 870,
+    "detail": 3.2,
+    "dof": 10.7,
+    "vignette": 1,
+    "flat": 80
+   },
+   "tags": [
+    "black and white",
+    "letterbox 2.2:1",
+    "clipped whites",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 101,
+   "from": 74.68,
+   "to": 75.4,
+   "length": 0.72,
+   "frames": 18,
+   "energy": 1.48,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 8,
+    "p5": 19,
+    "mid": 101,
+    "p95": 140,
+    "white": 154,
+    "crushed": 0.3,
+    "clipped": 0.1,
+    "sat": 0.69,
+    "chroma": 91.6,
+    "mono": false,
+    "warm": -64,
+    "cast": [
+     33,
+     106,
+     97
+    ],
+    "tone": [
+     [
+      7.2,
+      2.7
+     ],
+     [
+      -84.9,
+      52.3
+     ],
+     null
+    ],
+    "sigma": 0.09,
+    "sigmaC": 0.08,
+    "sharpLines": 1078,
+    "detail": 1.42,
+    "dof": 3.5,
+    "vignette": 17,
+    "flat": 37
+   },
+   "tags": [
+    "vivid",
+    "cool",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 102,
+   "from": 75.4,
+   "to": 76.28,
+   "length": 0.88,
+   "frames": 22,
+   "energy": 3.32,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 4,
+    "mid": 89,
+    "p95": 149,
+    "white": 162,
+    "crushed": 6.5,
+    "clipped": 0.1,
+    "sat": 0.12,
+    "chroma": 14.5,
+    "mono": false,
+    "warm": 4,
+    "cast": [
+     87,
+     82,
+     83
+    ],
+    "tone": [
+     [
+      1.1,
+      -3.3
+     ],
+     [
+      5.1,
+      -3
+     ],
+     null
+    ],
+    "sigma": 0.22,
+    "sigmaC": 0.09,
+    "sharpLines": 1078,
+    "detail": 3.7,
+    "dof": 7.9,
+    "vignette": -29,
+    "flat": 6
+   },
+   "tags": [
+    "washed out",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 103,
+   "from": 76.28,
+   "to": 76.92,
+   "length": 0.64,
+   "frames": 16,
+   "energy": 0.8,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 18,
+    "p5": 19,
+    "mid": 25,
+    "p95": 87,
+    "white": 143,
+    "crushed": 0,
+    "clipped": 0.1,
+    "sat": 0.05,
+    "chroma": 10.2,
+    "mono": false,
+    "warm": 0,
+    "cast": [
+     35,
+     33,
+     35
+    ],
+    "tone": [
+     [
+      -2.9,
+      -2.1
+     ],
+     [
+      36.5,
+      -4.8
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0,
+    "sharpLines": 1078,
+    "detail": 2.13,
+    "dof": 7.1,
+    "vignette": 64,
+    "flat": 47
+   },
+   "tags": [
+    "washed out",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 104,
+   "from": 76.92,
+   "to": 77.52,
+   "length": 0.6,
+   "frames": 15,
+   "energy": 1.34,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 102,
+     "right": 70,
+     "colour": "black"
+    },
+    "picture": [
+     1744,
+     1078
+    ],
+    "aspect": 1.62,
+    "black": 5,
+    "p5": 6,
+    "mid": 58,
+    "p95": 152,
+    "white": 158,
+    "crushed": 2.2,
+    "clipped": 0.1,
+    "sat": 0.27,
+    "chroma": 22.4,
+    "mono": false,
+    "warm": -2,
+    "cast": [
+     71,
+     73,
+     73
+    ],
+    "tone": [
+     [
+      -4.3,
+      -3.6
+     ],
+     [
+      1.9,
+      4.8
+     ],
+     null
+    ],
+    "sigma": 0.07,
+    "sigmaC": 0.03,
+    "sharpLines": 1078,
+    "detail": 2.46,
+    "dof": 4.5,
+    "vignette": 85,
+    "flat": 15
+   },
+   "tags": [
+    "thin border",
+    "vignette",
+    "live motion"
+   ]
+  },
+  {
+   "n": 105,
+   "from": 77.52,
+   "to": 78.24,
+   "length": 0.72,
+   "frames": 18,
+   "energy": 2.15,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 6,
+    "p5": 11,
+    "mid": 79,
+    "p95": 165,
+    "white": 167,
+    "crushed": 0.4,
+    "clipped": 0.1,
+    "sat": 0.22,
+    "chroma": 22.5,
+    "mono": false,
+    "warm": 19.7,
+    "cast": [
+     89,
+     77,
+     69
+    ],
+    "tone": [
+     [
+      18.1,
+      -8.3
+     ],
+     [
+      20.7,
+      4.2
+     ],
+     null
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 2.82,
+    "dof": 9.4,
+    "vignette": -23,
+    "flat": 17
+   },
+   "tags": [
+    "warm",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 106,
+   "from": 78.24,
+   "to": 78.84,
+   "length": 0.6,
+   "frames": 15,
+   "energy": 1.22,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 0,
+    "p5": 0,
+    "mid": 5,
+    "p95": 152,
+    "white": 173,
+    "crushed": 52.7,
+    "clipped": 0.1,
+    "sat": 0.06,
+    "chroma": 8.6,
+    "mono": false,
+    "warm": 7,
+    "cast": [
+     26,
+     21,
+     19
+    ],
+    "tone": [
+     [
+      4.8,
+      -2.1
+     ],
+     [
+      28.8,
+      -1.4
+     ],
+     null
+    ],
+    "sigma": 0.13,
+    "sigmaC": 0.09,
+    "sharpLines": 1078,
+    "detail": 2.85,
+    "dof": 9.5,
+    "vignette": 5,
+    "flat": 37
+   },
+   "tags": [
+    "washed out",
+    "crushed blacks",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 107,
+   "from": 78.84,
+   "to": 79.4,
+   "length": 0.56,
+   "frames": 14,
+   "energy": 2.18,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 43,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1873,
+     1078
+    ],
+    "aspect": 1.74,
+    "black": 0,
+    "p5": 1,
+    "mid": 24,
+    "p95": 124,
+    "white": 171,
+    "crushed": 40.3,
+    "clipped": 0.3,
+    "sat": 0.18,
+    "chroma": 18.1,
+    "mono": false,
+    "warm": -16.7,
+    "cast": [
+     27,
+     36,
+     43
+    ],
+    "tone": [
+     [
+      -11.5,
+      -0.3
+     ],
+     [
+      -41.6,
+      7.9
+     ],
+     null
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0.01,
+    "sharpLines": 1078,
+    "detail": 7.08,
+    "dof": 23.6,
+    "vignette": 23,
+    "flat": 39
+   },
+   "tags": [
+    "thin border",
+    "crushed blacks",
+    "cool",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 108,
+   "from": 79.4,
+   "to": 80.36,
+   "length": 0.96,
+   "frames": 24,
+   "energy": 1.72,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 111,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     967
+    ],
+    "aspect": 1.98,
+    "black": 0,
+    "p5": 0,
+    "mid": 4,
+    "p95": 93,
+    "white": 157,
+    "crushed": 55.6,
+    "clipped": 0.2,
+    "sat": 0.15,
+    "chroma": 18.7,
+    "mono": false,
+    "warm": -10.3,
+    "cast": [
+     23,
+     25,
+     33
+    ],
+    "tone": [
+     [
+      -11,
+      -5
+     ],
+     [
+      -8.3,
+      5.6
+     ],
+     null
+    ],
+    "sigma": 0.07,
+    "sigmaC": 0.05,
+    "sharpLines": 967,
+    "detail": 1.77,
+    "dof": 5.9,
+    "vignette": 74,
+    "flat": 44
+   },
+   "tags": [
+    "letterbox 1.98:1",
+    "crushed blacks",
+    "cool",
+    "vignette",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 109,
+   "from": 80.36,
+   "to": 81.64,
+   "length": 1.28,
+   "frames": 32,
+   "energy": 6.03,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 208,
+     "colour": "black"
+    },
+    "picture": [
+     1708,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 4,
+    "p5": 6,
+    "mid": 18,
+    "p95": 94,
+    "white": 100,
+    "crushed": 4.5,
+    "clipped": 0.1,
+    "sat": 0.25,
+    "chroma": 30.6,
+    "mono": false,
+    "warm": -6.7,
+    "cast": [
+     8,
+     17,
+     29
+    ],
+    "tone": [
+     [
+      -21.9,
+      -1.7
+     ],
+     [
+      100.7,
+      16.8
+     ],
+     null
+    ],
+    "sigma": 0.01,
+    "sigmaC": 0,
+    "sharpLines": 1078,
+    "detail": 3.35,
+    "dof": 6.6,
+    "vignette": 54,
+    "flat": 21
+   },
+   "tags": [
+    "thin border",
+    "vignette",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 110,
+   "from": 81.64,
+   "to": 81.8,
+   "length": 0.16,
+   "frames": 4,
+   "energy": 6.79,
+   "rigid": 0,
+   "pan": [
+    0,
+    -599
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 284,
+     "colour": "black"
+    },
+    "picture": [
+     1632,
+     1078
+    ],
+    "aspect": 1.51,
+    "black": 5,
+    "p5": 6,
+    "mid": 23,
+    "p95": 42,
+    "white": 83,
+    "crushed": 5,
+    "clipped": 0,
+    "sat": 0.42,
+    "chroma": 32.6,
+    "mono": false,
+    "warm": -31,
+    "cast": [
+     10,
+     26,
+     41
+    ],
+    "tone": [
+     [
+      -32.6,
+      0.2
+     ],
+     null,
+     null
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 1078,
+    "detail": 1.91,
+    "dof": 6.4,
+    "vignette": -1,
+    "flat": 16
+   },
+   "tags": [
+    "pillarbox 1.51:1",
+    "cool",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 111,
+   "from": 81.8,
+   "to": 82.28,
+   "length": 0.48,
+   "frames": 12,
+   "energy": 1,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 101,
+     "bottom": 179,
+     "left": 0,
+     "right": 71,
+     "colour": "black"
+    },
+    "picture": [
+     1845,
+     798
+    ],
+    "aspect": 2.31,
+    "black": 0,
+    "p5": 0,
+    "mid": 5,
+    "p95": 67,
+    "white": 118,
+    "crushed": 53.9,
+    "clipped": 0.2,
+    "sat": 0.21,
+    "chroma": 25.9,
+    "mono": false,
+    "warm": 5.3,
+    "cast": [
+     29,
+     15,
+     22
+    ],
+    "tone": [
+     [
+      6.6,
+      -10.7
+     ],
+     [
+      28.2,
+      -4
+     ],
+     null
+    ],
+    "sigma": 0.04,
+    "sigmaC": 0.03,
+    "sharpLines": 799,
+    "detail": 2.91,
+    "dof": 9.7,
+    "vignette": 47,
+    "flat": 42
+   },
+   "tags": [
+    "letterbox 2.31:1",
+    "crushed blacks",
+    "vignette",
+    "shallow focus?",
+    "flat background",
+    "live motion"
+   ]
+  },
+  {
+   "n": 112,
+   "from": 82.28,
+   "to": 82.72,
+   "length": 0.44,
+   "frames": 11,
+   "energy": 1.37,
+   "rigid": 0,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0,
+     "colour": null
+    },
+    "picture": [
+     1916,
+     1078
+    ],
+    "aspect": 1.78,
+    "black": 6,
+    "p5": 10,
+    "mid": 87,
+    "p95": 166,
+    "white": 168,
+    "crushed": 0.9,
+    "clipped": 0.2,
+    "sat": 0.21,
+    "chroma": 21.4,
+    "mono": false,
+    "warm": 18.7,
+    "cast": [
+     93,
+     82,
+     75
+    ],
+    "tone": [
+     [
+      18,
+      -8.1
+     ],
+     [
+      19.1,
+      3.6
+     ],
+     null
+    ],
+    "sigma": 0.03,
+    "sigmaC": 0.02,
+    "sharpLines": 1078,
+    "detail": 5.16,
+    "dof": 14.2,
+    "vignette": 18,
+    "flat": 12
+   },
+   "tags": [
+    "warm",
+    "shallow focus?",
+    "live motion"
+   ]
+  },
+  {
+   "n": 113,
+   "from": 82.72,
+   "to": 84.96,
+   "length": 2.24,
+   "frames": 56,
+   "energy": 2.54,
+   "rigid": 0.04,
+   "pan": [
+    0,
+    0
+   ],
+   "zoom": 1,
+   "repeats": 0,
+   "motion": "live motion",
+   "m": {
+    "bars": {
+     "top": 229,
+     "bottom": 252,
+     "left": 0,
+     "right": 0,
+     "colour": "black"
+    },
+    "picture": [
+     1916,
+     597
+    ],
+    "aspect": 3.21,
+    "black": 0,
+    "p5": 11,
+    "mid": 231,
+    "p95": 244,
+    "white": 245,
+    "crushed": 4.8,
+    "clipped": 0,
+    "sat": 0.03,
+    "chroma": 6.5,
+    "mono": false,
+    "warm": 6.3,
+    "cast": [
+     221,
+     215,
+     214
+    ],
+    "tone": [
+     [
+      1.5,
+      -1.1
+     ],
+     null,
+     [
+      6.7,
+      -2.3
+     ]
+    ],
+    "sigma": 0,
+    "sigmaC": 0,
+    "sharpLines": 597,
+    "detail": 5.22,
+    "dof": 17.4,
+    "vignette": -23,
+    "flat": 27
+   },
+   "tags": [
+    "washed out",
+    "letterbox 3.21:1",
+    "shallow focus?",
+    "live motion"
+   ]
+  }
+ ]
+}

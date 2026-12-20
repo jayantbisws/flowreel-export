@@ -1,0 +1,14 @@
+// Looks at one world: node look.mjs city out.png '{"1":[...]}' [scale] [spp]
+import { openGpu } from '../../../engine/gpu.mjs'; import * as Fin from './finish.js'; import { writeFileSync } from 'node:fs'; import { createRequire } from 'node:module';
+const { createCanvas } = createRequire('/home/jb/motion-work/flowreel/x.js')('@napi-rs/canvas');
+export async function looker(code, scale = 0.5, before = null) {
+  const G = await openGpu(), W = 1080 * scale, H = 1920 * scale, acc = G.storage(W * H * 16), out = G.storage(W * H * 4), ub = G.uniforms(), hdr = G.target(W, H), lv = [1, 2, 3, 4, 5, 6].map((k) => [Math.ceil(W >> k), Math.ceil(H >> k)]), dn = lv.map(([w, h]) => G.target(w, h)), up = lv.map(([w, h]) => G.target(w, h));
+  const extra = before ? await before(G) : null, world = await G.shader(code), res = await G.shader(Fin.RESOLVE), light = await G.shader(Fin.LIGHT), smo = await G.shader(Fin.SMOOTH), join = await G.shader(Fin.JOIN), guide = G.storage(W * H * 48), ta = G.target(W, H), tb = G.target(W, H), ub2 = [1, 2, 4, 8].map(() => G.uniforms()), down = await G.shader(Fin.DOWN), upS = await G.shader(Fin.UP), grade = await G.shader(Fin.GRADE), g8 = (x) => Math.ceil(x / 8);
+  return async (p, file, { t = 0, frame = 1, spp = 32, per = 8, shutter = 0.5 / 24 } = {}) => {
+    const u = new Float32Array(256), put = (k) => { u.set([W, H, t, frame, per, k, shutter, scale]); for (const [i, v] of Object.entries(p)) if (i !== 'guide') u.set(v, 8 + 4 * i); G.device.queue.writeBuffer(ub, 0, u); }, t0 = Date.now();
+    for (let k = 0; k * per < spp; k++) { put(k); const e = G.device.createCommandEncoder(); if (k === 0) extra?.run(e, ub); world(e, ub, { 1: acc, ...(p.guide ? { 4: guide } : {}), ...(extra?.binds || {}) }, g8(W), g8(H)); G.device.queue.submit([e.finish()]); await G.done(); }
+    const t1 = Date.now(), e = G.device.createCommandEncoder(); if (p.guide) { light(e, ub, { 1: guide, 2: ta }, g8(W), g8(H)); [1, 2, 4, 8].forEach((st, i) => { u.set([st, spp, 1.6 / (1 + i * 0.5), 0], 8 + 4 * 43); G.device.queue.writeBuffer(ub2[i], 0, u); smo(e, ub2[i], { 1: guide, 2: i % 2 ? tb : ta, 3: i % 2 ? ta : tb }, g8(W), g8(H)); }); join(e, ub, { 1: acc, 2: guide, 3: ta, 4: hdr }, g8(W), g8(H)); } else res(e, ub, { 1: acc, 2: hdr }, g8(W), g8(H)); dn.forEach((d, i) => down(e, ub, { 1: i ? dn[i - 1] : hdr, 2: d, 3: G.smooth }, g8(lv[i][0]), g8(lv[i][1])));
+    for (let i = lv.length - 2; i >= 0; i--) upS(e, ub, { 1: i === lv.length - 2 ? dn[i + 1] : up[i + 1], 2: up[i], 3: G.smooth, 4: dn[i] }, g8(lv[i][0]), g8(lv[i][1])); grade(e, ub, { 1: hdr, 2: up[0], 3: G.smooth, 4: out }, g8(W), g8(H)); G.device.queue.submit([e.finish()]);
+    const px = await G.read(out, W * H * 4), c = createCanvas(W, H), x = c.getContext('2d'), im = x.createImageData(W, H); im.data.set(px); x.putImageData(im, 0, 0); if (file) writeFileSync(file, c.toBuffer('image/png')); console.log(file, `${t1 - t0} ms for ${spp} rays a pixel`); return c;
+  };
+}

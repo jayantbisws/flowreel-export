@@ -1,0 +1,169 @@
+{
+  "idea": "Your ink line is pulled apart by everything at once, until Claude's line of light plays the other part and the two move as one.",
+  "mode": "dark",
+  "bpm": 101,
+  "peaks": [
+    8.6,
+    15.4,
+    17.48,
+    34.47
+  ],
+  "hold": 4.5,
+  "music": "Mendelssohn, Piano Trio No. 1, IV. Finale. Bell, Pratt, Weilerstein (public domain). Cut: 136.08-150.55, 0.93 s silence, 438.03-462.6. Stop at 14.47, re-entry hit at 15.40, short stop 34.9-35.4, final chord 35.8.",
+  "scenes": [
+    {
+      "name": "Tempo",
+      "from": 0,
+      "to": 3.62,
+      "says": [
+        "Everything,",
+        "all at once."
+      ],
+      "sees": "Your ink line draws itself across the dark in the loops of the mark. The first notifications drop onto it on the accents and tug it.",
+      "camera": "Rides along beside the pen head, slow.",
+      "becomes": {
+        "object": "the ink line",
+        "into": "the pile-up",
+        "move": "the pen speeds up"
+      }
+    },
+    {
+      "name": "Pile-up",
+      "from": 3.62,
+      "to": 7.53,
+      "says": [],
+      "sees": "Pings land faster: stacked notifications, switches flipping, calendar blocks, unread counts climbing. The loops get bigger and wilder.",
+      "camera": "Rides faster, big blurred panes whip past in front, small soft ones far behind.",
+      "becomes": {
+        "object": "the pen's speed",
+        "into": "the rush",
+        "move": "it doubles on the run of accents"
+      }
+    },
+    {
+      "name": "Rush",
+      "from": 7.53,
+      "to": 10.55,
+      "says": [],
+      "sees": "Eight pings in two seconds. Panes stack three deep. The line starts to fold back on itself.",
+      "camera": "Fastest ride, slight shake.",
+      "becomes": {
+        "object": "the ink line",
+        "into": "the knot",
+        "move": "the camera brakes and pushes in as the line folds back"
+      }
+    },
+    {
+      "name": "Knot",
+      "from": 10.55,
+      "to": 14.47,
+      "says": [],
+      "sees": "The line scribbles into a knot. Everything crowds in around it. Counts hit 99+.",
+      "camera": "Slow push in, closer and closer.",
+      "becomes": {
+        "object": "the whole frame",
+        "into": "a freeze",
+        "move": "the music stops dead and everything stops with it"
+      }
+    },
+    {
+      "name": "Handoff",
+      "from": 14.47,
+      "to": 17.48,
+      "says": [],
+      "sees": "In the silence a clay point of light appears. On the hit it becomes Claude's ribbon of light, which sweeps round the knot, lights the glass panes and threads through the knot.",
+      "camera": "Holds still, then drifts with the ribbon.",
+      "becomes": {
+        "object": "the ribbon's glow",
+        "into": "the bright world",
+        "move": "the light blooms until it fills the frame"
+      }
+    },
+    {
+      "name": "Untangle",
+      "from": 17.48,
+      "to": 21.09,
+      "bright": true,
+      "says": [],
+      "sees": "Ivory paper. Your line is black ink now and the knot loosens into calm loops beside the clay ribbon. The notifications fold down into three Duet tasks.",
+      "camera": "Settles.",
+      "becomes": {
+        "object": "the two lines",
+        "into": "the duet",
+        "move": "they fall into step"
+      }
+    },
+    {
+      "name": "Lead",
+      "from": 21.09,
+      "to": 24.75,
+      "bright": true,
+      "says": [
+        "You lead."
+      ],
+      "sees": "The two lines write the same loops side by side under the task list.",
+      "camera": "Rides along the two lines.",
+      "becomes": {
+        "object": "the next loop",
+        "into": "the second line of type",
+        "move": "lands on the accent"
+      }
+    },
+    {
+      "name": "Other part",
+      "from": 24.75,
+      "to": 28.34,
+      "bright": true,
+      "says": [
+        "Claude plays the other part."
+      ],
+      "sees": "The working task finishes. The one that needs you gets your OK. The list is done.",
+      "camera": "Keeps riding.",
+      "becomes": {
+        "object": "the two lines",
+        "into": "the mark",
+        "move": "the list lifts away and the lines gather to the centre"
+      }
+    },
+    {
+      "name": "Gather",
+      "from": 28.34,
+      "to": 31.9,
+      "bright": true,
+      "says": [],
+      "sees": "Your line writes the mark's two loops, huge, filling the frame.",
+      "camera": "Stops, centred.",
+      "becomes": {
+        "object": "Claude's ribbon",
+        "into": "the clay blob",
+        "move": "it coils inward on each accent"
+      }
+    },
+    {
+      "name": "Mark",
+      "from": 31.9,
+      "to": 35.45,
+      "bright": true,
+      "says": [],
+      "sees": "The ribbon coils into the clay blob behind the loops. On the last hit the paper turns out to be the icon's white tile: the camera pulls back and it lands on the dark page.",
+      "camera": "Pulls back fast on the hit, then holds through the stop.",
+      "becomes": {
+        "object": "the icon",
+        "into": "the lockup",
+        "move": "it slides left as the name opens"
+      }
+    },
+    {
+      "name": "Logo",
+      "from": 35.45,
+      "to": 40,
+      "says": [
+        "Claude Duet",
+        "Work has a new rhythm.",
+        "Try Claude Duet"
+      ],
+      "sees": "The name opens beside the icon on the final chord, the line under it, then the button. The blob's colour keeps drifting.",
+      "camera": "Very slow push in."
+    }
+  ]
+}

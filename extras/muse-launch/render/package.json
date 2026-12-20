@@ -1,0 +1,9 @@
+{
+  "name": "muse-film",
+  "private": true,
+  "type": "module",
+  "description": "The Muse launch film, drawn in code with the flowreel engine. This file goes in the project folder; see render/README-render.md.",
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

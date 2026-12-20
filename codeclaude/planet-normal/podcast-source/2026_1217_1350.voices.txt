@@ -1,0 +1,197 @@
+0:00.0-0:01.0  107Hz M  That's great.
+0:01.0-0:02.0  118Hz M  Great.
+0:02.0-0:04.0  229Hz F  I mean, you don't, you don't, I mean.
+0:04.0-0:05.0  182Hz F  No, I think it's right.
+0:05.0-0:07.0  129Hz M  But you're not going to be doing too long.
+0:07.0-0:12.0  200Hz F  So is there anything in the instructions at the end that needs to be different from the
+0:12.0-0:13.0  116Hz M  one?
+0:13.0-0:14.0  222Hz F  No, I've updated it.
+0:14.0-0:17.0  118Hz M  Can you just slide the closer to the desk?
+0:17.0-0:18.0  186Hz F  Yeah, of course.
+0:18.0-0:19.0  121Hz M  Yeah, that's okay.
+0:19.0-0:20.0  258Hz F  Yeah, that's okay.
+0:20.0-0:21.0  211Hz F  Yeah, that's okay.
+0:21.0-0:23.0  205Hz F  Yeah, that's okay.
+0:23.0-0:24.0    0Hz ?  Okay.
+0:24.0-0:32.0  118Hz M  Yeah, it's all on here, don't you? Yeah. Okay.
+0:32.0-0:36.0  222Hz F  Great. Well, I don't mind you. Do you want to...
+0:36.0-0:38.0  400Hz F  Yeah.
+0:38.0-0:40.0   95Hz M  Yeah, let's do this.
+0:42.0-0:47.0  110Hz M  Maybe you didn't need the ultra-delete content, did you? No, no, no, no, thank you.
+0:47.0-0:48.0  400Hz F  Right, okay.
+0:48.0-0:55.0  131Hz M  So we've got the Bob the Bard here, but then we've also got Bob the Bard at the end.
+0:55.0-0:59.0  127Hz M  No, no, no, no, this is the old one, yeah.
+0:59.0-1:03.0  235Hz F  So we could do Charlie Laura, they're not.
+1:03.0-1:04.0  121Hz M  Fiona?
+1:04.0-1:05.1  205Hz F  Fiona.
+1:05.1-1:06.7  127Hz M  And then some substats.
+1:06.7-1:10.6  160Hz M  Yeah, well, let's do some substats and then do Bob the Bard.
+1:10.6-1:11.6    0Hz ?  Yeah, okay.
+1:15.6-1:16.6  195Hz F  Sorry.
+1:16.6-1:17.6  250Hz F  Right.
+1:22.8-1:25.0  116Hz M  But there's, you're going to have to follow in here right?
+1:25.0-1:29.0  127Hz M  Yeah, but this one, this Bob the Bar has been crossed out.
+1:29.0-1:31.0  107Hz M  I'll listen to this Bob the Bar has been crossed out.
+1:31.0-1:34.0  229Hz F  Okay, well let's, you read that in the end.
+1:40.0-1:42.0  200Hz F  Now I'll try to listen to emails.
+1:42.0-1:43.0  170Hz F  Please keep coming.
+1:43.0-1:44.0  205Hz F  We learn so much from you.
+1:44.0-1:50.0  174Hz F  The citizens of Planet Normal. And that indeed is our new email address for emails that you
+1:50.0-1:55.0  133Hz M  want us to read out. Citizens at planetnormal.co.uk.
+1:55.0-2:00.0  258Hz F  This is from Charlie Deerco Pilots. Welcome to your new launch pad. I'm confident that now
+2:00.0-2:02.0  235Hz F  the shocks are off, the wheels of the rocket trolley,
+2:02.0-2:05.0  190Hz F  word will spread and we will all be able to find you again.
+2:05.0-2:06.0  157Hz M  I do hope so.
+2:06.0-2:09.0  235Hz F  Our stokers stand ready to help, get up the pressure,
+2:09.0-2:13.0  216Hz F  need to leave this earth's increasingly weak gravity
+2:13.0-2:17.0  182Hz F  so we can voyage at right angles to unreason as ever,
+2:17.0-2:20.0  160Hz M  once more to the last redoubt of sanity.
+2:20.0-2:22.0  250Hz F  Planet Normal, mind you, says Charlie,
+2:22.0-2:24.0  170Hz F  with how things are under our andy,
+2:24.0-2:25.6  178Hz F  I think all
+2:25.6-2:30.0  190Hz F  we might need to do is tap the vents of steam from Alison's ears.
+2:30.0-2:31.0  250Hz F  I've seen it!
+2:31.0-2:32.0  296Hz F  I've seen it!
+2:32.0-2:33.0  216Hz F  You've noticed?
+2:33.0-2:35.1  178Hz F  She's boiling this week.
+2:35.1-2:38.0  167Hz F  How exciting says Charlie to launch once more.
+2:38.0-2:42.4  190Hz F  I look forward to the new guests on the bridge with you, especially to find out more of the
+2:42.4-2:43.4  211Hz F  real George.
+2:43.4-2:44.4  121Hz M  Oh George.
+2:44.4-2:46.1  148Hz M  I'll see Grant Saws within the NHS. And H.S. would definitely going to unveil George's eyes and ears. with you, especially to find out more of the real George George was a secret source within
+2:46.1-2:47.1  151Hz M  the NHS.
+2:47.1-2:51.4  157Hz M  The Stink of Planet Normal.
+2:51.4-2:55.8  182Hz F  So woohoo, says Charlie, we're off again to the sanity of Planet Normal.
+2:55.8-2:59.2  170Hz F  Bon voyage is ahead, lovely Charlie, thank you.
+2:59.2-3:03.0  148Hz M  This is from Laura Doddsworth, a very distinguished author.
+3:03.0-3:04.8  123Hz M  Friend of ours.
+3:04.8-3:05.0  133Hz M  Friend of ours, one of distinguished author, friend of ours.
+3:05.0-3:09.1  133Hz M  One of her books is State of Fear, another is Free Your Mind.
+3:09.1-3:12.8  151Hz M  She says to us, Planet Normal has created a truly unique blend
+3:12.8-3:15.6  129Hz M  of incisive commentary, wit and warmth.
+3:15.6-3:18.1  127Hz M  I don't think there's another podcast quite like it.
+3:18.1-3:21.3  119Hz M  I'm so glad you're launching it as an independent production.
+3:21.3-3:23.9  123Hz M  I think it would go as Strasitz Ferric says Laura,
+3:23.9-3:28.5  127Hz M  people will be happy to pair subscriptions to keep Alison and Liam in orbit, powering the rocket of
+3:28.5-3:33.2  148Hz M  right thinking. It's ironic that you're launching on the very day it's announced to all households
+3:33.2-3:39.4  151Hz M  that they'll have to pay the BBC tax, something many of us says Laura would rather not pay.
+3:39.4-3:44.5  222Hz F  Anyone feeling like canceling their BBC TV licence? You know where you can put only a tiny
+3:44.5-3:45.6  364Hz F  fraction of the money to be sent to Liam and me. Now we've got lots of comments. feeling like canceling their BBC TV licence, you know where you can put only a tiny fraction
+3:45.6-3:50.6  195Hz F  of the money to be sent to Liam and me. Now we've got lots of comments appearing on
+3:50.6-3:56.2  190Hz F  sub-step, we're very, very keen on the sub-step to get our community going again. And Julia
+3:56.2-4:00.0  242Hz F  says, I'm so excited and relieved that the Phoenix has risen.
+4:00.0-4:04.0  170Hz F  I felt so bereft when I knew that you had left.
+4:04.0-4:08.5  178Hz F  I cannot wait to board the rocket of right thinking with you both each once again.
+4:08.5-4:13.0  182Hz F  It is indeed the best Christmas present and start to 2027.
+4:13.0-4:15.0  205Hz F  That's absolutely lovely, Julia.
+4:15.0-4:17.0  205Hz F  Travis says, welcome back.
+4:17.0-4:21.0  190Hz F  We need some more right thinking, especially with the infant school politicians.
+4:21.0-4:23.0  211Hz F  We have now.
+4:23.0-4:26.9  195Hz F  And then Russell says, so define you again, Alison and
+4:26.9-4:30.8  211Hz F  Liam, life will be infinitely better on Friday than the last two weeks.
+4:30.8-4:36.6  186Hz F  So remember the podcast this week we'll be going out on Friday and Kev says, the best
+4:36.6-4:40.9  190Hz F  Christmas present this year I'm so glad to hear that you're continuing with Planet
+4:40.9-4:50.6  186Hz F  Normal, my favourite podcast. We are living in a madhouse and have your inner-site common sense and opinions shared with a like-minded, minded community is genuinely
+4:50.6-4:55.0  170Hz F  invaluable. Please keep doing what you do. There are plenty of us who appreciate it.
+4:55.0-4:59.8  216Hz F  I hope the show goes from strengths to strengths and it helps shape the future United Kingdom
+4:59.8-5:04.0  178Hz F  that we all wish for. No pressure. And we've got an email, haven't we,
+5:04.0-5:05.8  174Hz F  from Planet Normal's resident GP
+5:06.6-5:11.8  182Hz F  Yes, we have let me just let me just quit. I can do that one. So this is from Fiona. Yes
+5:12.3-5:18.4  129Hz M  Dear Allison and Liam says Fiona so delighted you're continuing with planet normal over the past six years as we've coped with
+5:18.4-5:22.4  133Hz M  successive governments complete miss handling of various crises in particular
+5:22.8-5:25.4  129Hz M  COVID and the disastrous net zero fantasy
+5:25.4-5:31.1  125Hz M  is been important to have the Oasis of Planet Normal and hear reasoned views and sane analysis
+5:31.1-5:35.5  107Hz M  reassuring us we're not alone and not everyone in the country has gone mad. Your wide range
+5:35.5-5:41.1  110Hz M  of guests have given us fascinating and informative insights into the many challenges facing the UK
+5:41.1-5:46.7  114Hz M  and indeed the world. If only government ministers would listen and learn
+5:46.7-5:49.1   91Hz M  from planet normal.
+5:49.1-5:50.1  121Hz M  Thank you so much.
+5:50.1-5:56.0  133Hz M  So I mean, doldren emails and messages this week but we are feeling quite warm and fuzzy
+5:56.0-5:59.9  111Hz M  The new rocket of right thinking of the
+6:00.0-6:04.8  200Hz F  Yeah, I mean there's a slight for me, you're more confident than I am, there's a slight
+6:04.8-6:07.5  167Hz F  edge of the diving board since for me.
+6:07.5-6:14.5  182Hz F  But yeah, I think we've felt very reassured by the wonderful outpouring of support and
+6:14.5-6:15.5  160Hz M  loyalty.
+6:15.5-6:17.3  167Hz F  It has been quite astonishing really.
+6:17.3-6:22.8  167Hz F  So we're going to do our best to live up to all your nice words.
+6:22.8-6:23.8  174Hz F  Yes, carry on.
+6:23.8-6:27.2  157Hz M  It wouldn't be a planet normal episode would it?
+6:27.2-6:28.8  131Hz M  Without what follows next.
+6:28.8-6:31.5  154Hz M  It's something of a planet normal tradition.
+6:31.5-6:37.7  123Hz M  Newcomers will soon understand for listeners to send in their poems, sonnets, limericks,
+6:37.7-6:39.6  151Hz M  light verse, dog or all.
+6:39.6-6:43.0  216Hz F  We get them all.
+6:43.0-6:47.3  170Hz F  Cuck rhyming couplets of woe. And all add to the guarantee of the nation, the nation
+6:47.3-6:55.1  140Hz M  of course being planet normal. By far our leading exponent of planet normal poetry is of
+6:55.1-7:00.7  133Hz M  course the legendary Bob the Bard. He's got more planet than more mugs than Sharon Davies
+7:00.7-7:05.3  157Hz M  has got medals and for the benefit of new planet normal listeners there is
+7:05.3-7:10.8  118Hz M  no big occasion when Bob, not his real name, doesn't rise to the challenge. So here it
+7:10.8-7:15.5  148Hz M  is. Bob the Bar, did Planet Normal say Bob, there's only one thing I wanted for Christmas
+7:15.5-7:19.3  121Hz M  a new series of Planet Normal Well. It looks like my wish has already been granted by
+7:19.3-7:24.3  138Hz M  Santa or should I say, substitute that. Thanks again for Planet Normal and good luck on
+7:24.3-7:26.5  119Hz M  your new launch pad regards.
+7:26.5-7:28.2  111Hz M  In quotes, pop.
+7:28.2-7:32.4  131Hz M  PSR is originally going to give this poem a title inspired by Star Trek.
+7:32.4-7:35.6  123Hz M  Planet Normal 2, the Roth of Pearson.
+7:35.6-7:40.7  145Hz M  But it's actually called Planet Normal 2.0.
+7:40.7-7:47.3  110Hz M  Analysis and I are going to read consecutive verses. Planet Normal 2.0. The and then I'm going to read consecutive verses.
+7:47.3-7:49.3  123Hz M  Planet Normal 2.0.
+7:49.3-7:55.5  167Hz F  The rocket has had a refit, the pilots are rearing to go, and the course is set to orthogonal
+7:55.5-7:57.3  108Hz M  for this very special show.
+7:57.3-8:00.0  174Hz F  Liam's refurbished the engines so we can reach Maxx.
+8:00.0-8:05.0  205Hz F  33 using some parts you scavenge from a battered old Ford Capri.
+8:05.0-8:10.6  200Hz F  Alison's bought us lots of supplies at the Caching Carry Tills, so the rocket's got plenty
+8:10.6-8:11.6  167Hz F  of boggrel.
+8:11.6-8:13.6  154Hz M  Thanks for the perfect excuse.
+8:13.6-8:15.6  182Hz F  I don't know how true that is.
+8:15.6-8:20.9  258Hz F  So let's hear it for the podcast of which we're also formed, Long Live Planet Normal
+8:20.9-8:23.6  163Hz M  to infinity and beyond.
+8:23.6-8:27.0  186Hz F  And on that bombshell that's it from Planet Normal is we leave our sanctuary for a sweet
+8:27.0-8:33.0  178Hz F  reason our flying refuge of reasoned views email the week Alison is your turn no you choose
+8:33.0-8:39.0  190Hz F  I'm too yes Fiona you are going to get a mug so email us
+8:39.0-8:47.5  174Hz F  plan it normal. So email us citizens at Planet normal code you can almost said another website
+8:50.2-8:52.7  163Hz M  Citizens at planet normal code UK
+8:53.7-8:59.8  151Hz M  Put mug winner in the subject heading send us your postal address and a rare as rocking horse poo planet normal mug
+8:59.8-9:03.6  186Hz F  Well wing it's way towards you. We haven't actually made our new planet
+9:04.7-9:09.4  235Hz F  And the rocket's falling down We haven't actually made our new planet. And the rocket's falling down. We haven't actually made our new planet normal mugs yet,
+9:09.4-9:13.6  129Hz M  but don't worry, they are on their way and you will get that planet normal mug.
+9:13.6-9:17.2  190Hz F  This has been the very first week of an independent planet normal
+9:17.2-9:22.0  216Hz F  and Liam has only had to explain to me what sub stack is 93 times.
+9:22.0-9:26.0  222Hz F  Perfectly reasonable number of requests for a baffle boomer.
+9:26.0-9:27.0  229Hz F  We are absolutely...
+9:27.0-9:30.0  267Hz F  The answer is what it was five minutes ago!
+9:30.0-9:33.0  348Hz F  Nothing has changed, nothing has changed!
+9:33.0-9:37.0  174Hz F  I can't be expected to remember all these past words, it's ridiculous.
+9:37.0-9:40.0  195Hz F  We are hugely grateful to everyone who has subscribed.
+9:40.0-9:43.0  178Hz F  I think that hundreds of people are subscribing, hopefully.
+9:43.0-9:45.9  216Hz F  And please, please do keep on subscribing.
+9:45.9-9:48.7  182Hz F  Planet Normal will be free for the first couple of weeks,
+9:48.7-9:51.8  170Hz F  but we will then be charging six pounds a month.
+9:51.8-9:56.4  200Hz F  That includes Liam's weekly column brilliant economic analysis,
+9:56.4-9:59.2  178Hz F  my weekly column, tremendous rant,
+9:59.2-10:00.4  178Hz F  rant, you know, rant,
+10:00.0-10:05.3  167Hz F  face who doesn't want that. It'll make you feel sane and your weekly planet normal
+10:05.3-10:11.4  145Hz M  podcast. Your support does mean a great deal to us. It makes a difference to our ability
+10:11.4-10:17.3  148Hz M  to keep flying. You can see we need to buy some more fishing line because the planet normal
+10:17.3-10:22.9  140Hz M  rocket has come down but there you have it. Your support really makes us feel less alone.
+10:22.9-10:29.0  129Hz M  We hope that our podcast in some small way helps you to feel less alone.
+10:29.0-10:32.0  174Hz F  A huge amount of hard work has inevitably gone into this launch.
+10:32.0-10:35.0  182Hz F  So thanks to our fantastic producer, Cass Ho,
+10:35.0-10:38.0  170Hz F  who's doing her best to explain things to Alison Lim,
+10:38.0-10:41.0  157Hz M  of course, requires no explanation because he knows everything.
+10:41.0-10:43.0  216Hz F  This is just abuse.
+10:43.0-10:49.2  200Hz F  And to Natalie Elliott and Jake Pugh who are making sure
+10:49.2-10:53.6  174Hz F  Planet Normal reaches as many of you as is possible. Right, we got to get to the end of
+10:53.6-10:57.7  174Hz F  this episode because my arms getting really tired holding the rocket up. That's it from
+10:57.7-11:02.8  190Hz F  Planet Normal. Our newly relaunched podcast, we remain your Lord Copilot's of course
+11:02.8-11:08.7  138Hz M  you do and always orthogonal to the Orthodoxy. thanks particularly to our friends at the critic magazine for
+11:08.7-11:13.0  136Hz M  sponsoring planet normal we're very grateful to them and as ever until next
+11:13.0-11:18.2  250Hz F  week it's goodbye from me and it's goodbye from him
+11:20.2-11:24.0  276Hz F  I told you we shouldn't have it
+11:24.0-11:25.7  250Hz F  It needs a refit.
+11:25.7-11:29.2  211Hz F  Can't get the stuff.
+11:29.2-11:30.2  167Hz F  Look at this.
+11:30.2-11:31.2  235Hz F  I love that.
+11:31.2-11:34.0  195Hz F  The rocket fell down on cue.
+11:34.0-11:35.0  258Hz F  They'll say we staged it.
+11:35.0-11:36.0  216Hz F  They'll say we staged it.

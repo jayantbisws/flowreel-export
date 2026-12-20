@@ -1,0 +1,308 @@
+{
+  "format": "flowreel-brief/1",
+  "made": "2026-12-13T22:17:45.149Z",
+  "ready": false,
+  "raw": [
+    "The brand is: https://www.heyclicky.com/\n\nReserach the brand, understand every bit of design language, and run through deep internet to find UI kits or any other resources you might need.\n\nCome back with a full .md file that doccuments everything",
+    "observe the videos in the website as well, and analyse them for everything as default also keep that as an analysis system for videos., however you analyzed the two videos to make the skill",
+    "now ask me questions using /flowreel-brief  then when passing my answers to /flowreel  also pass it the md file you created after analysis.",
+    "Use this image as the sky and grass BG: https://in.pinterest.com/pin/1024357877724006193/",
+    "A, with one idea from C : The one you chose",
+    "again I have a preference for high paced classical music",
+    "Violins, Dramatic pianos, Violins, Violas, Chello",
+    "Make sure all the UI you make looks realistic, and scaled properly, I don't want small details missed, for example, scaled up text inside a window, ot thich cursor or whatever",
+    "Polish it, but my feedback is, this is too little, I want it to be fast paced, show multiple features, run through multiple windows, doing something with each, maybe a feature each, and everything looks real the UI the interface, the Apps, the cursor, + Maybe the notch feature as an ending.",
+    "You can use pinterest download, or ask me what you need I'll give you a pinterest link. it needs to be awesonme",
+    "I want the opening section to have multiple apps being salpped on top of each other instead of the same app multiple times",
+    "In this round, I also want you to think of making it better, more fluid, more easy on the eye, even more sections, or experiments with depth etc do that"
+  ],
+  "facts": {
+    "name": "HeyClicky",
+    "url": "https://www.heyclicky.com/",
+    "does": "An AI buddy for Mac and Windows: hold a key, talk, and it sees your screen, answers out loud, points, draws and does jobs for you.",
+    "brand_document": "/home/jb/motion-work/brand/heyclicky/HEYCLICKY-BRAND.md",
+    "fonts": "Inter 500 on the site, letter spacing -0.03em; Lato Bold in their films, about -0.075em",
+    "words": [
+      "an ai buddy that lives on your computer",
+      "on it!",
+      "Do it / Adjust / Nah",
+      "finally do the thing",
+      "control + option"
+    ],
+    "not_claimed": "Money raised, income and view counts are unconfirmed. Cartoon characters, system wallpapers, film clips and other apps logos on the site are not free to use."
+  },
+  "answers": {
+    "goal": {
+      "value": "brand",
+      "says": "Leave a feeling",
+      "source": "user"
+    },
+    "audience": {
+      "value": "Students and the curious: pausing a lecture video because one diagram makes no sense",
+      "says": "Students and the curious: pausing a lecture video because one diagram makes no sense",
+      "source": "user"
+    },
+    "place": {
+      "value": [
+        "YT feature format, meaning landscape 16:9"
+      ],
+      "says": "YT feature format, meaning landscape 16:9",
+      "source": "user",
+      "note": "YouTube, wide"
+    },
+    "after": {
+      "value": "remember",
+      "says": "Just remember the name",
+      "source": "user"
+    },
+    "frame": {
+      "value": "1920x1080",
+      "says": "Wide 16:9",
+      "source": "user"
+    },
+    "idea": {
+      "value": "You have a buddy in there: the viewer sees a plain mouse pointer become a little friend, and understands: you are no longer stuck alone",
+      "says": "You have a buddy in there: the viewer sees a plain mouse pointer become a little friend, and understands: you are no longer stuck alone",
+      "source": "user"
+    },
+    "proof": {
+      "value": "site",
+      "says": "Only what the website says",
+      "source": "user"
+    },
+    "words": {
+      "value": "write",
+      "says": "Write them for me",
+      "source": "user"
+    },
+    "language": {
+      "value": "English, all lowercase as on the site",
+      "says": "English, all lowercase as on the site",
+      "source": "user"
+    },
+    "carrier": {
+      "value": "The buddy triangle: the glowing triangle beside the mouse turns into sound bars, a ring, a pen line, then the logo face",
+      "says": "The buddy triangle: the glowing triangle beside the mouse turns into sound bars, a ring, a pen line, then the logo face",
+      "source": "user"
+    },
+    "shape": {
+      "value": "stops",
+      "says": "The wrong way stops",
+      "source": "user"
+    },
+    "opening": {
+      "value": "question",
+      "says": "A question",
+      "source": "user"
+    },
+    "ending": {
+      "value": "logo",
+      "says": "Logo only",
+      "source": "user",
+      "note": "eyes shut, then open"
+    },
+    "world": {
+      "value": "light",
+      "says": "Light, like paper",
+      "source": "user",
+      "note": "with the clouds and sky and hills wherever it works"
+    },
+    "palette": {
+      "value": "guide",
+      "says": "My brand guide",
+      "source": "user",
+      "note": "the brand document, section 5"
+    },
+    "surface": {
+      "value": [
+        "glass",
+        "cloud",
+        "flat"
+      ],
+      "says": "Glass, Soft clouded colour, Flat colour shapes",
+      "source": "user",
+      "note": "glass only over sky, clouds and hills; the pale page stays flat and clean"
+    },
+    "type": {
+      "value": "site",
+      "says": "The website's typeface",
+      "source": "user",
+      "note": "Inter Medium, spacing -0.03em"
+    },
+    "pace": {
+      "value": "driving",
+      "says": "Driving",
+      "source": "user",
+      "note": "fast: many features, one real window each, the notch near the end"
+    },
+    "camera": {
+      "value": "ride",
+      "says": "Rides along",
+      "source": "user"
+    },
+    "peak": {
+      "value": "The pointer wakes up: everything has stopped, the plain mouse pointer gets its little friend, and sky and colour flood in",
+      "says": "The pointer wakes up: everything has stopped, the plain mouse pointer gets its little friend, and sky and colour flood in",
+      "source": "user"
+    },
+    "typemove": {
+      "value": "calm",
+      "says": "Quietly",
+      "source": "user",
+      "note": "word by word, rising and sharpening in place, as in their release films"
+    },
+    "references": {
+      "value": "yes",
+      "says": "Yes, I will send links",
+      "source": "user",
+      "note": "the films already analysed: the two reels the user sent and the HeyClicky release films; no new links"
+    },
+    "avoid": {
+      "value": [
+        "stock",
+        "neon",
+        "hype"
+      ],
+      "says": "Stock photos, Neon and heavy glow, Big promises",
+      "source": "user"
+    },
+    "private": {
+      "value": [
+        "people"
+      ],
+      "says": "Real people",
+      "source": "user",
+      "note": "also left out: cartoon characters, system wallpapers and other apps logos"
+    },
+    "take": {
+      "value": [
+        "transitions",
+        "light",
+        "rhythm",
+        "sound"
+      ],
+      "says": "How scenes change, Light and texture, Rhythm and speed, Sound",
+      "source": "user"
+    },
+    "music": {
+      "value": "find",
+      "says": "Find one",
+      "source": "user"
+    },
+    "effects": {
+      "value": "rich",
+      "says": "Every move has a sound",
+      "source": "user"
+    },
+    "voice": {
+      "value": "none",
+      "says": "No voice",
+      "source": "user"
+    },
+    "mood": {
+      "value": "build",
+      "says": "Tension, then release",
+      "source": "user"
+    },
+    "logo": {
+      "value": "site",
+      "says": "From the website",
+      "source": "user"
+    },
+    "screens": {
+      "value": "redraw",
+      "says": "Redraw the real interface",
+      "source": "user"
+    },
+    "photos": {
+      "value": "The user's picture is the sky and grass background everywhere",
+      "says": "The user's picture is the sky and grass background everywhere",
+      "source": "user",
+      "note": "pinterest pin 1024357877724006193"
+    },
+    "length": {
+      "value": "25-35",
+      "says": "25 to 35 seconds",
+      "source": "user"
+    },
+    "fps": {
+      "value": "60",
+      "says": "60",
+      "source": "user"
+    },
+    "review": {
+      "value": "all",
+      "says": "At every step",
+      "source": "user"
+    }
+  },
+  "materials": [
+    {
+      "kind": "colours",
+      "path": "/home/jb/motion-work/brand/heyclicky/HEYCLICKY-BRAND.md"
+    },
+    {
+      "kind": "photo",
+      "path": "/home/jb/motion-work/projects/heyclicky/film/again/assets/land.jpg",
+      "rights": "unknown: artist and licence not known, must be cleared before publishing"
+    },
+    {
+      "kind": "music",
+      "path": "/home/jb/motion-work/projects/heyclicky/film/again/assets/music.wav",
+      "rights": "CC BY 3.0, credit line in music/SOURCE.md"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.instagram.com/p/Dejo2d9MgDk/",
+      "path": "/home/jb/motion-work/dl/northstar.mp4",
+      "take": [
+        "transitions",
+        "light",
+        "rhythm",
+        "sound"
+      ]
+    },
+    {
+      "url": "https://www.instagram.com/p/Dejo3WCs3rn/",
+      "path": "/home/jb/motion-work/dl/ref2/ref2.mp4",
+      "take": [
+        "transitions",
+        "light",
+        "rhythm",
+        "sound"
+      ]
+    },
+    {
+      "path": "/home/jb/motion-work/dl/clicky/changelog/heyclicky-mac-1.1.7.mp4",
+      "take": [
+        "transitions",
+        "light",
+        "rhythm",
+        "sound"
+      ]
+    },
+    {
+      "path": "/home/jb/motion-work/dl/clicky/changelog/heyclicky-windows-1.1.7.mp4",
+      "take": [
+        "transitions",
+        "light",
+        "rhythm",
+        "sound"
+      ]
+    },
+    {
+      "path": "/home/jb/motion-work/dl/clicky/changelog/heyclicky-1.1.3.mp4",
+      "take": [
+        "transitions",
+        "light",
+        "rhythm",
+        "sound"
+      ]
+    }
+  ],
+  "accepted": [
+    "glass-light"
+  ],
+  "agreed": "2026-12-13T23:22:29.842Z"
+}

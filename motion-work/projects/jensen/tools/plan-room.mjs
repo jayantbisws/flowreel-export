@@ -1,0 +1,27 @@
+// Single key frames of the real room with sunlight: node tools/plan-room.mjs out.jpg scale
+import { createRequire } from 'node:module'; import { readFileSync, writeFileSync } from 'node:fs'; import { openGpu } from '../../../flowreel/engine/gpu.mjs'; import * as Fin from '../film/time-machine/worlds/finish.js'; import { DAYLIGHT } from '../film/time-machine/worlds/daylight.js';
+const { createCanvas, Image } = createRequire('/home/jb/motion-work/flowreel/x.js')('@napi-rs/canvas'), F = '/home/jb/motion-work/projects/jensen/film/time-machine', [out, sc, only] = process.argv.slice(2), K = +sc, W = Math.round(1080 * K), H = Math.round(1920 * K);
+export const SIZE = { cleo: [1956, 1920], wide: [1458, 1920], jensen: [2346, 1920] };
+const G = await openGpu(), lv = [1, 2, 3, 4, 5, 6].map((k) => [Math.ceil(W >> k), Math.ceil(H >> k)]), g8 = (x) => Math.ceil(x / 8), hdr = G.target(W, H), dn = lv.map((a) => G.target(...a)), up = lv.map((a) => G.target(...a)), outB = G.storage(W * H * 4);
+const S = { day: await G.shader(DAYLIGHT, 'main', 'day'), down: await G.shader(Fin.DOWN), up: await G.shader(Fin.UP), grade: await G.shader(Fin.GRADE) };
+const px = (f, w, h) => { const c = createCanvas(w, h), x = c.getContext('2d'), im = new Image(); im.src = readFileSync(f); x.drawImage(im, 0, 0, w, h); return x.getImageData(0, 0, w, h).data; };
+const GOLD = [1.0, 0.66, 0.36], LOW = [1.0, 0.46, 0.20], base = { 40: [1.0, 0.20, 1.08, 0.040], 41: [-0.004, 0.002, 0.008, 0.34], 42: [0.014, 0.005, -0.012, 0.10] };
+const SHOTS = {
+  A: { f: 60, shot: 'cleo', cx: 961, z: 1 / 1.03, p: { 30: [880, 560, 0.34, 330], 31: [...GOLD, 2.6], 32: [0.50, 0.75, -90, 60], 33: [0.92, 0.98, 1.10, 0.72], 34: [26, 1.2, 0.4, 0] } },
+  B: { f: 118, shot: 'wide', cx: 700, z: 1, p: { 30: [360, 470, 0.42, 330], 31: [...GOLD, 3.0], 32: [0.42, 0.8, -70, 40], 33: [0.86, 0.96, 1.14, 0.72], 34: [12, 1.0, 1.4, 0] } },
+  B2: { f: 140, shot: 'wide', cx: 700, z: 1, p: { 30: [760, 620, -0.5, 360], 31: [...LOW, 2.8], 32: [0.26, 0.8, 80, 10], 33: [0.74, 0.92, 1.30, 0.72], 34: [12, 1.0, 2.6, 0] } },
+  C: { f: 300, shot: 'jensen', cx: 1150, z: 1, p: { 30: [240, 520, 0.30, 340], 31: [...GOLD, 1.9], 32: [0.60, 0.7, -80, 50], 33: [0.94, 0.98, 1.08, 0.76], 34: [30, 1.0, 1.0, 0] } },
+  G: { f: 690, shot: 'jensen', cx: 1150, z: 1 / 0.92, p: { 30: [330, 430, 0.55, 420], 31: [...LOW, 2.6], 32: [0.34, 0.8, -110, 20], 33: [0.80, 0.94, 1.20, 0.76], 34: [30, 1.3, 2.0, 0] } },
+  K: { f: 1140, shot: 'jensen', cx: 1120, z: 1, p: { 30: [200, 480, 0.2, 420], 31: [...GOLD, 2.4], 32: [0.62, 0.6, -90, 60], 33: [1.0, 0.98, 1.0, 0.76], 34: [32, 1.2, 3.0, 0] } },
+};
+SHOTS.A2 = { f: 405, shot: 'cleo', cx: 985, z: 1 / 1.01, p: { 30: [930, 420, 0.30, 360], 31: [...GOLD, 2.8], 32: [0.48, 0.75, -90, 50], 33: [0.92, 0.98, 1.10, 0.74], 34: [26, 1.2, 1.1, 0] } };
+// one whole day in the real room: morning, evening, night, and the next morning, sooner than it should be
+const mx = (a, b, k) => a + (b - a) * k, st = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+export const roomDay = (k) => { const next = k > 0.78, u = next ? 0.10 + 0.4 * (k - 0.78) : k / 0.70, low = next ? 0 : st(0.45, 0.95, u), night = next ? 0 : st(0.90, 1.0, u), dawn = next ? st(0.78, 0.88, k) : 1; return { 30: [mx(150, 940, Math.min(u, 1)), mx(430, 660, low), mx(0.62, -0.62, Math.min(u, 1)), mx(330, 380, low)], 31: [1, mx(0.70, 0.40, low), mx(0.42, 0.14, low), 3.0 * (1 - night) * dawn], 32: [mx(mx(0.46, 0.26, low), 0.13, Math.max(night, 1 - dawn)), 0.8, mx(-80, 90, Math.min(u, 1)), mx(50, 8, low)], 33: [mx(0.9, 0.62, Math.max(low, 1 - dawn)), mx(0.97, 0.86, low), mx(1.1, 1.36, Math.max(low, 1 - dawn)), 0.72], 34: [12, 1, k * 9, 0] }; };
+for (let i = 0; i < 12; i++) SHOTS[`W${String(i).padStart(2, '0')}`] = { f: 80 + i * 10 - (i === 11 ? 1 : 0), shot: 'wide', cx: 700, z: 1, p: roomDay(i / 11) };
+const keys = only ? only.split(',') : Object.keys(SHOTS), sheet = createCanvas(W * keys.length, H), sx = sheet.getContext('2d');
+for (const [i, k] of keys.entries()) { const s = SHOTS[k], [w, h] = SIZE[s.shot], n = String(s.f).padStart(5, '0'), pic = G.picture(w, h), cut = G.picture(1024, 1024); G.upload(pic, px(`${F}/footage/${n}.jpg`, w, h), w, h); G.upload(cut, px(`${F}/matte/${n}.png`, 1024, 1024), 1024, 1024);
+  const u = new Float32Array(256); u.set([W, H, 0, s.f, 1, 0, 0, K]); for (const [a, v] of Object.entries({ ...base, 44: [s.cx, 1920 - 960 * s.z, s.z, 1], 52: [w, h, 0, 0], ...s.p })) u.set(v, 8 + 4 * a); const ub = G.uniforms(); G.device.queue.writeBuffer(ub, 0, u); const e = G.device.createCommandEncoder();
+  S.day(e, ub, { 1: pic, 2: cut, 3: G.smooth, 7: hdr }, g8(W), g8(H)); dn.forEach((d, j) => S.down(e, ub, { 1: j ? dn[j - 1] : hdr, 2: d, 3: G.smooth }, g8(lv[j][0]), g8(lv[j][1]))); for (let j = 4; j >= 0; j--) S.up(e, ub, { 1: j === 4 ? dn[5] : up[j + 1], 2: up[j], 3: G.smooth, 4: dn[j] }, g8(lv[j][0]), g8(lv[j][1])); S.grade(e, ub, { 1: hdr, 2: up[0], 3: G.smooth, 4: outB }, g8(W), g8(H)); G.device.queue.submit([e.finish()]);
+  const d = await G.read(outB, W * H * 4), im = sx.createImageData(W, H); im.data.set(d); sx.putImageData(im, i * W, 0); const c = createCanvas(W, H); c.getContext('2d').putImageData(im, 0, 0); if (process.env.EACH) writeFileSync(`${process.env.EACH}/${k}.png`, c.toBuffer('image/png')); }
+writeFileSync(out, sheet.toBuffer('image/jpeg', 90)); process.exit(0);

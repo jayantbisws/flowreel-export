@@ -1,0 +1,22 @@
+{
+  "about": "Footage tracks for the Muse film. Times are film seconds. Footage plays on a 20 fps timeline (each source frame held 3 output frames at 60 fps). speed = source frames advanced per 20 fps slot (1 = every source frame in order, 0.833x real time). speed_end makes a linear ramp across the span. loop wraps inside the clip. width = stored picture width in pixels.",
+  "fps": 20,
+  "duration": 47,
+  "src_dir": "../../downloads/broll",
+  "tracks": {
+    "ledger":   { "clip": "disclosure-4640.mp4",    "spans": [{ "from": 0.0,  "to": 7.5,  "src": 0.0, "speed": 1.0 }], "width": 618 },
+    "phone":    { "clip": "998-1630.mp4",           "spans": [{ "from": 3.0,  "to": 11.0, "src": 2.0, "speed": 1.0 }], "width": 1440 },
+    "teletype": { "clip": "986-5330.mp4",           "spans": [{ "from": 5.0,  "to": 13.0, "src": 0.0, "speed": 1.2, "speed_end": 1.8 }], "width": 1440 },
+    "clocks":   { "clip": "986-5982.mp4",           "spans": [{ "from": 8.0,  "to": 21.0, "src": 0.0, "speed": 0.6, "speed_end": 1.6, "loop": true }], "width": 960 },
+    "calendar": { "clip": "survey-report-9641.mp4", "spans": [{ "from": 8.5,  "to": 21.0, "src": 0.0, "speed": 1.0, "speed_end": 2.0, "loop": true }], "width": 618 },
+    "papers":   { "clip": "991-632.mp4",            "spans": [{ "from": 9.0,  "to": 21.0, "src": 0.0, "speed": 1.0, "speed_end": 2.6, "loop": true }], "width": 1440 },
+    "kitchen":  { "clip": "741-226.mp4",            "spans": [{ "from": 9.5,  "to": 21.0, "src": 0.0, "speed": 1.0, "speed_end": 2.6, "loop": true }], "width": 960 },
+    "tired":    { "clip": "998-1898.mp4",           "spans": [{ "from": 11.0, "to": 21.0, "src": 0.0, "speed": 1.2, "speed_end": 2.6, "loop": true }], "width": 960 },
+    "run":      { "clip": "763-580.mp4",            "spans": [{ "from": 12.0, "to": 21.0, "src": 0.0, "speed": 1.0, "speed_end": 2.0, "loop": true }], "width": 960 },
+    "gears":    { "clip": "763-1243.mp4",           "spans": [{ "from": 12.0, "to": 21.0, "src": 0.0, "speed": 1.4, "speed_end": 3.0, "loop": true }], "width": 960 },
+    "map":      { "clip": "575-516.mp4",            "spans": [{ "from": 12.0, "to": 21.0, "src": 0.0, "speed": 1.2, "speed_end": 2.6, "loop": true }], "width": 960 },
+    "drafting": { "clip": "83-r1-61.mp4",           "spans": [{ "from": 12.0, "to": 21.0, "src": 0.0, "speed": 1.2, "speed_end": 2.6, "loop": true }], "width": 960 },
+    "farmer":   { "clip": "91-5823.mp4",            "spans": [{ "from": 38.5, "to": 44.0, "src": 4.0, "speed": 0.9 }], "width": 1440 },
+    "sun":      { "clip": "1272-4318.mp4",          "spans": [{ "from": 40.0, "to": 44.5, "src": 2.0, "speed": 1.0 }], "width": 1440 }
+  }
+}

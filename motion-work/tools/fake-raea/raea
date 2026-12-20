@@ -1,0 +1,20 @@
+#!/usr/bin/env node
+// Test stand-in for raea on a machine it has no build for. Same contract as `raea media encode` in raea 0.1.17 and 0.2.0:
+// raw RGBA on stdin, even size, an error when stdin ends inside a frame. Encodes with ffmpeg. Never shipped.
+import { spawn } from 'node:child_process';
+const a = process.argv.slice(2), f = (k) => { const i = a.indexOf(k); return i < 0 ? null : a[i + 1]; };
+if (a[0] === '--version') { console.log('raea 0.0.0-stand-in'); process.exit(0); }
+if (a[0] !== 'media') { console.error(`unknown command ${a[0]}`); process.exit(1); }
+if (a[1] === 'probe') { console.log(JSON.stringify({ file: a[2] })); process.exit(0); }
+if (a[1] !== 'encode') { console.error(`stand-in: no media ${a[1]}`); process.exit(1); }
+const [w, h] = f('--size').split('x').map(Number), fps = Number(f('--fps') || 60), out = f('-o'), audio = f('--audio');
+if (!w || !h || w % 2 || h % 2) { console.error(`--size ${w}x${h}: an even width and height`); process.exit(1); }
+if (!/^(draft|high|master|0?\.\d+|1)$/.test(f('--quality') || 'high')) { console.error('bad quality'); process.exit(1); }
+const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${w}x${h}`, '-r', String(fps), '-i', '-', ...(audio ? ['-i', audio, '-c:a', 'aac', '-shortest'] : []), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+let got = 0;
+process.stdin.on('data', (d) => { got += d.length; if (!ff.stdin.write(d)) { process.stdin.pause(); ff.stdin.once('drain', () => process.stdin.resume()); } });
+process.stdin.on('end', () => {
+  if (!got || got % (w * h * 4)) { console.error(`stdin ended inside a frame (${got} bytes)`); process.exit(1); }
+  ff.stdin.end();
+});
+ff.on('close', (c) => { if (!c) console.log(JSON.stringify({ wrote: out, frames: got / (w * h * 4), width: w, height: h, fps })); process.exit(c); });

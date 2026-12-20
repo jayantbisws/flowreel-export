@@ -1,0 +1,48 @@
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 26 s for 120 s of audio
+part 0 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 21 s for 120 s of audio
+part 120 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 19 s for 120 s of audio
+part 240 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 21 s for 120 s of audio
+part 360 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 19 s for 120 s of audio
+part 480 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 18 s for 120 s of audio
+part 600 done
+ALL DONE

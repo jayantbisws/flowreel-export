@@ -1,0 +1,49 @@
+// Puts the plan for version 3 on one page: node plan-v3/build.mjs
+import { readFileSync, writeFileSync } from 'node:fs'; import { execFileSync } from 'node:child_process'; import { dirname, join } from 'node:path'; import { fileURLToPath } from 'node:url';
+const D = dirname(fileURLToPath(import.meta.url)), pic = (n, w = 480) => 'data:image/jpeg;base64,' + execFileSync('ffmpeg', ['-v', 'error', '-i', join(D, 'frames', n + '.png'), '-vf', `scale=${w}:-2:flags=lanczos`, '-frames:v', '1', '-q:v', '3', '-f', 'mjpeg', '-'], { maxBuffer: 1 << 26 }).toString('base64');
+const g = (s) => s.replace(/\[(.+?)\]/g, '<b>$1</b>');
+const ACTS = [
+ ['The room', 'A real room, and time starts to move in it.', [
+  ['A', '0:00', 'were a [time machine?]', 'Cleo asks the question. As now, the opening is only footage and type. On “time machine” the sun comes out on the wall behind.', 'The light keeps moving through the cut.'],
+  ['B', '0:03', 'A GPU is like a [time machine]', 'The wide shot. Sun falls through a window we never see. Jensen throws a shadow in it.', 'The patch of sun starts to run.'],
+  ['W07', '0:06', 'because it lets you see the [future]', 'A whole day passes in this room in four seconds: evening, night, and on “sooner” the next morning is already there.', 'Morning light, held still.'],
+  ['C', '0:08', 'One of the most amazing things', 'Close on Jensen. The light rests. Nothing else on screen for four seconds, so people listen.', 'Cut on the light: same window, another room.']]],
+ ['One life', 'The scientist gets a desk, a window, and one day.', [
+  ['dawn', '0:12', 'a [quantum chemistry] scientist', 'Full screen. Early morning. An empty chair, and a model with its first few atoms. Everybody understands: this is where the work begins.', 'Work goes on while we cut to the listener.'],
+  ['A2', '0:15', 'because of [NVIDIA’s] work,', 'Cleo listens. The same morning light is on the wall.', 'Light leaves the wall, and lands on the desk.'],
+  ['dusk', '0:19', 'my [life’s work] in my lifetime', 'The sun crosses the window once. Paper piles up, the model grows. At sunset it is only a third done.', 'The sun goes down.'],
+  ['night', '0:24', '[beyond] his lifetime', 'Night. One lamp, unfinished work. On “lifetime” the lamp goes out. The quietest moment of the film.', 'Black for a breath. Then morning, again.']]],
+ ['The same life, again', 'The turn. Same desk, same day, and the work is done before noon.', [
+  ['noon', '0:26', '[within] his lifetime', 'The same day starts over. The model closes into a full ball, in green, and the sun is still high.', 'The sun does not stop. It speeds up.'],
+  ['G', '0:28', 'run so much [faster,]', 'Jensen says why. Behind them the window light sweeps past, day after day, quicker with every word.', 'We move past Jensen, into the light on the wall.']]],
+ ['The future', 'Now the film sees further than one desk.', [
+  ['storm2', '0:34', 'you’re seeing the [future.]', 'The sun is now over the whole planet. It runs one day ahead, and tomorrow’s storm is already there.', 'We fall through the eye of the storm.'],
+  ['grid', '0:38', 'a [virtual city]', 'Under the clouds lies a city that does not exist yet. Daylight spreads and it becomes a place.', 'Down to one street.'],
+  ['ball', '0:43', 'our [self-driving] car', 'A child’s ball rolls into the road. The car has already stopped. Nobody needs the idea explained after this.', 'Low sun on the road, low sun on the wall.'],
+  ['K', '0:47', 'we’re doing [time travel.]', 'Back in the room with Jensen, in the same light.', 'One last cut on the light.'],
+  ['done', '0:48', '', 'The desk, close. The work is finished and the sun has only just come up: there is a whole day left. Name and credit, then out.', '']]]];
+const frame = ([n, t, say, see, next]) => `<figure><div class="shot"><img src="${pic(n)}" alt="Key frame at ${t}">${say ? `<p class="say">${g(say)}</p>` : '<p class="say small">Jensen Huang with Cleo Abram<br><i>Huge Conversations, January 2025</i></p>'}</div><figcaption><span class="t">${t}</span><p>${see}</p>${next ? `<p class="next">${next}</p>` : ''}</figcaption></figure>`;
+const set = (p, n) => JSON.stringify(Array.from({ length: n }, (_, i) => pic(p(i), 400)));
+const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Time machine: plan for version 3</title><style>
+:root{--bg:#0c0c0b;--ink:#f3f0ea;--soft:#a9a49a;--line:#2a2825;--green:#76b900}*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:17px/1.5 Helvetica,"Nimbus Sans",Arial,sans-serif;letter-spacing:-.01em}
+main{max-width:1240px;margin:0 auto;padding:72px 20px 110px}h1,h2,h3{font-weight:700;letter-spacing:-.06em;line-height:1.02;text-wrap:balance}h1{font-size:clamp(40px,7vw,84px);max-width:13ch}h2{font-size:clamp(30px,4.2vw,50px)}h3{font-size:24px;letter-spacing:-.05em}
+.lead{font-size:21px;line-height:1.42;max-width:60ch;margin-top:26px;color:#d9d4ca}.act{margin-top:96px}.act>p{color:var(--soft);font-size:19px;margin:10px 0 28px}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:30px 18px}.shot{position:relative;container-type:inline-size;aspect-ratio:9/16;overflow:hidden;border-radius:10px;background:#000}.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.say{position:absolute;left:8.3cqw;right:8cqw;top:128cqw;font-size:7.4cqw;line-height:1.06;font-weight:700;letter-spacing:-.06em;color:#fff}.say b{color:var(--green)}.say.small{font-size:3.4cqw;line-height:1.35;top:150cqw}.say i{font-style:normal;color:#b9b4aa}
+figcaption{padding-top:13px;font-size:16px;line-height:1.45}.t{font-variant-numeric:tabular-nums;color:var(--soft);font-size:14px}.next{color:var(--soft);margin-top:8px;padding-left:14px;border-left:2px solid #f0a04b}
+.try{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2vw,28px);margin-top:30px}.try .shot{max-width:400px}.try p{margin:12px 0 0;max-width:44ch;color:#d9d4ca;font-size:16px}@media(max-width:700px){.try p{font-size:14px}}.drag{margin-top:34px;max-width:840px}.drag label{display:block;margin-bottom:10px}input[type=range]{width:100%;accent-color:#f0a04b;height:30px}button{font:inherit;color:var(--ink);background:#22201d;border:1px solid #3a3733;border-radius:8px;padding:9px 16px;margin-top:8px;cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid #f0a04b;outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:40px;margin-top:26px}.two ul{padding:0;list-style:none;margin-top:12px}.two li{padding:10px 0;border-top:1px solid var(--line)}
+</style></head><body><main>
+<h1>One day is one lifetime</h1>
+<p class="lead">In this film, sunlight is time. When time passes, the sun moves, in the real room and in every scene outside it. A scientist has one day at a desk. The first time, the sun sets and the work is not done. The second time, it is done before noon.</p>
+<section class="act"><h2>Drag the sun</h2><p>Real frames, drawn with the light the film will use.</p>
+<div class="drag"><label for="sun">Time of day</label><input id="sun" type="range" min="0" max="1000" value="0"><button id="play" type="button">Pause</button></div>
+<div class="try"><div><div class="shot"><img id="room" alt="The podcast room with moving sunlight"></div><p>The podcast room as it was filmed. Only sun and shadow are added, mostly behind Jensen, who stays in their own room.</p></div><div><div class="shot"><img id="one" alt="The desk, first life"></div><p>One life with the old tools. Sunset, and a third is done.</p></div><div><div class="shot"><img id="two" alt="The desk, second life"></div><p>The same life with the work done in time.</p></div></div></section>
+${ACTS.map(([h, p, f]) => `<section class="act"><h2>${h}</h2><p>${p}</p><div class="row">${f.map(frame).join('')}</div></section>`).join('')}
+<section class="act"><h2>What changes from version 2</h2><div class="two"><div><h3>Gone</h3><ul><li>People cut out and placed in other worlds</li><li>The cloud of light, the ring and the sphere</li><li>The corridor of pictures</li><li>The field of tiles</li><li>Flying in and out of the glasses</li><li>Faces dissolving into grain</li></ul></div><div><h3>Stays</h3><ul><li>The opening, as it is</li><li>The sound, the words and their timing</li><li>The smaller type, with NVIDIA green for the key words</li><li>The planet and the city, now lit by the same sun</li><li>Film grain and warm, real light everywhere</li></ul></div><div><h3>Rules for the build</h3><ul><li>Every cut happens on the light</li><li>Behind people: only sun and shadow on their own wall</li><li>Green means computed: the finished model, the city grid, the car’s path</li><li>Two quiet moments: Jensen’s close-up, and the lamp going out</li></ul></div></div></section>
+</main><script>
+const R=${set((i) => 'W' + String(i).padStart(2, '0'), 12)},A=${set((i) => 'a' + i, 10)},B=${set((i) => 'b' + i, 10)};const $=(i)=>document.getElementById(i),s=$('sun'),p=$('play');let on=!matchMedia('(prefers-reduced-motion: reduce)').matches,k=0,last=0;
+[...R,...A,...B].forEach((u)=>{const i=new Image();i.src=u});const put=(e,l,x)=>{const n=Math.min(l.length-1,Math.floor(x*l.length));if(e.dataset.n!=n){e.dataset.n=n;e.src=l[n]}};const show=()=>{put($('room'),R,k);put($('one'),A,k);put($('two'),B,k);s.value=k*1000};
+const lab=()=>p.textContent=on?'Pause':'Play';s.oninput=()=>{on=false;k=s.value/1000;lab();show()};p.onclick=()=>{on=!on;lab()};const go=(t)=>{if(on&&last){k+=(t-last)/6000;if(k>=1.12)k=0}last=t;const q=k;k=Math.min(k,1);show();k=q;requestAnimationFrame(go)};lab();show();requestAnimationFrame(go);
+</script></body></html>`;
+writeFileSync(join(D, '..', 'TimeMachine_Plan_v3.html'), html); console.log((html.length / 1e6).toFixed(1), 'MB');

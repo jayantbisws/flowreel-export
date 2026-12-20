@@ -1,0 +1,308 @@
+{
+ "file": "/home/jb/Desktop/CodeClaude/planet-normal/podcast-source/2026_1217_1228.WAV",
+ "start": 240,
+ "len": 120,
+ "model": "Xenova/whisper-base",
+ "segs": [
+  {
+   "from": 240,
+   "to": 244,
+   "text": "and just press it when you know."
+  },
+  {
+   "from": 244,
+   "to": 245,
+   "text": "Okay."
+  },
+  {
+   "from": 245,
+   "to": 247,
+   "text": "Do you just quickly double check your happiness feed?"
+  },
+  {
+   "from": 247,
+   "to": 248,
+   "text": "Come on."
+  },
+  {
+   "from": 248,
+   "to": 250,
+   "text": "We've been watching you after a few weeks away"
+  },
+  {
+   "from": 250,
+   "to": 252,
+   "text": "and we've been watching you also to see you."
+  },
+  {
+   "from": 252,
+   "to": 253,
+   "text": "Yeah, that's fine."
+  },
+  {
+   "from": 253,
+   "to": 254,
+   "text": "Thank you mate."
+  },
+  {
+   "from": 254,
+   "to": 255,
+   "text": "Alright, Kable, hold up."
+  },
+  {
+   "from": 255,
+   "to": 256,
+   "text": "We'll do the top again."
+  },
+  {
+   "from": 256,
+   "to": 257,
+   "text": "Okay."
+  },
+  {
+   "from": 257,
+   "to": 259,
+   "text": "Do I hang on when I say,"
+  },
+  {
+   "from": 259,
+   "to": 261,
+   "text": "are you, are you, are you filming?"
+  },
+  {
+   "from": 261,
+   "to": 262,
+   "text": "I'm there."
+  },
+  {
+   "from": 262,
+   "to": 263,
+   "text": "So you're on that camera."
+  },
+  {
+   "from": 263,
+   "to": 264,
+   "text": "Oh, I'm on that camera."
+  },
+  {
+   "from": 264,
+   "to": 265,
+   "text": "I was really, okay, I just have to do anything."
+  },
+  {
+   "from": 265,
+   "to": 265.84,
+   "text": "Okay, brilliant."
+  },
+  {
+   "from": 265.84,
+   "to": 267.44,
+   "text": "You just have to say hello down that camera."
+  },
+  {
+   "from": 267.44,
+   "to": 268.28,
+   "text": "Yeah, okay, I was doing it."
+  },
+  {
+   "from": 268.28,
+   "to": 269.88,
+   "text": "And then after that, you just talk to me."
+  },
+  {
+   "from": 269.88,
+   "to": 270.72,
+   "text": "Yeah."
+  },
+  {
+   "from": 270.72,
+   "to": 271.56,
+   "text": "All right."
+  },
+  {
+   "from": 271.56,
+   "to": 272.92,
+   "text": "TV now, I don't understand."
+  },
+  {
+   "from": 272.92,
+   "to": 274.48,
+   "text": "TV now, I don't understand."
+  },
+  {
+   "from": 274.48,
+   "to": 275.32,
+   "text": "Yeah."
+  },
+  {
+   "from": 275.32,
+   "to": 276.92,
+   "text": "Invision, envision, envision."
+  },
+  {
+   "from": 281.08,
+   "to": 283.04,
+   "text": "Welcome back to Planet Normal,"
+  },
+  {
+   "from": 283.04,
+   "to": 285.88,
+   "text": "the now independent podcast with Alison Pearson,"
+  },
+  {
+   "from": 285.88,
+   "to": 289.14,
+   "text": "Hello, and me Liam Halligan."
+  },
+  {
+   "from": 289.14,
+   "to": 293.6,
+   "text": "We're delighted to be back with you citizens of Planet Normal after a few weeks away,"
+  },
+  {
+   "from": 293.6,
+   "to": 298.08,
+   "text": "and we're delighted also to say that this newly relaunched Planet Normal is brought to"
+  },
+  {
+   "from": 298.08,
+   "to": 299.8,
+   "text": "you by the Critic magazine."
+  },
+  {
+   "from": 299.8,
+   "to": 302.88,
+   "text": "Now, Andy Burnham's got a 10 year plan."
+  },
+  {
+   "from": 302.88,
+   "to": 307,
+   "text": "Now that may mean he's a visionary leader, determined to set a path"
+  },
+  {
+   "from": 307,
+   "to": 310,
+   "text": "through our nation towards the Sunlit Uplands."
+  },
+  {
+   "from": 310,
+   "to": 314,
+   "text": "Or whether you see it as a bold statement or intent of a not quite..."
+  },
+  {
+   "from": 314,
+   "to": 317,
+   "text": "Sorry, there was a..."
+  },
+  {
+   "from": 317,
+   "to": 319,
+   "text": "Is it because there's a gap in the text?"
+  },
+  {
+   "from": 319,
+   "to": 320,
+   "text": "There's a bit of a gap."
+  },
+  {
+   "from": 320,
+   "to": 321,
+   "text": "I can close the gap."
+  },
+  {
+   "from": 321,
+   "to": 322,
+   "text": "Yeah."
+  },
+  {
+   "from": 327,
+   "to": 330,
+   "text": "Okay. Yeah. That was my fault. We'll get there."
+  },
+  {
+   "from": 330,
+   "to": 331,
+   "text": "This is great."
+  },
+  {
+   "from": 331,
+   "to": 332,
+   "text": "Teleprompter."
+  },
+  {
+   "from": 332,
+   "to": 333,
+   "text": "Oh, is that okay?"
+  },
+  {
+   "from": 333,
+   "to": 334,
+   "text": "That's okay."
+  },
+  {
+   "from": 334,
+   "to": 341,
+   "text": "Sorry about this."
+  },
+  {
+   "from": 341,
+   "to": 344,
+   "text": "I never use all-take-you."
+  },
+  {
+   "from": 344,
+   "to": 345,
+   "text": "Do you never do?"
+  },
+  {
+   "from": 345,
+   "to": 347,
+   "text": "No, I don't when I do live show."
+  },
+  {
+   "from": 347,
+   "to": 348,
+   "text": "You don't?"
+  },
+  {
+   "from": 348,
+   "to": 349,
+   "text": "No."
+  },
+  {
+   "from": 349,
+   "to": 350,
+   "text": "But I've got to get this right."
+  },
+  {
+   "from": 350,
+   "to": 351,
+   "text": "Ready?"
+  },
+  {
+   "from": 351,
+   "to": 352,
+   "text": "So do you down there again, yeah?"
+  },
+  {
+   "from": 352,
+   "to": 353,
+   "text": "You're going to say hello."
+  },
+  {
+   "from": 353,
+   "to": 354,
+   "text": "Yeah, yeah."
+  },
+  {
+   "from": 354,
+   "to": 358,
+   "text": "Ready? So do you down there again here?"
+  },
+  {
+   "from": 358,
+   "to": 360,
+   "text": "You're gonna say hello?"
+  }
+ ]
+}

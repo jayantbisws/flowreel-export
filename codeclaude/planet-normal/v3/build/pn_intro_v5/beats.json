@@ -1,0 +1,109 @@
+{
+ "idea": "The voice counts down from three while the camera steps back from the planet under the rocket; on liftoff the rocket's trail draws the ring and the night glows into paper.",
+ "mode": "dark",
+ "bpm": 133.35,
+ "peaks": [
+  1.05,
+  6.81,
+  8.86
+ ],
+ "hold": 1.8,
+ "scenes": [
+  {
+   "name": "Three",
+   "from": 0,
+   "to": 2.1,
+   "says": [
+    "3"
+   ],
+   "sees": "Night sky, cream planet as a horizon; the rocket's nose peeks over it. 3 arrives out of a blur.",
+   "camera": "Steps back on the hit.",
+   "becomes": {
+    "object": "the number",
+    "into": "the next number",
+    "move": "through the blur"
+   }
+  },
+  {
+   "name": "Two",
+   "from": 2.1,
+   "to": 4.05,
+   "says": [
+    "2"
+   ],
+   "sees": "2; the planet curves more.",
+   "camera": "Steps back on the hit.",
+   "becomes": {
+    "object": "the number",
+    "into": "the next number",
+    "move": "through the blur"
+   }
+  },
+  {
+   "name": "One",
+   "from": 4.05,
+   "to": 4.85,
+   "says": [
+    "1"
+   ],
+   "sees": "1; the flame lights.",
+   "camera": "Eases in 7%.",
+   "becomes": {
+    "object": "the flame",
+    "into": "the engine",
+    "move": "grows"
+   }
+  },
+  {
+   "name": "Engine",
+   "from": 4.85,
+   "to": 6.81,
+   "says": [],
+   "sees": "The flame grows, red light pools on the ground, the rocket shakes.",
+   "camera": "Eases in 7%.",
+   "becomes": {
+    "object": "the rocket",
+    "into": "the ring",
+    "move": "its trail draws the ring"
+   }
+  },
+  {
+   "name": "Liftoff",
+   "from": 6.81,
+   "to": 8.276,
+   "says": [],
+   "sees": "The rocket climbs, goes behind the planet, comes round the front drawing the ring: the reverse mark.",
+   "camera": "Pulls back fast, settles long.",
+   "becomes": {
+    "object": "the planet",
+    "into": "paper",
+    "move": "glow over"
+   }
+  },
+  {
+   "name": "Turn",
+   "from": 8.276,
+   "to": 9.51,
+   "says": [
+    "Planet Normal"
+   ],
+   "sees": "The planet glows into a cream wash; on the brightest frame night becomes paper and the full-colour logo comes back sharp; the name rises.",
+   "camera": "Locked, slight settle.",
+   "becomes": {
+    "object": "the paper",
+    "into": "the band",
+    "move": "the wave band rises"
+   }
+  },
+  {
+   "name": "Hold",
+   "from": 9.51,
+   "to": 11.876,
+   "says": [
+    "News and Views from beyond the bubble"
+   ],
+   "sees": "Strapline word by word, a straight navy band rises with Sponsored by The Critic.",
+   "camera": "2.5% push."
+  }
+ ]
+}

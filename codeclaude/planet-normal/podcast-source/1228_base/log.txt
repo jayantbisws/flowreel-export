@@ -1,0 +1,244 @@
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 44 s for 120 s of audio
+part 0 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 36 s for 120 s of audio
+part 120 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 86 s for 120 s of audio
+part 240 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 65 s for 120 s of audio
+part 360 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 97 s for 120 s of audio
+part 480 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 34 s for 120 s of audio
+part 600 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 20 s for 120 s of audio
+part 720 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 22 s for 120 s of audio
+part 840 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 26 s for 120 s of audio
+part 960 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 35 s for 120 s of audio
+part 1080 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 23 s for 120 s of audio
+part 1200 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 19 s for 120 s of audio
+part 1320 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 23 s for 120 s of audio
+part 1440 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 20 s for 120 s of audio
+part 1560 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 31 s for 120 s of audio
+part 1680 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 29 s for 120 s of audio
+part 1800 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 24 s for 120 s of audio
+part 1920 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 21 s for 120 s of audio
+part 2040 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 37 s for 120 s of audio
+part 2160 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 34 s for 120 s of audio
+part 2280 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 35 s for 120 s of audio
+part 2400 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 26 s for 120 s of audio
+part 2520 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 45 s for 120 s of audio
+part 2640 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 82 s for 120 s of audio
+part 2760 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 72 s for 120 s of audio
+part 2880 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 35 s for 120 s of audio
+part 3000 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 28 s for 120 s of audio
+part 3120 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 25 s for 120 s of audio
+part 3240 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 31 s for 120 s of audio
+part 3360 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+took 20 s for 120 s of audio
+part 3480 done
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).
+No language specified - defaulting to English (en).

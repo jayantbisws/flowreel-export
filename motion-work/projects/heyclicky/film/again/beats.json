@@ -1,0 +1,20 @@
+{
+  "idea": "A plain pointer replays the same ten seconds until everything stops, then finds it has a little friend who turns the confusing circle into a wave, hills and a face.",
+  "mode": "light",
+  "bpm": 99,
+  "peaks": [8.34, 10.78, 21.38],
+  "hold": 1.6,
+  "scenes": [
+    { "name": "Wait, what?", "from": 0, "to": 2.49, "says": ["wait, what?"], "sees": "A lecture window with a circle, a wave and too many labels. The pointer goes for the back-ten-seconds button.", "camera": "Slow push in.", "becomes": { "object": "the click", "into": "the first replay", "move": "press" } },
+    { "name": "Again", "from": 2.49, "to": 5.33, "says": ["again."], "sees": "Every click throws the old window back and lands a new one in front. Each replay is half as long.", "camera": "Keeps pushing in.", "becomes": { "object": "the pile of windows", "into": "a storm of replays", "move": "double" } },
+    { "name": "Again again", "from": 5.33, "to": 8.34, "says": ["again."], "sees": "Replays come faster than anyone can watch, then everything freezes.", "camera": "Pushes in harder, then stops dead.", "becomes": { "object": "the frozen pile", "into": "an empty page", "move": "fall" } },
+    { "name": "Silence", "from": 8.34, "to": 10.78, "sees": "Everything falls out of frame. One pointer on an empty page. Something blue looks out from behind it.", "camera": "Still.", "becomes": { "object": "the small blue triangle", "into": "a whole landscape", "move": "burst" } },
+    { "name": "Hey", "from": 10.78, "to": 13.32, "says": ["hey."], "sees": "Sky and grass pour out of the triangle. It talks: five sound bars move beside it.", "camera": "Falls back from close up and settles.", "becomes": { "object": "the five sound bars", "into": "a ring", "move": "close up" } },
+    { "name": "Right here", "from": 13.32, "to": 16.78, "says": ["right here!"], "sees": "The ring flies off and becomes the circle of the diagram; the lecture window opens around it. The buddy circles it once.", "camera": "Rides with the ring, then rests.", "becomes": { "object": "the point on the circle", "into": "a pen", "move": "unroll" } },
+    { "name": "Unrolled", "from": 16.78, "to": 20.2, "says": ["a wave is a circle, unrolled."], "sees": "The circle turns and the buddy pulls the wave out of it in one stroke, past the edge of the window.", "camera": "Starts to ride along with the pen.", "becomes": { "object": "the wave", "into": "the ridge of the hills", "move": "run on" } },
+    { "name": "Hills", "from": 20.2, "to": 21.8, "sees": "The ground takes the shape of the wave as the two run over it.", "camera": "Fast ride to the right.", "becomes": { "object": "the last crest", "into": "a resting place", "move": "settle" } },
+    { "name": "A buddy", "from": 21.8, "to": 25.03, "says": ["you have a buddy in there."], "sees": "Pointer and buddy on the ridge. Each lands a little hop on a chord.", "camera": "Slow drift.", "becomes": { "object": "the ridge line", "into": "the mouth and left eye", "move": "fold" } },
+    { "name": "Face", "from": 25.03, "to": 28.16, "sees": "Colour drains to paper. The line folds into the mouth and one eye, the buddy becomes the other.", "camera": "Comes to rest.", "becomes": { "object": "the two open eyes", "into": "two shut eyes", "move": "blink" } },
+    { "name": "Logo", "from": 28.16, "to": 32.1, "sees": "The eyes shut on the second last chord and open on the last one.", "camera": "Almost still." }
+  ]
+}

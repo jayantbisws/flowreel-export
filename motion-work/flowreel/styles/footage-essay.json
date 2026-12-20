@@ -1,0 +1,48 @@
+{
+  "format": "flowreel-style/1",
+  "id": "footage-essay",
+  "name": "Footage essay",
+  "summary": "A spoken essay over real footage: a new picture on every phrase, real faces for names and stand-ins for ideas, one dark frame over every source, small centred captions, a white flash on each act turn.",
+  "guide": "references/style-footage-essay.md",
+  "replaces": [
+    "one unbroken shot: this style cuts hard on almost every phrase",
+    "the main object that turns into the next scene: the caption carries through every cut instead",
+    "scenes of 0.9 to 4.6 s and one bright stretch: shots of about 0.6 s grouped into acts",
+    "the pace check's calm, balanced and driving: this style has its own pace, essay"
+  ],
+  "beats": {
+    "template": "templates/beats-footage-essay.json",
+    "shot_median": [0.35, 0.8],
+    "shots_a_minute": [45, 100],
+    "words_a_shot": [1.5, 3.5],
+    "words_a_line": 6,
+    "hold_over": 2.4,
+    "hold_reasons": ["type", "number", "graphic", "sync"],
+    "real_share": [0.3, 0.9],
+    "fiction_max": 0.1,
+    "ai_max": 0.12,
+    "big_type": [2, 8],
+    "flash_max": 8,
+    "offer_after": 0.8,
+    "mark": [1.5, 3],
+    "answer_by": 9
+  },
+  "pace": {
+    "median_energy": [1.4, 2.8],
+    "loud_max": 0.5,
+    "loud_run_max": 5,
+    "still_max": 3,
+    "changes_a_minute": [45, 100],
+    "change_gap_median": [0.33, 0.75]
+  },
+  "grade": {
+    "black_point": [3, 7],
+    "white_point": [165, 227],
+    "saturation": [0.15, 0.24],
+    "vignette_strong_share": [0.45, 0.9],
+    "ffmpeg": "eq=saturation=0.62,curves=all='0/0 0.04/0 0.5/0.45 1/0.82',vignette=angle=PI/5",
+    "ffmpeg_tested": "On plain frames: white becomes 204 at the centre and about 113 to 138 toward the edges, mid grey 110, near-black 0 to 4, saturation about 0.6 of the source. Checked 2026-12-15."
+  },
+  "sound": { "lufs": -14, "range_lu": [2.5, 3.6], "turn_lift_db": [3, 6] },
+  "measured_from": "Five narrated and tribute reels, 29 to 96 s, measured with motion-work/video-analysis (broll.mjs, analyze.mjs) and engine/measure.mjs on 2026-12-15."
+}

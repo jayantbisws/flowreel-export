@@ -1,0 +1,178 @@
+{
+ "file": "/home/jb/Desktop/CodeClaude/planet-normal/podcast-source/2026_1217_1228.WAV",
+ "start": 1440,
+ "len": 120,
+ "model": "Xenova/whisper-base",
+ "segs": [
+  {
+   "from": 1440,
+   "to": 1447,
+   "text": "But just before we came on air, as it were, the Bank of England decided not to raise interest rates."
+  },
+  {
+   "from": 1447,
+   "to": 1451,
+   "text": "Now I wrote in my plan on the column this week that Britain still has an inflation problem,"
+  },
+  {
+   "from": 1451,
+   "to": 1452,
+   "text": "which it does."
+  },
+  {
+   "from": 1452,
+   "to": 1458,
+   "text": "And you've got all these clever people in the city, when I say clever, I mean clever people in the city,"
+  },
+  {
+   "from": 1458,
+   "to": 1460,
+   "text": "who just want to keep ramping the markets up."
+  },
+  {
+   "from": 1460,
+   "to": 1468.64,
+   "text": "There will always be a bunch of economists in the city who have big PR departments and get themselves on the BBC and across all the broadcasters and they always want interest"
+  },
+  {
+   "from": 1468.64,
+   "to": 1472.8,
+   "text": "rates to stay where they are or go lower because that's good for ramping up share prices"
+  },
+  {
+   "from": 1472.8,
+   "to": 1475,
+   "text": "and the brokers bonuses and all the rest of that."
+  },
+  {
+   "from": 1475,
+   "to": 1476.76,
+   "text": "They never want interest rates to go up."
+  },
+  {
+   "from": 1476.76,
+   "to": 1481.88,
+   "text": "Now a lot of planning and normal listeners will be savers so they don't mind a big interest"
+  },
+  {
+   "from": 1481.88,
+   "to": 1486.6,
+   "text": "rate increase but then a lot of planning and normal listeners will have big mortgages and coming off to fixed deals."
+  },
+  {
+   "from": 1486.6,
+   "to": 1490.2,
+   "text": "Yeah. And so an interest rate rise is not what they want. And I, you know,"
+  },
+  {
+   "from": 1490.2,
+   "to": 1494.36,
+   "text": "as an economist I totally see it both ways. But as somebody who's trying to be"
+  },
+  {
+   "from": 1494.36,
+   "to": 1498.4,
+   "text": "neutral about this and that's what we need, I actually think it's a mistake"
+  },
+  {
+   "from": 1498.4,
+   "to": 1503.52,
+   "text": "that it raised interest rates. Why? Because yes inflation is level. But that"
+  },
+  {
+   "from": 1503.52,
+   "to": 1505.4,
+   "text": "doesn't mean that it's where it should be."
+  },
+  {
+   "from": 1505.4,
+   "to": 1510.8,
+   "text": "Inflation was 3.6% in November, it was 3.6% in October."
+  },
+  {
+   "from": 1510.8,
+   "to": 1513,
+   "text": "That doesn't mean prices have stayed where they are."
+  },
+  {
+   "from": 1513,
+   "to": 1518,
+   "text": "It means they're still going up by 3.6% compared to the same month last year."
+  },
+  {
+   "from": 1518,
+   "to": 1531.28,
+   "text": "And the Bank of England should be hitting a 2% inflation target, which is barely managed in the last four years., inflation is almost double the target. We've got an energy price cap of 26% increase"
+  },
+  {
+   "from": 1531.28,
+   "to": 1536.4,
+   "text": "coming in in January. The geopolitics still looks really nasty. Like though the oil price is"
+  },
+  {
+   "from": 1536.4,
+   "to": 1538.8,
+   "text": "a bit lower, it's still higher than it was when Trump-"
+  },
+  {
+   "from": 1538.8,
+   "to": 1539.6,
+   "text": "Quickly, you won't-"
+  },
+  {
+   "from": 1539.6,
+   "to": 1540.4,
+   "text": "Trump attacked Iran."
+  },
+  {
+   "from": 1540.4,
+   "to": 1543.12,
+   "text": "Quickly and you'll call him you also mentioned something which I think is going to be really"
+  },
+  {
+   "from": 1543.12,
+   "to": 1544.32,
+   "text": "impacting people."
+  },
+  {
+   "from": 1544.32,
+   "to": 1545.68,
+   "text": "Did you read it?"
+  },
+  {
+   "from": 1545.68,
+   "to": 1546.68,
+   "text": "Skimmed it."
+  },
+  {
+   "from": 1546.68,
+   "to": 1547.68,
+   "text": "Skimmed it."
+  },
+  {
+   "from": 1547.68,
+   "to": 1548.68,
+   "text": "Correct."
+  },
+  {
+   "from": 1548.68,
+   "to": 1550.68,
+   "text": "Correct it a bit of punctuation, you know."
+  },
+  {
+   "from": 1550.68,
+   "to": 1553.2,
+   "text": "You're correcting my column, I'm correcting, you're always making."
+  },
+  {
+   "from": 1553.2,
+   "to": 1556.28,
+   "text": "I thought you spoke halicone wrong."
+  },
+  {
+   "from": 1556.28,
+   "to": 1559.28,
+   "text": "But, um."
+  }
+ ]
+}

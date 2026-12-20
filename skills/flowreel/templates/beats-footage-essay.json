@@ -1,0 +1,53 @@
+{
+  "style": "footage-essay",
+  "idea": "The one who builds the product rarely wins; the one who tells its story does.",
+  "voice": "voice.wav",
+  "acts": [
+    { "name": "Hook", "job": "hook", "from": 0, "to": 3.2, "shots": [
+      { "from": 0, "to": 1, "says": "Founder A did not", "sees": "Founder A on stage, wide, cut out over the company logo", "source": "real", "names": ["Founder A"], "from_where": "conference video", "big": true },
+      { "from": 1, "to": 1.8, "says": "start this company.", "sees": "The company's first office, old video", "source": "real", "from_where": "company archive" },
+      { "from": 1.8, "to": 2.4, "says": "This woman did.", "sees": "Founder B in a 2015 interview", "source": "real", "names": ["Founder B"], "from_where": "news interview" },
+      { "from": 2.4, "to": 3.2, "says": "Founder B.", "sees": "Founder B photo on a floating card, name in big type beside it", "source": "real", "names": ["Founder B"], "from_where": "press photo", "big": true }
+    ] },
+    { "name": "Borrowed frame", "job": "frame", "from": 3.2, "to": 8, "shots": [
+      { "from": 3.2, "to": 4.4, "says": "The oldest story in film:", "sees": "A drama scene, two partners at a table", "source": "fiction", "from_where": "licensed drama clip", "flash": true },
+      { "from": 4.4, "to": 5.2, "says": "the one who builds", "sees": "Hands at a workbench, low light", "source": "standin", "from_where": "stock" },
+      { "from": 5.2, "to": 6, "says": "is not the one who stays.", "sees": "A figure walking out of a lit doorway", "source": "standin", "from_where": "stock" },
+      { "from": 6, "to": 6.6, "says": "Every award show", "sees": "An award ceremony stage, wide", "source": "real", "from_where": "event footage" },
+      { "from": 6.6, "to": 7.3, "says": "proves it", "sees": "A trophy in macro", "source": "standin", "from_where": "stock" },
+      { "from": 7.3, "to": 8, "says": "every year.", "sees": "Calendar pages flipping", "source": "standin", "from_where": "stock" }
+    ] },
+    { "name": "Turn", "job": "turn", "from": 8, "to": 10.2, "shots": [
+      { "from": 8, "to": 10.2, "says": "Tech is no different.", "sees": "White words on a black card", "source": "type", "big": true, "hold": "type", "flash": true }
+    ] },
+    { "name": "Evidence", "job": "evidence", "from": 10.2, "to": 15.6, "shots": [
+      { "from": 10.2, "to": 10.8, "says": "In 2015 Founder B wrote", "sees": "Founder B at a laptop, old video", "source": "real", "names": ["Founder B"], "from_where": "documentary" },
+      { "from": 10.8, "to": 11.3, "says": "the first version.", "sees": "The first version's screen, small on a card", "source": "real", "from_where": "company archive" },
+      { "from": 11.3, "to": 11.8, "says": "Investors said no.", "sees": "A closed door, dark corridor", "source": "standin", "from_where": "stock" },
+      { "from": 11.8, "to": 12.2, "says": "Twelve times.", "sees": "A big 12, typed on", "source": "graphic", "big": true },
+      { "from": 12.2, "to": 12.6, "says": "Then", "sees": "A clock hand jumping", "source": "standin", "from_where": "stock" },
+      { "from": 12.6, "to": 13.2, "says": "a bigger company", "sees": "Glass tower from below", "source": "standin", "from_where": "stock" },
+      { "from": 13.2, "to": 13.8, "says": "copied it", "sees": "The bigger company's launch stage", "source": "real", "from_where": "launch video" },
+      { "from": 13.8, "to": 14.4, "says": "in a week.", "sees": "A calendar with one week crossed out", "source": "standin", "from_where": "stock" },
+      { "from": 14.4, "to": 15, "says": "Everyone", "sees": "A crowd from above", "source": "standin", "from_where": "stock" },
+      { "from": 15, "to": 15.6, "says": "switched.", "sees": "Thumbs on phones, four quick hands", "source": "standin", "from_where": "stock" }
+    ] },
+    { "name": "Thesis", "job": "thesis", "from": 15.6, "to": 19.6, "shots": [
+      { "from": 15.6, "to": 16.2, "says": "The builder", "sees": "Founder B alone on a small stage", "source": "real", "names": ["Founder B"], "from_where": "conference video", "flash": true },
+      { "from": 16.2, "to": 16.8, "says": "never told", "sees": "A microphone on an empty stand", "source": "standin", "from_where": "stock" },
+      { "from": 16.8, "to": 17.4, "says": "the story.", "sees": "An open book, pages turning in wind", "source": "standin", "from_where": "stock" },
+      { "from": 17.4, "to": 18, "says": "The copier", "sees": "The bigger company's keynote, wide", "source": "real", "from_where": "launch video" },
+      { "from": 18, "to": 18.8, "says": "told nothing else.", "sees": "A wall of screens all showing one face", "source": "standin", "from_where": "stock" },
+      { "from": 18.8, "to": 19.6, "says": "Story wins.", "sees": "The two words large on black", "source": "type", "big": true }
+    ] },
+    { "name": "Offer", "job": "offer", "from": 19.6, "to": 22.4, "shots": [
+      { "from": 19.6, "to": 20.3, "says": "Comment GUIDE", "sees": "Black words on a white card", "source": "type", "big": true, "flash": true },
+      { "from": 20.3, "to": 21, "says": "and we will send", "sees": "A hand sliding an envelope across a desk", "source": "standin", "from_where": "stock" },
+      { "from": 21, "to": 21.7, "says": "the playbook", "sees": "A folder icon opening on white", "source": "graphic" },
+      { "from": 21.7, "to": 22.4, "says": "for telling yours.", "sees": "A rocket climbing into blue sky", "source": "standin", "from_where": "stock" }
+    ] },
+    { "name": "Mark", "job": "mark", "from": 22.4, "to": 24.4, "shots": [
+      { "from": 22.4, "to": 24.4, "says": "", "sees": "The logo on black, sound falling away", "source": "graphic", "hold": "graphic" }
+    ] }
+  ]
+}

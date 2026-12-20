@@ -1,0 +1,23 @@
+{
+  "format": "flowreel-brief-style/1",
+  "id": "footage-essay",
+  "name": "Footage essay",
+  "about": "Answers this style gives. They are saved with the source 'style': not asked again, shown on the card, and the user can change any of them. What the user already wrote always wins over these.",
+  "answers": {
+    "world": { "value": "dark", "says": "Dark: crushed blacks, whites held low, heavy vignette" },
+    "surface": { "value": ["footage"], "says": "Real footage on black, floating cards, cut-outs, duotone, full-frame type cards" },
+    "type": { "value": "neutral", "says": "Neutral and bold: small white captions at the centre, built word by word" },
+    "carrier": { "value": "caption", "says": "No main object: the centred caption carries the film through every cut" },
+    "shape": { "value": "essay", "says": "Hook, a borrowed famous story, the turn, evidence, the lesson, the offer, the mark" },
+    "opening": { "value": "face-claim", "says": "A famous face and one sentence that contradicts what the viewer knows" },
+    "ending": { "value": "offer-mark", "says": "The offer as the lesson, then the logo on black for 1.5 to 3 s" },
+    "pace": { "value": "essay", "says": "Essay: a new picture on almost every phrase, a median shot of about 0.6 s" },
+    "camera": { "value": "found", "says": "Footage as it was shot; the edit adds slow pushes, card moves and one zoom-through" },
+    "typemove": { "value": "word", "says": "Word by word into a fixed centred line, cleared at the end of the phrase" },
+    "mood": { "value": "build", "says": "A steady bed under the voice that lifts 3 to 6 dB on each act turn" },
+    "effects": { "value": "key", "says": "Only the act turns: a white flash with a hit" },
+    "length": { "value": "60-90", "says": "60 to 90 seconds" },
+    "frame": { "value": "1920x1080", "says": "Wide 16:9" },
+    "fps": { "value": "25", "says": "25, the frame rate of most sources" }
+  }
+}

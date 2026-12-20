@@ -1,0 +1,11 @@
+{
+  "idea": "The same rocket draws the ring, then the logo steps aside so the card can say where to follow.",
+  "mode": "light", "bpm": 133.35, "peaks": [0.4, 3.3], "hold": 6.6,
+  "scenes": [
+    { "name": "Light", "from": 0, "to": 1.0, "says": [], "sees": "As the intro: the planet lights on the first hit.", "camera": "Locked.", "becomes": { "object": "the planet", "into": "the runway for the rocket", "move": "a lap starts from behind it" } },
+    { "name": "Ring", "from": 1.0, "to": 2.35, "says": [], "sees": "The rocket draws the ring; the music turns the corner on a bar line.", "camera": "Locked.", "becomes": { "object": "the finished mark", "into": "the full logo", "move": "pull back, words rise" } },
+    { "name": "Name", "from": 2.35, "to": 3.3, "says": [], "sees": "'Planet Normal' rises on the hit.", "camera": "Pulls back.", "becomes": { "object": "the whole logo", "into": "the left column of the end card", "move": "glide left on the climax" } },
+    { "name": "End card", "from": 3.3, "to": 5.2, "says": ["SUBSTACK planetnormal.co.uk", "YOUTUBE @PlanetNormal", "News and Views from beyond the bubble"], "sees": "A red hairline draws down; Substack and YouTube rise in; strapline and sponsor settle under the logo.", "camera": "Locked, slow push starts.", "becomes": { "object": "the empty lower right", "into": "the subscribe slot", "move": "stays empty for YouTube's button" } },
+    { "name": "Hold", "from": 5.2, "to": 11.83, "says": [], "sees": "Card holds while the tune rings out. YouTube places its subscribe button in the slot.", "camera": "2% push over the hold." }
+  ]
+}

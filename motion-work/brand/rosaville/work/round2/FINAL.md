@@ -1,0 +1,11 @@
+# Round 2: the five proposed (15 Dec 2026), awaiting client approval
+
+Critic medians (3 blind critics, 1-10, bar 8.5, none reached it): 4A 7.67, 3C 7.58, 3A 7.5, 4B 7.42, 5A 7.33, 1B 7.17, 3D 7.08, 1A 7.0, 2B 6.83, 2A 6.58.
+
+1. Carousel: "The best post you can make right now is one somebody made 10 years ago." Insight slide: nobody is nostalgic for 2016, they're nostalgic for people. Built from 1B plus 1A. Spine is Casey Neistat (one-day story arc, the cut-off, set-down transitions), plus Humans of New York and Nas Daily. Ends on a this-week rebuild exercise. Comment HUMAN. Peg: TikTok "2026 is the New 2016" (4 Dec; TikTok's own page still to open). No Spotify claim; no Dobrik.
+2. Deep-dive reel: "You're not doomscrolling news anymore. You're doomscrolling nobody." Hook: words of the year (Merriam-Webster "agency" 14 Dec; Oxford "slopaganda" 1 Dec). Body: Instagram's 2 Dec rule (unlabelled realistic AI loses recommendations; "Captured with a camera" label), GPTZero study (caveated), peak social 2022 (FT/GWI), then who stays recognisable (Hot Ones, Duolingo, Johnny Harris style), then what to do this week. Built from 2B plus 3D.
+3. Cultural story (The Numbers Game vein): "Amazon didn't buy Kai Cenat. It rented a week." Peg 8 Dec. Show Amazon's dispute of the $125M on screen. Action: find the posts your returning people came back for, against your norm. From 3A.
+4. Famous speech, then the real story: "Bath & Body Works just had its fastest video ever. The star once filmed herself threatening to boycott them." Open cold on the 2012 rant (rights and language to clear), Gates line optional. Pegs 9-10 Dec. Action: build one post around the loudest thing said against you and let the critic speak first. From 4A.
+5. Scripted explainer, names Rosaville: "MrBeast came third. The scoreboard that beat him is the one you should use." YouTube's US list (1 Dec) ranks subscribers gained, not size. Lesson: judge each post by rate against your own past. Method on screen: last 30 posts, median, tag by hook/topic/format/length, divide, keep above 1.5x. Revid index as one caveated beat. Comment NORM. From 3C/4B plus 5A.
+
+Dropped: 3B P.Louise (reads as a shop story), 4C/3D overlap folded into 2, 5B Wrapped (too close to the rejected idea, key figure unopened), 5C (copy of 4A).

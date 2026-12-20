@@ -1,0 +1,108 @@
+{
+ "file": "/home/jb/Desktop/CodeClaude/planet-normal/podcast-source/2026_1217_1228.WAV",
+ "start": 360,
+ "len": 120,
+ "model": "Xenova/whisper-base",
+ "segs": [
+  {
+   "from": 360,
+   "to": 368.48,
+   "text": "Welcome back to Planet Normal, the now independent podcast with Alison Pearson, and me, Liam"
+  },
+  {
+   "from": 368.48,
+   "to": 369.8,
+   "text": "Halligan."
+  },
+  {
+   "from": 369.8,
+   "to": 374.24,
+   "text": "We're delighted to be back with you, citizens of Planet Normal, after a few short weeks"
+  },
+  {
+   "from": 374.24,
+   "to": 378.88,
+   "text": "away and we're delighted also to say that this newly relaunched Planet Normal is brought"
+  },
+  {
+   "from": 378.88,
+   "to": 380.76,
+   "text": "to you by the critic magazine."
+  },
+  {
+   "from": 380.76,
+   "to": 385.24,
+   "text": "Andy Burnham's got a 10 year plan that may mean he's a visionary leader"
+  },
+  {
+   "from": 385.24,
+   "to": 390.48,
+   "text": "determined to set apart a front nation towards the Sunlit Uplands. Whether you see it as"
+  },
+  {
+   "from": 390.48,
+   "to": 397.08,
+   "text": "a bold statement of intent or a not quite manifesto, Burnham's 10 year plan sounds audacious."
+  },
+  {
+   "from": 397.08,
+   "to": 403.32,
+   "text": "It's a 40,000 word blueprint with the Obama-like title Hope for Britain. Centering on affordable"
+  },
+  {
+   "from": 403.32,
+   "to": 406.66,
+   "text": "housing, caps on rail and bus fares and take"
+  },
+  {
+   "from": 406.66,
+   "to": 412.36,
+   "text": "over as a persistently failing water companies. But does this vibacy, people pleasing, yet"
+  },
+  {
+   "from": 412.36,
+   "to": 417.84,
+   "text": "unelected politician have a mandate? And does this week's announcement mean that every"
+  },
+  {
+   "from": 417.84,
+   "to": 430,
+   "text": "time he needs... So I fucked up there, start again. There's loads of missing words. Welcome once again to Planet Normal, the now"
+  },
+  {
+   "from": 430,
+   "to": 436.1,
+   "text": "independent podcast with Alison Pearson and me Liam Halligan. We delighted to be back"
+  },
+  {
+   "from": 436.1,
+   "to": 441.48,
+   "text": "with you citizens of Planet Normal after a few short weeks away and we delighted also"
+  },
+  {
+   "from": 441.48,
+   "to": 448,
+   "text": "to say that this newly relaunched Planet Normal is proudly brought to you by the Critic magazine."
+  },
+  {
+   "from": 448,
+   "to": 457,
+   "text": "Now Andy Burnham's got a 10 year plan that may mean he's a visionary leader determined to set a path for our nation towards the Sunlit Uplands."
+  },
+  {
+   "from": 457,
+   "to": 470.88,
+   "text": "Whether you see it as a bold statement of intent or not quite manifesto, Burnham's 10 year plan sounds audacious. It's a 40,000-word blueprint with the Obama-like title Hope for Britain, centering on affordable"
+  },
+  {
+   "from": 470.88,
+   "to": 477.68,
+   "text": "housing, caps on rail and bus fares and takeovers of persistently failing water companies."
+  },
+  {
+   "from": 477.68,
+   "to": 479.96,
+   "text": "But does this vibe see people pleasing yet?"
+  }
+ ]
+}

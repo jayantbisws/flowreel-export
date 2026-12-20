@@ -1,0 +1,12 @@
+{
+  "idea": "Every number takes an orbit away until one red orbit is left; on liftoff it becomes the rocket and night turns to day.",
+  "mode": "dark", "bpm": 133.35, "peaks": [1.3, 6.8, 11.5, 15.15], "hold": 1.2,
+  "scenes": [
+    { "name": "Five", "from": 0, "to": 3.5, "says": ["5"], "sees": "Night. A cream planet with five orbits and running satellites. The 5 rolls into the planet; the outer orbit falls in on the hit.", "camera": "Slow push.", "becomes": { "object": "the number", "into": "the next number", "move": "roll" } },
+    { "name": "Four", "from": 3.5, "to": 5.9, "says": ["4"], "sees": "4 rolls in, the next orbit falls in on the hit.", "camera": "Slow push.", "becomes": { "object": "the number", "into": "the next number", "move": "roll" } },
+    { "name": "Three", "from": 5.9, "to": 8.4, "says": ["3"], "sees": "3 rolls in, an orbit falls.", "camera": "Slow push.", "becomes": { "object": "the number", "into": "the next number", "move": "roll" } },
+    { "name": "Two", "from": 8.4, "to": 10.65, "says": ["2"], "sees": "2 rolls in, the fourth orbit falls; one orbit left.", "camera": "Slow push.", "becomes": { "object": "the last orbit", "into": "the engine", "move": "turns red on the hit" } },
+    { "name": "One + engine", "from": 10.65, "to": 15.15, "says": ["1"], "sees": "The last orbit turns red and tilts into the brand ring; its dot speeds up with a growing tail; red heat gathers.", "camera": "Pushes in to the logo's framing.", "becomes": { "object": "the red dot", "into": "the rocket", "move": "the planet's cream pours out (iris) as the rocket appears" } },
+    { "name": "Liftoff + name", "from": 15.15, "to": 18.9, "says": ["News and Views from beyond the bubble"], "sees": "Day: the rocket flies its lap and draws the ring, Planet Normal rises, strapline and sponsor land.", "camera": "Pulls back, lifts." }
+  ]
+}

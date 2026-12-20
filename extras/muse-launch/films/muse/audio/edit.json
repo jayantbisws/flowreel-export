@@ -1,0 +1,22 @@
+{
+  "about": "How the music bed is cut from the Pixabay track. build-audio.mjs turns this list into one ffmpeg filter and writes music.wav (47.000 s, 48 kHz, 16-bit stereo). 'from' and 'to' are seconds in the original track. 'fadeOut.at' is seconds inside the cut piece. A 'silence' piece is that many seconds of nothing. If voice.wav is in this folder, soundtrack.wav is the music ducked under the voice, plus the voice; otherwise soundtrack.wav is music.wav. The film plays audio/soundtrack.wav.",
+  "track": "Piano And Strings, by AtlasAudio, Pixabay Content License (see render/assets.json)",
+  "source": "../../../downloads/music/piano_and_strings_atlas.mp3",
+  "sampleRate": 48000,
+  "duration": 47.0,
+  "pieces": [
+    { "from": 4.220, "to": 16.741, "fadeIn": 0.25, "fadeOut": { "at": 12.506, "length": 0.015 } },
+    { "from": 20.914, "to": 29.261, "fadeIn": 0.015, "fadeOut": { "at": 8.332, "length": 0.015 } },
+    { "silence": 0.534 },
+    { "from": 36.300, "to": 37.608, "fadeIn": 0.2 },
+    { "from": 37.608, "to": 54.303, "fadeOut": { "at": 16.5, "length": 0.195 } },
+    { "from": 189.943, "to": 197.538, "fadeIn": 0.03, "fadeOut": { "at": 6.9, "length": 0.695 } }
+  ],
+  "duck": {
+    "about": "Music level while the voice speaks: about 9 dB down, falling in 20 ms and coming back over 350 ms. The finished soundtrack peaks no higher than peakDb.",
+    "underVoiceDb": 9,
+    "attackMs": 20,
+    "releaseMs": 350,
+    "peakDb": -2
+  }
+}

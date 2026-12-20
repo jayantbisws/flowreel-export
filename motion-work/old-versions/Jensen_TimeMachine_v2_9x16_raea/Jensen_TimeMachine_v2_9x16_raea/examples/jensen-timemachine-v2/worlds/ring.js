@@ -1,0 +1,5 @@
+// Where the ring ("one lifetime") stands. The world draws it, the type writes along it, so both read it here.
+export const along = (keys, t) => { // smooth path through [time, value] points (value: number or list)
+  if (t <= keys[0][0]) return keys[0][1]; const n = keys.length; if (t >= keys[n - 1][0]) return keys[n - 1][1]; let i = 0; while (t >= keys[i + 1][0]) i++; const [t0, a] = keys[i], [t1, b] = keys[i + 1], h = t1 - t0, u = (t - t0) / h;
+  const one = (j) => { const g = (v) => (j === null ? v : v[j]), sl = (k) => (k <= 0 || k >= n - 1 ? 0 : (g(keys[k + 1][1]) - g(keys[k - 1][1])) / (keys[k + 1][0] - keys[k - 1][0])), u2 = u * u, u3 = u2 * u; return (2 * u3 - 3 * u2 + 1) * g(a) + (u3 - 2 * u2 + u) * h * sl(i) + (3 * u2 - 2 * u3) * g(b) + (u3 - u2) * h * sl(i + 1); }; return Array.isArray(a) ? a.map((_, j) => one(j)) : one(null); };
+export const ringAt = (t) => ({ x: along([[12, 610], [14.8, 600], [18.2, 560], [19.4, 540]], t), y: along([[12, 800], [14.8, 740], [18.2, 700], [19.4, 800], [21.7, 780], [22.6, 640], [28.6, 640], [29.8, 900]], t), r: along([[20.85, 1500], [21.75, 438], [22.3, 438], [23.2, 438], [26.6, 438], [27.7, 446]], t) });

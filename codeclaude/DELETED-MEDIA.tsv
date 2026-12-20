@@ -1,0 +1,81 @@
+bytes	why	path
+2373707	big storyboard/preview page (images baked in)	claude-duet/Storyboard.html
+386741	image: preview / still / source media	claude-duet/concepts/A.jpg
+385977	image: preview / still / source media	claude-duet/concepts/B.jpg
+417306	image: preview / still / source media	claude-duet/concepts/C.jpg
+573639	image: preview / still / source media	claude-duet/concepts/frames/A1.png
+545056	image: preview / still / source media	claude-duet/concepts/frames/A2.png
+569250	image: preview / still / source media	claude-duet/concepts/frames/A3.png
+318379	image: preview / still / source media	claude-duet/concepts/frames/A4.png
+421961	image: preview / still / source media	claude-duet/concepts/frames/A5.png
+574095	image: preview / still / source media	claude-duet/concepts/frames/B1.png
+596459	image: preview / still / source media	claude-duet/concepts/frames/B2.png
+603113	image: preview / still / source media	claude-duet/concepts/frames/B3.png
+341429	image: preview / still / source media	claude-duet/concepts/frames/B4.png
+428725	image: preview / still / source media	claude-duet/concepts/frames/B5.png
+581858	image: preview / still / source media	claude-duet/concepts/frames/C1.png
+678434	image: preview / still / source media	claude-duet/concepts/frames/C2.png
+656440	image: preview / still / source media	claude-duet/concepts/frames/C3.png
+286409	image: preview / still / source media	claude-duet/concepts/frames/C4.png
+422185	image: preview / still / source media	claude-duet/concepts/frames/C5.png
+370776	image: preview / still / source media	claude-duet/concepts/research.jpg
+506539	image: preview / still / source media	claude-duet/concepts/style-frames.jpg
+342075	image: preview / still / source media	claude-duet/concepts/style/1.jpg
+374221	image: preview / still / source media	claude-duet/concepts/style/2.jpg
+381454	image: preview / still / source media	claude-duet/concepts/style/3.jpg
+857379	image: preview / still / source media	claude-duet/diagrams.png
+12753131	audio: render output / reference / candidate	claude-duet/music/candidates/beethoven-kreutzer-rosenthal-auer.ogg
+18339911	audio: render output / reference / candidate	claude-duet/music/candidates/mendelssohn-trio-finale-bell-pratt-weilerstein.ogg
+3863103	audio: render output / reference / candidate	claude-duet/music/candidates/monti-csardas-usaf.ogg
+5638701	audio: render output / reference / candidate	claude-duet/music/candidates/sarasate-zigeunerweisen-feret.mp3
+4933984	audio: render output / reference / candidate	claude-duet/music/candidates/tchaikovsky-pc1-finale-musopen.ogg
+10014785	audio: render output / reference / candidate	claude-duet/music/candidates/vivaldi-winter-usaf-strings.mp3
+7674318	audio: render output / reference / candidate	claude-duet/pack/claude-duet/music/duet-cut.wav
+5836935	packed bundle (code saved in old-versions/)	claude-duet/packs/Claude_Duet_9x16_v1_raea.tar.gz
+197561	image: preview / still / source media	claude-duet/site/3e2ab500047a16a403df5bcb5300fc09d77a36e7.jpg
+260010	image: preview / still / source media	claude-duet/site/be5ce3d92fc44766801ded7136f8466e3639fbff.jpg
+3581	image: preview / still / source media	claude-duet/site/deck-calendar.png
+6734	image: preview / still / source media	claude-duet/site/deck-mail.png
+586	image: preview / still / source media	claude-duet/site/deck-slack.png
+32748	image: preview / still / source media	claude-duet/site/decks.png
+134489	image: preview / still / source media	claude-duet/site/duet-wordmark.png
+4787	image: preview / still / source media	claude-duet/site/icon.png
+155062	image: preview / still / source media	claude-duet/site/phone-0.png
+315126	image: preview / still / source media	claude-duet/site/r1a-hero-plate.png
+3829356	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Intro_16x9_60fps_v3_raea.tar.gz
+3831303	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Intro_16x9_60fps_v4_raea.tar.gz
+3168302	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Intro_16x9_60fps_v5_raea.tar.gz
+8718573	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Intro_16x9_60fps_v6_raea.tar.gz
+8923610	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Intro_16x9_60fps_v7_raea.tar.gz
+8924046	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Intro_16x9_60fps_v8_raea.tar.gz
+8923644	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Intro_16x9_60fps_v9_raea.tar.gz
+2844543	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Outro_16x9_60fps_v3_raea.tar.gz
+2846248	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Outro_16x9_60fps_v4_raea.tar.gz
+4130537	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Outro_16x9_60fps_v6_long_raea.tar.gz
+5421359	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Outro_16x9_60fps_v7_leadin_raea.tar.gz
+3840104	audio: render output / reference / candidate	planet-normal/packs/PlanetNormal_Outro_v6_LeadIn_20s.wav
+2016809	packed bundle (code saved in old-versions/)	planet-normal/packs/PlanetNormal_Sting_16x9_60fps_v1_raea.tar.gz
+25614932	packed bundle (code saved in old-versions/)	planet-normal/packs/v1/PlanetNormal_Intro_16x9_60fps_raea.tar.gz
+26461570	packed bundle (code saved in old-versions/)	planet-normal/packs/v1/PlanetNormal_Outro_16x9_60fps_raea.tar.gz
+27624087	packed bundle (code saved in old-versions/)	planet-normal/packs/v2/PlanetNormal_Intro_16x9_60fps_v2_raea.tar.gz
+26148748	packed bundle (code saved in old-versions/)	planet-normal/packs/v2/PlanetNormal_Outro_16x9_60fps_v2_raea.tar.gz
+844940032	audio: render output / reference / candidate	planet-normal/podcast-source/2026_1217_1228.WAV
+122815744	audio: render output / reference / candidate	planet-normal/podcast-source/2026_1217_1350.WAV
+35191125	big storyboard/preview page (images baked in)	planet-normal/storyboard/PlanetNormal_Intro_Storyboard_v2.html
+35012833	big storyboard/preview page (images baked in)	planet-normal/storyboard/PlanetNormal_Outro_Storyboard_v2.html
+73167	image: preview / still / source media	planet-normal/storyboard/intro_timing.png
+57330	image: preview / still / source media	planet-normal/storyboard/outro_timing.png
+34905121	big storyboard/preview page (images baked in)	planet-normal/storyboard/v1/PlanetNormal_Intro_Storyboard.html
+35026206	big storyboard/preview page (images baked in)	planet-normal/storyboard/v1/PlanetNormal_Outro_Storyboard.html
+56986	image: preview / still / source media	planet-normal/storyboard/v1/intro_timing.png
+65187	image: preview / still / source media	planet-normal/storyboard/v1/outro_timing.png
+101685	image: preview / still / source media	planet-normal/v3/concepts/Concept_A_Flight_plan.jpg
+94310	image: preview / still / source media	planet-normal/v3/concepts/Concept_B_Back_on_track.jpg
+130568	image: preview / still / source media	planet-normal/v3/concepts/Concept_C_Front_page.jpg
+2688250	big storyboard/preview page (images baked in)	planet-normal/v3/storyboard/PlanetNormal_Intro_v3_Storyboard.html
+2384078	big storyboard/preview page (images baked in)	planet-normal/v3/storyboard/PlanetNormal_Intro_v4_Storyboard.html
+2291442	big storyboard/preview page (images baked in)	planet-normal/v3/storyboard/PlanetNormal_Intro_v5_Storyboard.html
+2562653	big storyboard/preview page (images baked in)	planet-normal/v3/storyboard/PlanetNormal_Outro_v3_Storyboard.html
+71354	image: preview / still / source media	planet-normal/v3/storyboard/intro_timing.png
+54289	image: preview / still / source media	planet-normal/v3/storyboard/outro_timing.png
+81946	image: preview / still / source media	planet-normal/v3/storyboard/v3_key_frames.jpg

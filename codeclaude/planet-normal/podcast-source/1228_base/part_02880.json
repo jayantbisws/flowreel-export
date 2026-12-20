@@ -1,0 +1,268 @@
+{
+ "file": "/home/jb/Desktop/CodeClaude/planet-normal/podcast-source/2026_1217_1228.WAV",
+ "start": 2880,
+ "len": 120,
+ "model": "Xenova/whisper-base",
+ "segs": [
+  {
+   "from": 2880,
+   "to": 2881.3,
+   "text": "Can you see Allison?"
+  },
+  {
+   "from": 2881.3,
+   "to": 2881.8,
+   "text": "Yeah."
+  },
+  {
+   "from": 2881.8,
+   "to": 2882.8,
+   "text": "Yeah."
+  },
+  {
+   "from": 2882.8,
+   "to": 2887.16,
+   "text": "Is it, isn't that a bit weird?"
+  },
+  {
+   "from": 2887.16,
+   "to": 2890.36,
+   "text": "Why don't you just do a single on me for the intro?"
+  },
+  {
+   "from": 2890.36,
+   "to": 2892.92,
+   "text": "And then you can reframe that."
+  },
+  {
+   "from": 2892.92,
+   "to": 2894.16,
+   "text": "Yeah, we could do that."
+  },
+  {
+   "from": 2894.16,
+   "to": 2895.48,
+   "text": "Yeah."
+  },
+  {
+   "from": 2895.48,
+   "to": 2897.6,
+   "text": "We just need to have a response."
+  },
+  {
+   "from": 2897.6,
+   "to": 2899.08,
+   "text": "So we don't need anything over there?"
+  },
+  {
+   "from": 2899.08,
+   "to": 2899.6,
+   "text": "No, no, no."
+  },
+  {
+   "from": 2899.6,
+   "to": 2900.1,
+   "text": "OK."
+  },
+  {
+   "from": 2900.1,
+   "to": 2901.1,
+   "text": "All right."
+  },
+  {
+   "from": 2901.1,
+   "to": 2902.4,
+   "text": "It's just kind of weird if I'm"
+  },
+  {
+   "from": 2902.4,
+   "to": 2908.64,
+   "text": "interviewing something in Allison's just sitting there. And then you can maybe pull out to a two shot."
+  },
+  {
+   "from": 2908.64,
+   "to": 2910.12,
+   "text": "You want me to get out of the way?"
+  },
+  {
+   "from": 2910.12,
+   "to": 2911.12,
+   "text": "No, no, no."
+  },
+  {
+   "from": 2911.12,
+   "to": 2912.12,
+   "text": "Why not?"
+  },
+  {
+   "from": 2912.12,
+   "to": 2913.12,
+   "text": "Because it would be too clunky."
+  },
+  {
+   "from": 2913.12,
+   "to": 2915.12,
+   "text": "Maybe just pull it out, I don't know."
+  },
+  {
+   "from": 2915.12,
+   "to": 2918.12,
+   "text": "Because you impose if you guys crop, crop it up."
+  },
+  {
+   "from": 2918.12,
+   "to": 2921.6,
+   "text": "You just stay with your staff."
+  },
+  {
+   "from": 2921.6,
+   "to": 2922.6,
+   "text": "Just sit slightly back."
+  },
+  {
+   "from": 2922.6,
+   "to": 2923.6,
+   "text": "Yeah, yeah."
+  },
+  {
+   "from": 2923.6,
+   "to": 2924.6,
+   "text": "Can you see our mic?"
+  },
+  {
+   "from": 2924.6,
+   "to": 2926,
+   "text": "Yeah, you can see the mic. Is that better? Yeah, that's better. Okay. Yeah. Can you see our mic?"
+  },
+  {
+   "from": 2926,
+   "to": 2928,
+   "text": "Is that better?"
+  },
+  {
+   "from": 2928,
+   "to": 2930,
+   "text": "Yeah, that's better."
+  },
+  {
+   "from": 2930,
+   "to": 2932,
+   "text": "Okay."
+  },
+  {
+   "from": 2932,
+   "to": 2934,
+   "text": "I think the rocket actually is."
+  },
+  {
+   "from": 2934,
+   "to": 2936,
+   "text": "I take it all back."
+  },
+  {
+   "from": 2936,
+   "to": 2938,
+   "text": "It makes the studio 3D."
+  },
+  {
+   "from": 2938,
+   "to": 2940,
+   "text": "It makes it pop."
+  },
+  {
+   "from": 2940,
+   "to": 2942,
+   "text": "It makes more of this."
+  },
+  {
+   "from": 2942,
+   "to": 2944,
+   "text": "There's a six foot tall one coming."
+  },
+  {
+   "from": 2944,
+   "to": 2947,
+   "text": "Oh no, not that one. Which we're going to use in the live shows."
+  },
+  {
+   "from": 2947,
+   "to": 2949,
+   "text": "No, we're not in the live shows. I don't."
+  },
+  {
+   "from": 2949,
+   "to": 2953,
+   "text": "We're going to have like a rose of them."
+  },
+  {
+   "from": 2953,
+   "to": 2957,
+   "text": "Not going to want. It's obscene. I'm not having it near me."
+  },
+  {
+   "from": 2957,
+   "to": 2959,
+   "text": "It's cool. It's fun."
+  },
+  {
+   "from": 2959,
+   "to": 2963,
+   "text": "Okay, ready? So this is 20 minutes, okay?"
+  },
+  {
+   "from": 2963,
+   "to": 2974,
+   "text": "Yeah. I think we should just reprise just a little bit."
+  },
+  {
+   "from": 2974,
+   "to": 2978,
+   "text": "Yeah, do you like all the answer whatever you throw at me?"
+  },
+  {
+   "from": 2978,
+   "to": 2981,
+   "text": "Because you're a thrice returning guest."
+  },
+  {
+   "from": 2981,
+   "to": 2984,
+   "text": "You're our first three time medallist, yes."
+  },
+  {
+   "from": 2984,
+   "to": 2986,
+   "text": "Yeah, I think so. So much dance soon. You lose kind of track of where you're going. It's a medalist, yes. Yeah, who's there?"
+  },
+  {
+   "from": 2986,
+   "to": 2988,
+   "text": "She's so much dance-soon, she's there."
+  },
+  {
+   "from": 2988,
+   "to": 2990,
+   "text": "She's losing track of where you're going."
+  },
+  {
+   "from": 2990,
+   "to": 2992,
+   "text": "It's so much easier than it used to be."
+  },
+  {
+   "from": 2992,
+   "to": 2994,
+   "text": "Okay, should we start?"
+  },
+  {
+   "from": 2994,
+   "to": 2996,
+   "text": "Now on to our Planet Normal Guest."
+  },
+  {
+   "from": 2996,
+   "to": 3000,
+   "text": "Each week we invite someone who we admire to join us."
+  }
+ ]
+}

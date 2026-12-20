@@ -1,0 +1,306 @@
+# agents-demo.mp4 | 1280 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 2 hard cuts, a shot lasts 2.6 s in the middle (0.37 to 7.03). One-frame jumps to check by eye: none. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 2.34, busiest tenth 3.51, loud 0% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.43, 2.93, 3.73, 4.57, 9.77 s.
+- **Light:** mean 77 of 255 (38 to 148), contrast 73, saturation 0.14, warm (11), corners 103 darker than the centre.
+- **Colours:** #010101 42%, #353736 14.6%, #bebea6 14.1%, #9e9371 11.9%, #706154 10.7%, #e4e2dd 6%, #4ebac7 0.4%, #4876bd 0.3%.
+- **Grain:** 9.64 levels, middle of 5 calm moments (the picture never rests, so this includes movement).
+- **Sound:** none. 
+
+# agents-week-may9.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 3 hard cuts, a shot lasts 1.07 s in the middle (1.03 to 6.87). One-frame jumps to check by eye: 1.3, 2.7. Movement that stops or starts dead, where a cut can hide: 2.67.
+- **Pace:** median energy 1.52, busiest tenth 7.69, loud 9.8% of the time, longest calm 1 s, frozen 1 s. Cuts are left out.
+- **Fastest moves:** 1.3, 2.7, 4.54, 7.84, 9.58 s.
+- **Light:** mean 113 of 255 (98 to 156), contrast 49, saturation 0.42, neutral (-2), corners 4 brighter than the centre.
+- **Colours:** #2e5d51 21.3%, #163231 16.9%, #4f8880 13%, #b8ceb6 12.4%, #b2956a 12.3%, #8d7255 10.4%, #83a996 7.5%, #5e4637 6.3%.
+- **Grain:** 0.19 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# being-fixed.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 7 hard cuts, a shot lasts 1.07 s in the middle (0.54 to 3.5). One-frame jumps to check by eye: 1.33. Movement that stops or starts dead, where a cut can hide: 9.54.
+- **Pace:** median energy 1.41, busiest tenth 6.54, loud 4.8% of the time, longest calm 1.5 s, frozen 1.5 s. Cuts are left out.
+- **Fastest moves:** 1.33, 4.34, 6.67, 7.67, 9.58 s.
+- **Light:** mean 125 of 255 (107 to 175), contrast 55, saturation 0.25, warm (20), corners 7 brighter than the centre.
+- **Colours:** #afb99e 17.1%, #1e2427 15.2%, #a59a7a 14.5%, #423f38 12.8%, #84846f 12.5%, #cfd9be 11.7%, #87614b 9.6%, #596359 6.5%.
+- **Grain:** 0.1 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# clickys-demo.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 9 hard cuts, a shot lasts 0.77 s in the middle (0.13 to 2.27). One-frame jumps to check by eye: 0.07, 0.13, 0.2, 0.37, 4, 7.47, 8.34. Movement that stops or starts dead, where a cut can hide: 0.1, 0.13, 0.2, 0.77, 3.94, 4, 6.71, 6.84, 8.34.
+- **Pace:** median energy 0.32, busiest tenth 7.48, loud 9% of the time, longest calm 0.5 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.83, 4, 4.84, 6.84, 8.34 s.
+- **Light:** mean 71 of 255 (21 to 187), contrast 37, saturation 0.3, warm (14), corners 0 brighter than the centre.
+- **Colours:** #161513 47.5%, #948b72 14.1%, #b3b19b 11%, #766044 9.5%, #243031 9.5%, #543521 4.5%, #1b6a72 2.3%, #d0c4a7 1.5%.
+- **Grain:** 0.16 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# computer-use-demo.mp4 | 1280 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: 0.27, 0.4, 6.57, 9.17. Movement that stops or starts dead, where a cut can hide: 0.5.
+- **Pace:** median energy 1.8, busiest tenth 4.93, loud 4.3% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.57, 2.23, 6.57, 8.3, 9.17 s.
+- **Light:** mean 99 of 255 (90 to 121), contrast 54, saturation 0.27, warm (8), corners 26 darker than the centre.
+- **Colours:** #37442f 26%, #202c20 21.1%, #4f5947 13.6%, #c0cab2 12.4%, #878e81 9.9%, #a0a694 8.9%, #727264 7.8%, #eff1eb 0.4%.
+- **Grain:** 2.92 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# daddys-home.mp4 | 1080 x 1920, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: 3.84, 5.64, 6.11, 6.27, 6.71, 7.67, 8.61, 9.31, 9.38, 9.84. Movement that stops or starts dead, where a cut can hide: 5.94, 6.01, 6.37, 6.44, 6.54, 6.61, 9.81.
+- **Pace:** median energy 0.27, busiest tenth 1.39, loud 1.7% of the time, longest calm 3.5 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.3, 2.17, 6.11, 8.74, 9.84 s.
+- **Light:** mean 54 of 255 (52 to 78), contrast 32, saturation 0.44, warm (31), corners 12 brighter than the centre.
+- **Colours:** #201b16 45.7%, #513622 32.2%, #734d2d 11.5%, #a8763e 3.9%, #394345 3.6%, #9b947e 1.4%, #53767a 1%, #cbd0c9 0.6%.
+- **Grain:** 0.46 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# demo-day.mp4 | 1920 x 1400, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 6 hard cuts, a shot lasts 1.27 s in the middle (0.4 to 2.81). One-frame jumps to check by eye: none. Movement that stops or starts dead, where a cut can hide: 4.87, 5.04.
+- **Pace:** median energy 5.97, busiest tenth 14.42, loud 38.9% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.33, 1.57, 4.97, 6.64, 8.78 s.
+- **Light:** mean 98 of 255 (36 to 200), contrast 59, saturation 0.28, warm (9), corners 38 darker than the centre.
+- **Colours:** #1f2021 31%, #31423d 20.6%, #c6d0b3 13.8%, #63695d 9.7%, #739688 9.2%, #8c412f 7.3%, #a8987a 4.5%, #e5ebd1 3.9%.
+- **Grain:** 1.55 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# dictation-demo.mp4 | 1280 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 2 hard cuts, a shot lasts 4 s in the middle (1.97 to 4.03). One-frame jumps to check by eye: none. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 0.94, busiest tenth 1.85, loud 0% of the time, longest calm 0.5 s, frozen 0.5 s. Cuts are left out.
+- **Fastest moves:** 0.1, 2.87, 3.77, 8.47, 9.3 s.
+- **Light:** mean 71 of 255 (66 to 78), contrast 39, saturation 0.24, warm (9), corners 21 brighter than the centre.
+- **Colours:** #211f1a 30.2%, #36382b 20.5%, #5f6f66 18.3%, #465046 13.1%, #819388 6.1%, #703e31 4.7%, #b0ab95 3.8%, #9e7861 3.2%.
+- **Grain:** 0.25 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# draw-3d.mp4 | 800 x 450, 24 fps, 11.96 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: 0.92, 1, 1.08, 1.25, 1.5, 1.58, 1.75, 1.92, 2, 2.17, 2.25, 2.42, 2.67, 2.75, 2.92, 3, 3.17, 3.25, 3.42, 3.5, 3.58, 3.75, 4.08, 4.25, 4.5, 4.75, 4.83, 5, 5.08, 5.25 and 44 more. Movement that stops or starts dead, where a cut can hide: 3.13, 3.25, 4.96, 5.08, 5.46, 5.58, 5.71, 5.83, 5.96, 6.08, 6.46, 6.58, 7.04, 7.13, 7.17, 7.25, 9.38, 9.5, 9.63, 9.75.
+- **Pace:** median energy 0.04, busiest tenth 2.09, loud 0.3% of the time, longest calm 3 s, frozen 1 s. Cuts are left out.
+- **Fastest moves:** 3.25, 5.75, 6.92, 8.42, 9.42 s.
+- **Light:** mean 58 of 255 (56 to 61), contrast 60, saturation 0.25, neutral (2), corners 28 brighter than the centre.
+- **Colours:** #090909 46.9%, #33342e 19.5%, #685f58 10.2%, #7f94a9 6.7%, #275c91 5.9%, #cdccc7 4.2%, #dbba4b 3.7%, #c6976c 3%.
+- **Grain:** 0.09 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# draw-on-screen.mp4 | 1280 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 1 hard cuts, a shot lasts 6.5 s in the middle (3.5 to 6.5). One-frame jumps to check by eye: 6.63. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 1.4, busiest tenth 4.45, loud 0.3% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.83, 2.87, 3.83, 6.63, 9.13 s.
+- **Light:** mean 66 of 255 (61 to 78), contrast 27, saturation 0.21, warm (9), corners 4 darker than the centre.
+- **Colours:** #3b3f37 40.4%, #484f46 24.4%, #1b1b1d 18.3%, #626a60 7.4%, #875131 3%, #593019 2.5%, #a97456 2.1%, #a69985 2%.
+- **Grain:** 2.34 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# everything-we-shipped.mp4 | 800 x 450, 30 fps, 12 s, h264, no sound track 
+- **Cuts:** 10 hard cuts, a shot lasts 0.4 s in the middle (0.2 to 5.56). One-frame jumps to check by eye: 5.97, 6.93, 8.43, 9.23, 9.77, 11, 11.43, 11.73. Movement that stops or starts dead, where a cut can hide: 3.43.
+- **Pace:** median energy 1.14, busiest tenth 5.03, loud 4.9% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 3.47, 5.97, 6.93, 9.23, 11.43 s.
+- **Light:** mean 102 of 255 (62 to 151), contrast 60, saturation 0.33, warm (22), corners 3 brighter than the centre.
+- **Colours:** #b0ba9f 22.7%, #1e1719 22.5%, #4d302a 16.1%, #775948 15.9%, #a5886d 11.4%, #7c877a 7.8%, #254f69 2.2%, #eeede8 1.4%.
+- **Grain:** 0.17 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# fable-demo.mp4 | 1280 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 3 hard cuts, a shot lasts 2.93 s in the middle (0.83 to 3.4). One-frame jumps to check by eye: none. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 1.82, busiest tenth 3.76, loud 0.3% of the time, longest calm 0.5 s, frozen 0.5 s. Cuts are left out.
+- **Fastest moves:** 1.13, 2.77, 4.2, 6.7, 8.13 s.
+- **Light:** mean 93 of 255 (64 to 206), contrast 47, saturation 0.25, warm (15), corners 8 brighter than the centre.
+- **Colours:** #1e1f1a 33.3%, #44493e 27.2%, #71937a 10.6%, #c1bfa5 9.6%, #6d7337 8%, #a4866d 4.6%, #a7b149 4.1%, #eeede8 2.6%.
+- **Grain:** 2.26 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# first-demo.mp4 | 1106 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: none. Movement that stops or starts dead, where a cut can hide: 2.23.
+- **Pace:** median energy 0.16, busiest tenth 1.83, loud 0% of the time, longest calm 3.5 s, frozen 2 s. Cuts are left out.
+- **Fastest moves:** 2.3, 7.07 s.
+- **Light:** mean 50 of 255 (44 to 57), contrast 25, saturation 0.18, cool (-7), corners 16 brighter than the centre.
+- **Colours:** #27292e 83.2%, #3d4246 9.1%, #6a8575 2%, #327fac 1.7%, #945b51 1.6%, #b7988e 1.5%, #d1d7cf 0.6%, #75a7ca 0.3%.
+- **Grain:** 0.84 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# got-shipped.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 7 hard cuts, a shot lasts 0.53 s in the middle (0.27 to 4.8). One-frame jumps to check by eye: 2.74, 7.04. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 1.09, busiest tenth 5.33, loud 0.3% of the time, longest calm 1.5 s, frozen 1.5 s. Cuts are left out.
+- **Fastest moves:** 2.74, 4.87, 7.67, 8.81, 9.94 s.
+- **Light:** mean 127 of 255 (40 to 180), contrast 65, saturation 0.26, warm (23), corners 4 brighter than the centre.
+- **Colours:** #27292d 24.8%, #e3e3c9 17.7%, #d0cfaf 15.7%, #4e3d39 11.1%, #9d7a5e 10.8%, #7c5b48 9.8%, #b9a480 7.3%, #13888c 2.7%.
+- **Grain:** 0.17 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# heyclicky-1.1.3.mp4 | 1920 x 1080, 30 fps, 71.8 s, h264, with sound 
+- **Cuts:** 22 hard cuts, a shot lasts 3.2 s in the middle (0.8 to 8.57). One-frame jumps to check by eye: 7.03, 9.93, 19.03, 20.23, 21.53, 21.8, 21.9, 28.43, 28.73, 37.9, 38.6, 45.87, 49.5, 55.53, 57, 57.4. Movement that stops or starts dead, where a cut can hide: 4.9, 8.7, 20.17, 20.23, 21.43, 21.53, 28.57, 28.97, 47.33, 47.57, 47.8, 54.03, 54.2.
+- **Pace:** median energy 0.03, busiest tenth 1.57, loud 2.9% of the time, longest calm 4 s, frozen 2.5 s. Cuts are left out.
+- **Fastest moves:** 20.23, 21.53, 28.43, 54.07, 55.53 s.
+- **Light:** mean 98 of 255 (0 to 176), contrast 68, saturation 0.22, neutral (4), corners 12 brighter than the centre.
+- **Colours:** #131414 34.5%, #393428 16.1%, #adc5cb 11.2%, #e2e6e3 10.9%, #927e5d 7.7%, #5f594a 6.9%, #b6a482 6.9%, #659aac 5.9%.
+- **Grain:** 0 levels, middle of 5 calm moments.
+- **Sound:** -14.2 LUFS, range 0.7 LU, peak -1.3 dB, sides -17.3 dB against the centre, 237 sharp starts (107 low), quiet at no point. Tempo scan: heyclicky-1.1.3.mp4 150.1 bpm  pulse 0.71  contrast 5.1  bar 1.60s  drops 36.8s +1dB, 46.4s +1dB, 40.0s +1dB /   low  ******************************************** /   high ############################################. 61% of the 61 fast picture moments have a sharp sound within 0.1 s; a random moment would in 62% of cases, so this proves nothing. With speech in the mix, starts and tempo also count syllables. 
+
+# heyclicky-1.1.3-preview.mp4 | 1280 x 720, 30 fps, 18 s, h264, no sound track 
+- **Cuts:** 6 hard cuts, a shot lasts 1.97 s in the middle (0.83 to 6.2). One-frame jumps to check by eye: 3.03, 4.23, 5.53, 5.8, 5.9, 12.43, 12.73. Movement that stops or starts dead, where a cut can hide: 4.17, 4.23, 5.43, 5.53, 12.97.
+- **Pace:** median energy 0.03, busiest tenth 3.86, loud 5.8% of the time, longest calm 2.5 s, frozen 1.5 s. Cuts are left out.
+- **Fastest moves:** 3.03, 4.23, 5.53, 10.4, 12.43 s.
+- **Light:** mean 101 of 255 (42 to 176), contrast 71, saturation 0.22, neutral (-1), corners 34 brighter than the centre.
+- **Colours:** #1a1b1a 34.9%, #3f382a 16.7%, #a8c3cb 13.1%, #d9dfdc 10.7%, #7e7059 7.5%, #b4a485 7.1%, #6899ab 5.9%, #3b4b5b 4.1%.
+- **Grain:** 0.21 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# heyclicky-1.1.4.mp4 | 1600 x 900, 30 fps, 8 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: 1.8, 3.13, 3.63, 4.57. Movement that stops or starts dead, where a cut can hide: 1.37, 1.77, 2.1, 2.6, 3.27, 3.73, 4.87, 5.2, 5.6.
+- **Pace:** median energy 0.53, busiest tenth 3.84, loud 0% of the time, longest calm 1.5 s, frozen 1 s. Cuts are left out.
+- **Fastest moves:** 0.9, 1.8, 2.83, 3.93, 5.07 s.
+- **Light:** mean 144 of 255 (141 to 148), contrast 31, saturation 0.56, cool (-116), corners 0 brighter than the centre.
+- **Colours:** #4f91d0 31.6%, #377cc4 31%, #a6c8eb 11.8%, #6aa1d8 11%, #88b6e3 9.9%, #ebf6fb 2%, #4e83bb 2%, #93adc6 0.7%.
+- **Grain:** 0.33 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# heyclicky-mac-1.1.7.mp4 | 1920 x 1080, 30 fps, 46.7 s, h264, with sound 
+- **Cuts:** 16 hard cuts, a shot lasts 1.67 s in the middle (1.66 to 6.67). One-frame jumps to check by eye: 11.7, 13.1, 29.67, 30.03, 36.7, 43.77. Movement that stops or starts dead, where a cut can hide: 4.17, 4.37, 5, 12.83, 13.1, 15.43, 27.93, 33.77, 36.67, 40.63, 40.73, 40.83, 41.03.
+- **Pace:** median energy 0.05, busiest tenth 2.1, loud 1.8% of the time, longest calm 3 s, frozen 3 s. Cuts are left out.
+- **Fastest moves:** 6.93, 12.9, 15.33, 30.03, 36.7 s.
+- **Light:** mean 132 of 255 (54 to 241), contrast 64, saturation 0.3, cool (-28), corners 71 darker than the centre.
+- **Colours:** #eeefed 20.8%, #1e1c16 20.2%, #b2c3c5 18.1%, #4a483e 12.9%, #195fce 11.6%, #699cad 8%, #8d7f67 6.2%, #0e48a6 2.2%.
+- **Grain:** 0 levels, middle of 5 calm moments.
+- **Sound:** -18.4 LUFS, range 7.1 LU, peak -1.9 dB, sides -10.7 dB against the centre, 186 sharp starts (60 low), quiet at 46.08-46.69 s. Tempo scan: heyclicky-mac-1.1.7.mp4 143.9 bpm  pulse 0.87  contrast 5.4  bar 1.67s  drops 11.9s +6dB, 25.2s +4dB, 18.5s +4dB /   low  =-=--:=**#*%*#*#*#*%*#*#:-. /   high +++++*+*+*+*+**#**######++=. 85% of the 34 fast picture moments have a sharp sound within 0.1 s; a random moment would in 72% of cases, so this proves nothing. With speech in the mix, starts and tempo also count syllables. 
+
+# heyclicky-mac-1.1.7-preview.mp4 | 1280 x 720, 30 fps, 12 s, h264, no sound track 
+- **Cuts:** 4 hard cuts, a shot lasts 1.97 s in the middle (1.67 to 3.33). One-frame jumps to check by eye: 11.7. Movement that stops or starts dead, where a cut can hide: 4.37, 5.
+- **Pace:** median energy 0.1, busiest tenth 2.34, loud 2.8% of the time, longest calm 1.5 s, frozen 1.5 s. Cuts are left out.
+- **Fastest moves:** 3.7, 5.03, 6.93, 8.83, 11.7 s.
+- **Light:** mean 114 of 255 (73 to 167), contrast 74, saturation 0.23, cool (-5), corners 64 darker than the centre.
+- **Colours:** #161511 24.7%, #afc3c8 17.4%, #e4e6e0 15.3%, #494e4b 13.1%, #2f3028 12.8%, #619bae 7.7%, #7d7465 5%, #aba493 4%.
+- **Grain:** 0.14 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# heyclicky-windows-1.1.7.mp4 | 1920 x 1080, 30 fps, 49.17 s, h264, with sound 
+- **Cuts:** 15 hard cuts, a shot lasts 2.9 s in the middle (1.27 to 8.34). One-frame jumps to check by eye: 11.53, 30.43, 35.43, 43.97, 45.03, 45.63, 45.83, 46.47, 46.97, 47.07, 47.23, 47.33. Movement that stops or starts dead, where a cut can hide: 7.9, 10.2, 17.07, 18.03, 18.07, 25.83, 26.03, 27.07, 28.33, 29.37, 32.3, 32.5, 40.93, 41.23, 41.67, 41.77, 41.87, 41.97, 42.07, 42.27.
+- **Pace:** median energy 0.03, busiest tenth 2.11, loud 1.2% of the time, longest calm 4 s, frozen 4 s. Cuts are left out.
+- **Fastest moves:** 12.13, 17.97, 41.7, 42.97, 45.03 s.
+- **Light:** mean 112 of 255 (0 to 195), contrast 63, saturation 0.38, cool (-59), corners 28 darker than the centre.
+- **Colours:** #010104 20.8%, #eaf0f3 18.4%, #90afc6 11.7%, #062057 10.4%, #0a45be 9.8%, #43525d 9.7%, #b4c9d7 9.7%, #298cee 9.5%.
+- **Grain:** 0 levels, middle of 5 calm moments.
+- **Sound:** -18.4 LUFS, range 5.9 LU, peak -2.6 dB, sides -11.1 dB against the centre, 196 sharp starts (72 low), quiet at no point. Tempo scan: heyclicky-windows-1.1.7.mp4 143.9 bpm  pulse 0.87  contrast 5.2  bar 1.67s  drops 43.5s +9dB, 41.9s +9dB, 10.2s +6dB /   low  ----:-**#*%*#*#*#*#*#*#::*%## /   high +=*+*+*+++***+****#**##==+*#*. 73% of the 41 fast picture moments have a sharp sound within 0.1 s; a random moment would in 71% of cases, so this proves nothing. With speech in the mix, starts and tempo also count syllables. 
+
+# heyclicky-windows-1.1.7-preview.mp4 | 1280 x 720, 30 fps, 12 s, h264, no sound track 
+- **Cuts:** 5 hard cuts, a shot lasts 2.06 s in the middle (0.33 to 3.34). One-frame jumps to check by eye: 11.53. Movement that stops or starts dead, where a cut can hide: 7.9, 10.2.
+- **Pace:** median energy 0.01, busiest tenth 2.07, loud 0% of the time, longest calm 1.5 s, frozen 1.5 s. Cuts are left out.
+- **Fastest moves:** 4.03, 7.13, 7.97, 10.27, 11.97 s.
+- **Light:** mean 139 of 255 (48 to 189), contrast 66, saturation 0.47, cool (-90), corners 10 darker than the centre.
+- **Colours:** #9fbcd1 35.6%, #e0e9ef 15.9%, #0a4fd6 14.4%, #2f97f0 13%, #05287f 9%, #060910 6.3%, #375d7d 5.8%.
+- **Grain:** 0.07 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# home-resize.mp4 | 1440 x 936, 30 fps, 12.33 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: 3.37, 7.03. Movement that stops or starts dead, where a cut can hide: 1.57, 9.23.
+- **Pace:** median energy 0.54, busiest tenth 2.92, loud 1.1% of the time, longest calm 2 s, frozen 2 s. Cuts are left out.
+- **Fastest moves:** 1.67, 3.37, 5.93, 7.03, 9.5 s.
+- **Light:** mean 93 of 255 (59 to 118), contrast 74, saturation 0.34, cool (-65), corners 58 brighter than the centre.
+- **Colours:** #151616 39.1%, #1658e9 24.6%, #d9e3f4 13.4%, #85b3ee 12.3%, #333544 4.3%, #cfab9b 3.8%, #9c756d 2%, #d7cd13 0.6%.
+- **Grain:** 0.82 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# late-night.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: 1.43, 2.44. Movement that stops or starts dead, where a cut can hide: 7.81, 8.94.
+- **Pace:** median energy 1.91, busiest tenth 6.5, loud 9% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 1.43, 2.44, 4.27, 6.94, 8.81 s.
+- **Light:** mean 121 of 255 (107 to 151), contrast 68, saturation 0.32, warm (36), corners 35 brighter than the centre.
+- **Colours:** #262525 17.2%, #e0e5cd 15.6%, #c2c69e 13.9%, #ac9a74 11.8%, #582022 11.2%, #8f795c 10.5%, #81573f 10.3%, #554a3b 9.6%.
+- **Grain:** 3.65 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# new-home.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 2 hard cuts, a shot lasts 3.07 s in the middle (3 to 3.94). One-frame jumps to check by eye: 2.7, 5.64, 8.84. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 3.41, busiest tenth 12.36, loud 20.5% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.57, 1.4, 2.7, 5.64, 8.84 s.
+- **Light:** mean 93 of 255 (46 to 121), contrast 62, saturation 0.37, warm (31), corners 85 darker than the centre.
+- **Colours:** #212018 37.9%, #d3c69a 16.9%, #4f4127 13.9%, #756449 9.4%, #828675 6.4%, #b9b175 6%, #324f5b 5%, #a4a633 4.4%.
+- **Grain:** 3.14 levels, middle of 5 calm moments (the picture never rests, so this includes movement).
+- **Sound:** none. 
+
+# next-teaser.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 18 hard cuts, a shot lasts 0.43 s in the middle (0.23 to 0.83). One-frame jumps to check by eye: 0.9, 1.1, 1.17, 1.33. Movement that stops or starts dead, where a cut can hide: 0.7, 0.93, 1.2, 1.27, 1.37, 9.11, 9.18.
+- **Pace:** median energy 1.5, busiest tenth 15.25, loud 12.8% of the time, longest calm 0.5 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.6, 1.47, 4.4, 9.14, 9.94 s.
+- **Light:** mean 55 of 255 (19 to 103), contrast 23, saturation 0.27, neutral (-3), corners 34 darker than the centre.
+- **Colours:** #0d100f 25.7%, #34302a 21.8%, #4d4a43 20.9%, #5b5d5e 16.4%, #234251 14.7%, #366abd 0.4%.
+- **Grain:** 2.74 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# notch-agent-demo.mp4 | 1280 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 1 hard cuts, a shot lasts 6 s in the middle (4 to 6). One-frame jumps to check by eye: none. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 0.7, busiest tenth 1.92, loud 2.3% of the time, longest calm 3.5 s, frozen 3.5 s. Cuts are left out.
+- **Fastest moves:** 0.13, 1.47, 3.67, 4.53, 9.97 s.
+- **Light:** mean 97 of 255 (69 to 115), contrast 60, saturation 0.36, warm (31), corners 10 brighter than the centre.
+- **Colours:** #29231a 20.6%, #4e3628 19.1%, #6e5441 15%, #ece8cb 12.7%, #96755b 10.7%, #3c4336 10%, #c0a886 7.1%, #859c94 4.7%.
+- **Grain:** 0.19 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# notch-peek.mp4 | 1440 x 936, 30 fps, 9.57 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: none. Movement that stops or starts dead, where a cut can hide: 3.73, 7.73.
+- **Pace:** median energy 0.01, busiest tenth 0.6, loud 0% of the time, longest calm 2 s, frozen 2 s. Cuts are left out.
+- **Fastest moves:** 1.8, 3.83, 5.73, 7.83 s.
+- **Light:** mean 138 of 255 (126 to 143), contrast 69, saturation 0.57, cool (-110), corners 8 darker than the centre.
+- **Colours:** #135ded 44.9%, #dde7f9 23.3%, #84b0f1 15.2%, #d6b89d 5.9%, #181819 4.5%, #dfd31c 3.1%, #4d5074 1.7%, #c6775e 1.3%.
+- **Grain:** 0.04 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# notch-teaser.mp4 | 1920 x 1080, 29.97 fps, 9.98 s, h264, no sound track 
+- **Cuts:** 4 hard cuts, a shot lasts 1.47 s in the middle (0.64 to 4.77). One-frame jumps to check by eye: 8.34. Movement that stops or starts dead, where a cut can hide: 8.21.
+- **Pace:** median energy 0.14, busiest tenth 0.93, loud 0.3% of the time, longest calm 4 s, frozen 3 s. Cuts are left out.
+- **Fastest moves:** 6.51, 8.34, 9.74 s.
+- **Light:** mean 102 of 255 (79 to 118), contrast 46, saturation 0.55, cool (-43), corners 13 brighter than the centre.
+- **Colours:** #148e90 19.4%, #074d6f 17%, #191c1f 16%, #4fa997 14.7%, #897455 12.9%, #97ac93 12.2%, #524a36 7%, #dad5b9 0.7%.
+- **Grain:** 0.36 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# realtime-computer-use.mp4 | 1106 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: 0.07, 0.73, 0.97, 1.1, 1.27, 1.4, 1.57, 2.93, 3.07, 3.33, 4.4, 9.13, 9.6, 9.8. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 0.2, busiest tenth 0.76, loud 0% of the time, longest calm 6.5 s, frozen 0.5 s. Cuts are left out.
+- **Fastest moves:** 0.07, 1.1, 2.93, 4.4, 9.8 s.
+- **Light:** mean 61 of 255 (59 to 63), contrast 36, saturation 0.29, warm (7), corners 0 brighter than the centre.
+- **Colours:** #27251e 52.6%, #3c403b 20.8%, #53534f 14.4%, #79725f 5.5%, #8c918b 2.4%, #c1a08e 2.3%, #71c1e1 1%, #3c7e9a 0.9%.
+- **Grain:** 0.27 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# recap-jul23.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 6 hard cuts, a shot lasts 0.93 s in the middle (0.54 to 5.37). One-frame jumps to check by eye: 1.43, 2.5, 2.9, 4.17, 4.87, 6.51, 7.54, 8.74. Movement that stops or starts dead, where a cut can hide: 1.4.
+- **Pace:** median energy 1.99, busiest tenth 4.76, loud 2% of the time, longest calm 0.5 s, frozen 0.5 s. Cuts are left out.
+- **Fastest moves:** 0.17, 1.43, 2.5, 3.7, 4.87 s.
+- **Light:** mean 119 of 255 (73 to 144), contrast 67, saturation 0.29, warm (23), corners 11 darker than the centre.
+- **Colours:** #261e19 28.1%, #babfac 16.7%, #dcdcca 13.4%, #a68663 12%, #724429 11%, #8ca191 9.5%, #656253 7%, #198a85 2.2%.
+- **Grain:** 0.14 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# shipping-jun9.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 4 hard cuts, a shot lasts 1.37 s in the middle (1.3 to 3.74). One-frame jumps to check by eye: 1.07, 1.13, 1.2, 1.27, 1.33, 1.4, 2.4, 8.48. Movement that stops or starts dead, where a cut can hide: 1.03, 1.1, 1.13, 1.17, 1.2, 1.23, 1.27, 1.3, 1.33, 1.4.
+- **Pace:** median energy 0.82, busiest tenth 2.51, loud 3.4% of the time, longest calm 1 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 1.07, 2.4, 3.44, 8.48, 9.98 s.
+- **Light:** mean 123 of 255 (0 to 150), contrast 61, saturation 0.26, neutral (-3), corners 26 darker than the centre.
+- **Colours:** #b3cab8 19.6%, #0f191a 18.8%, #3a4343 15.5%, #8baa9f 12%, #6d685d 10.8%, #a69977 9.2%, #daede3 9.1%, #61898c 5.1%.
+- **Grain:** 1.68 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# spatial-context.mp4 | 1280 x 720, 30 fps, 10 s, h264, no sound track 
+- **Cuts:** 0 hard cuts. One-frame jumps to check by eye: 3.8. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 1.21, busiest tenth 3.1, loud 0.3% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.13, 3.8, 6.33, 7.47, 9.67 s.
+- **Light:** mean 124 of 255 (120 to 128), contrast 47, saturation 0.26, warm (27), corners 28 brighter than the centre.
+- **Colours:** #9da187 26%, #87886e 18.8%, #6a654f 13.2%, #271e17 12.6%, #b7b69c 12.4%, #494330 9.5%, #724523 3.7%, #956845 3.6%.
+- **Grain:** 1.76 levels, middle of 5 calm moments.
+- **Sound:** none. 
+
+# ten-k-mrr.mp4 | 1920 x 1080, 29.97 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 4 hard cuts, a shot lasts 1.6 s in the middle (1 to 3.24). One-frame jumps to check by eye: 1.23, 3.74, 3.8, 3.87, 3.94. Movement that stops or starts dead, where a cut can hide: 3.87, 3.94.
+- **Pace:** median energy 3.79, busiest tenth 15.03, loud 33.9% of the time, longest calm 0 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 0.43, 1.5, 3.8, 8.24, 9.11 s.
+- **Light:** mean 106 of 255 (73 to 145), contrast 60, saturation 0.37, warm (10), corners 3 brighter than the centre.
+- **Colours:** #131e1f 23%, #574d45 15.4%, #94a58c 15.1%, #a5c6b0 14.1%, #886e57 11%, #61251c 9.1%, #618175 8%, #d0e0c5 4.3%.
+- **Grain:** 2.78 levels, middle of 5 calm moments (the picture never rests, so this includes movement).
+- **Sound:** none. 
+
+# walkthroughs-demo.mp4 | 1920 x 1080, 23.98 fps, 10.01 s, h264, no sound track 
+- **Cuts:** 6 hard cuts, a shot lasts 1.38 s in the middle (0.08 to 2.96). One-frame jumps to check by eye: 1.42, 1.71, 1.96, 2.17, 8.97. Movement that stops or starts dead, where a cut can hide: none.
+- **Pace:** median energy 6.4, busiest tenth 13.79, loud 32.6% of the time, longest calm 0.5 s, frozen 0 s. Cuts are left out.
+- **Fastest moves:** 1.71, 3.46, 4.46, 6.51, 8.97 s.
+- **Light:** mean 81 of 255 (30 to 164), contrast 56, saturation 0.34, neutral (1), corners 16 darker than the centre.
+- **Colours:** #101616 38.2%, #3b3830 16.5%, #715945 10.4%, #797869 9.8%, #9a988d 8.1%, #b0bab8 7.9%, #d2e0e4 6.3%, #164fa0 2.9%.
+- **Grain:** 1.67 levels, middle of 5 calm moments.
+- **Sound:** none. 
+

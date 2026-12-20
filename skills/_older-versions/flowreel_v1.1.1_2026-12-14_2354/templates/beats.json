@@ -1,0 +1,13 @@
+{
+  "idea": "One sentence: what the viewer understands at the end, told through one object that keeps changing.",
+  "mode": "dark",
+  "bpm": 120,
+  "peaks": [4.0, 10.0],
+  "hold": 1.4,
+  "scenes": [
+    { "name": "Many", "from": 0, "to": 3, "says": ["You have many."], "sees": "Small cards fall in grid steps and bury the words.", "camera": "Rises with the pile.", "becomes": { "object": "the last card to land", "into": "the hero card", "move": "grow" } },
+    { "name": "One", "from": 3, "to": 5, "says": ["One matters."], "sees": "All cards go dark but one. It grows and facts about it fly out to the grid.", "camera": "Slow push, then a whip to the right.", "becomes": { "object": "the camera's speed", "into": "a question", "move": "whip" } },
+    { "name": "Inside", "from": 5, "to": 9, "bright": true, "says": ["See why."], "sees": "The product's screen does its one job while we watch.", "camera": "Flies in, then pushes toward the answer.", "becomes": { "object": "the chosen row", "into": "a line to the next idea", "move": "stretch" } },
+    { "name": "Logo", "from": 9, "to": 12, "says": ["Do it again."], "sees": "The line closes into a ring, the ring curls into the mark, the mark opens into the name.", "camera": "Stops, then drifts in very slowly." }
+  ]
+}
